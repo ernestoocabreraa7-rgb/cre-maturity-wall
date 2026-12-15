@@ -50,7 +50,7 @@
   }
  },
  "sba504": {
-  "tried_at": "2026-12-15T11:49:03.556480+00:00",
+  "tried_at": "2026-12-15T13:02:47.537070+00:00",
   "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
  },
  "nri": {
