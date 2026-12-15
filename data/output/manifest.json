@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T11:06:35.226755+00:00",
+ "built_at": "2026-12-15T11:07:59.796350+00:00",
  "counties": 3222,
  "coverage": {
   "fdic": {
@@ -7,7 +7,8 @@
    "matched_counties": 3182
   },
   "permits": {
-   "status": "missing"
+   "rows": 3020,
+   "matched_counties": 3015
   },
   "qcew": {
    "status": "missing"
@@ -16,7 +17,8 @@
    "status": "missing"
   },
   "population": {
-   "status": "missing"
+   "rows": 3144,
+   "matched_counties": 3144
   },
   "sba504": {
    "status": "missing"
@@ -26,11 +28,24 @@
   }
  },
  "source_meta": {
+  "extras/population_meta": {
+   "vintage": 2025,
+   "counties": 3144
+  },
   "fdic/meta": {
    "call_report_date": "20260930",
    "sod_year": "2026",
    "banks": 4284,
    "counties": 3197
+  },
+  "permits/meta": {
+   "latest_month": "202610",
+   "window_12m": [
+    "202511",
+    "202610"
+   ],
+   "months_loaded": 23,
+   "counties": 3020
   }
  },
  "runs": {
@@ -44,6 +59,41 @@
     "banks": 4284,
     "counties": 3197
    }
+  },
+  "permits": {
+   "tried_at": "2026-12-15T11:07:38.919740+00:00",
+   "ok_at": "2026-12-15T11:07:38.919740+00:00",
+   "error": null,
+   "result": {
+    "latest_month": "202610",
+    "window_12m": [
+     "202511",
+     "202610"
+    ],
+    "months_loaded": 23,
+    "counties": 3020
+   }
+  },
+  "jobs": {
+   "tried_at": "2026-12-15T11:07:43.045541+00:00",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://data.bls.gov/cew/data/api/2026/2/industry/44-45.csv"
+  },
+  "population": {
+   "tried_at": "2026-12-15T11:07:43.355757+00:00",
+   "ok_at": "2026-12-15T11:07:43.355757+00:00",
+   "error": null,
+   "result": {
+    "vintage": 2025,
+    "counties": 3144
+   }
+  },
+  "sba504": {
+   "tried_at": "2026-12-15T11:07:45.023633+00:00",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://data.sba.gov/api/3/action/package_show?id=7-a-504-foia"
+  },
+  "nri": {
+   "tried_at": "2026-12-15T11:07:59.327018+00:00",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fema.gov:443/emergency-managers/practitioners/resilience-analysis-and-planning-tool"
   }
  }
 }
