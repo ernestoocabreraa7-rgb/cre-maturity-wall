@@ -70,6 +70,8 @@ def county_detail(d: pd.DataFrame, today: date) -> dict:
                            np.where(yr <= this, f"{this} or past due",
                                     np.where(yr >= this + 6, f"{this + 6}+", yr.astype("Int64").astype(str))))
     d["m24"] = d["months_to_maturity"].between(-12, 24)
+    if "risk_severity" in d:  # "in trouble now" as the site defines it (build.risk_flags severity 3)
+        d["distressed"] = d["risk_severity"] >= 3
     d["tcode"] = d["property_type_name"].map(TYPE_CODES).fillna("OT")
     occ_i = pd.to_numeric(d.get("occ_at_issue"), errors="coerce")
     dscr_i = pd.to_numeric(d.get("dscr_ncf_issue"), errors="coerce")
