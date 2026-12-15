@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T13:29:56.945082+00:00",
+ "built_at": "2026-12-15T13:44:51.311455+00:00",
  "counties": 3222,
  "coverage": {
   "cmbs": {
@@ -143,9 +143,9 @@
    "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
   },
   "nri": {
-   "tried_at": "2026-12-15T13:29:17.544044+00:00",
+   "tried_at": "2026-12-15T13:44:02.780188+00:00",
    "error": null,
-   "ok_at": "2026-12-15T13:29:17.544044+00:00",
+   "ok_at": "2026-12-15T13:44:02.780188+00:00",
    "result": {
     "file": "arcgis:National_Risk_Index_Counties",
     "counties": 3232
