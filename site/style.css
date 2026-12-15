@@ -172,3 +172,5 @@ details summary { cursor: pointer; font-weight: 650; }
 .tag.s2 { background: rgba(240,112,63,.14); color: #f59a72; border-color: rgba(240,112,63,.3); }
 .tag.s1 { background: var(--surface-2); color: var(--ink-2); border-color: var(--line); }
 .note .tag { padding: 0 4px; }
+.mini.s3 .v { color: #ff8a8a; }
+.mini.s2 .v { color: #f59a72; }

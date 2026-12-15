@@ -45,7 +45,12 @@
     if (a >= 1e3) return "$" + (v / 1e3).toFixed(0) + "K";
     return "$" + Math.round(v);
   }
-  function pct(v, d = 1) { return v == null || isNaN(v) ? "n/a" : (v * 100).toFixed(d) + "%"; }
+  function pct(v, d = 1) {
+    if (v == null || isNaN(v)) return "n/a";
+    if (v > 0 && v < 0.001) return "under 0.1%";
+    if (v > 0 && v * 100 < 10 && d === 0) d = 1;  // never round a real number down to "0%"
+    return (v * 100).toFixed(d) + "%";
+  }
   function num(v, d = 0) { return v == null || isNaN(v) ? "n/a" : Number(v).toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d }); }
   function signed(v, d = 1, suf = "%") {
     if (v == null || isNaN(v)) return "n/a";
@@ -305,12 +310,17 @@
     const det = d.cmbs;
     out.push(`<div class="sec"><h3>Loans coming due</h3>`);
     if (cm.cmbs_balance) {
+      const props = n => `${num(n)} ${n === 1 ? "property" : "properties"}`;
+      const tr = cm.cmbs_props_trouble, wn = cm.cmbs_props_warning;
       out.push(`<div class="grid4">
-        ${mini(money(cm.cmbs_balance), `CMBS loans on ${num(cm.cmbs_properties)} properties`)}
-        ${mini(money(cm.cmbs_bal_maturing_24m), `due within 24 months (${pct(cm.cmbs_share_maturing_24m, 0)})`)}
-        ${mini(money(cm.cmbs_bal_distressed), `distressed (${pct(cm.cmbs_share_distressed, 0)})`)}
-        ${mini(cm.cmbs_wavg_dscr != null ? cm.cmbs_wavg_dscr.toFixed(2) + "x" : "n/a", "average DSCR")}</div>`);
-      if (det && det.wall) out.push(`<div class="wall">${wallSvg(det.wall)}</div><div class="keyrow"><span><i style="background:#5b5f66"></i>Performing</span><span><i style="background:var(--accent)"></i>Distressed</span></div>`);
+        ${mini(money(cm.cmbs_balance), `in CMBS loans on ${props(cm.cmbs_properties)}`)}
+        ${mini(money(cm.cmbs_bal_maturing_24m), `due within 24 months (${pct(cm.cmbs_share_maturing_24m, 0)} of it)`)}
+        ${tr != null ? mini(money(cm.cmbs_bal_trouble), `in trouble now: ${props(tr)} (${pct(cm.cmbs_bal_trouble / cm.cmbs_balance, 0)})`, "s3")
+                     : mini(money(cm.cmbs_bal_distressed), `distressed (${pct(cm.cmbs_share_distressed, 0)})`, "s3")}
+        ${wn != null ? mini(money(cm.cmbs_bal_warning), `with warning signs: ${props(wn)} (${pct(cm.cmbs_bal_warning / cm.cmbs_balance, 0)})`, "s2")
+                     : mini(cm.cmbs_wavg_dscr != null ? cm.cmbs_wavg_dscr.toFixed(2) + "x" : "n/a", "average DSCR")}</div>
+        <p class="note">"In trouble now" = late 30+ days, past maturity unpaid, with the special servicer or in foreclosure. "Warning signs" = no trouble yet, but thin income (DSCR under 1.10), low or falling occupancy, or a big lease ending. Average DSCR (rent income ÷ loan payment) here: ${cm.cmbs_wavg_dscr != null ? cm.cmbs_wavg_dscr.toFixed(2) + "x" : "n/a"}; 1.0x means income just covers the payment.</p>`);
+      if (det && det.wall) out.push(`<div class="wall">${wallSvg(det.wall)}</div><div class="keyrow"><span><i style="background:#5b5f66"></i>Other loans</span><span><i style="background:var(--accent)"></i>In trouble now</span></div><p class="note">How much CMBS debt comes due each year. Every loan due soon has to be refinanced or paid off; hover a bar for amounts.</p>`);
     } else out.push(`<p class="empty">No loans from public CMBS deals are tracked here.</p>`);
     if (ag.fnma_upb) {
       out.push(`<h3 style="margin-top:14px">Fannie Mae apartment loans</h3><div class="kv">
@@ -399,7 +409,7 @@
           <td class="num">${x.dscr != null ? x.dscr.toFixed(2) : "n/a"}</td><td class="num">${x.occupancy ? pct(x.occupancy, 0) : "n/a"}</td></tr>`;
       }).join("")}</tbody></table>`;
   }
-  function mini(v, k) { return `<div class="mini"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`; }
+  function mini(v, k, cls = "") { return `<div class="mini ${cls}"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`; }
   function kv(k, v, flag) { return `<span>${esc(k)}</span><span class="${flag ? "flag" : ""}">${v}</span>`; }
   function arrow(x) { return x == null || isNaN(x) || Math.abs(x) < 0.005 ? "" : x < 0 ? `<span class="down">▼</span>` : `<span class="up">▲</span>`; }
 

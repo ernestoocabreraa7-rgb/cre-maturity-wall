@@ -63,6 +63,13 @@ def cmbs_county(df: pd.DataFrame) -> pd.DataFrame:
         out[f"cmbs_share_{k}"] = sums[f"bal_{k}"] / out["cmbs_balance"]
     for t in TYPES:
         out[f"cmbs_bal_{_slug(t)}"] = sums[f"bal_type_{_slug(t)}"]
+    if "risk_severity" in d:
+        # Properties by worst flag: 3 = in trouble now, 2 = warning sign only (see risk_flags).
+        p = d.groupby(["fips", "property_key"]).agg(sev=("risk_severity", "max"), bal=("balance", "sum")).reset_index()
+        for name, lvl in (("trouble", p["sev"] >= 3), ("warning", p["sev"] == 2)):
+            q = p[lvl].groupby("fips")
+            out[f"cmbs_props_{name}"] = q.size().reindex(out.index).fillna(0)
+            out[f"cmbs_bal_{name}"] = q["bal"].sum().reindex(out.index).fillna(0)
     out["cmbs_wavg_dscr"] = sums["w_dscr"] / sums["w_dscr_b"].replace(0, np.nan)
     out["cmbs_wavg_occupancy"] = sums["w_occ"] / sums["w_occ_b"].replace(0, np.nan)
     off = d[d["property_type_name"] == "Office"]
@@ -139,7 +146,7 @@ def top_loans(df: pd.DataFrame, per_county: int = 15, coming_due: int = 8) -> di
     d = df[df["active"] & df["fips"].notna() & (df["balance"] > 0)].copy()
     if d.empty:
         return {}
-    flags = d.apply(risk_flags, axis=1)
+    flags = d["risk_flags"] if "risk_flags" in d else d.apply(risk_flags, axis=1)
     d["flags"] = flags.map(lambda fl: [[sv, t] for sv, t in sorted(fl, key=lambda x: -x[0])])
     d["severity"] = flags.map(lambda fl: max([s for s, _ in fl], default=0))
     d["stress"] = flags.map(lambda fl: sum(s * s for s, _ in fl if s >= 2))
@@ -211,6 +218,8 @@ def run() -> dict:
         df_cmbs["balance"] = pd.to_numeric(df_cmbs["balance"], errors="coerce")
         for c in ("dscr", "occupancy", "months_to_maturity"):
             df_cmbs[c] = pd.to_numeric(df_cmbs[c], errors="coerce")
+        df_cmbs["risk_flags"] = df_cmbs.apply(risk_flags, axis=1)
+        df_cmbs["risk_severity"] = df_cmbs["risk_flags"].map(lambda fl: max([sv for sv, _ in fl], default=0))
         c = cmbs_county(df_cmbs)
         base = base.merge(c, on="fips", how="left")
         active = df_cmbs[df_cmbs["active"]]
