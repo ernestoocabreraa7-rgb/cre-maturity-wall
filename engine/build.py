@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 
 import numpy as np
 import pandas as pd
@@ -72,27 +73,76 @@ def cmbs_county(df: pd.DataFrame) -> pd.DataFrame:
     return out.reset_index()
 
 
-def stress_rank(row: pd.Series) -> float:
-    s = 0.0
-    s += 5 if row.get("foreclosure_or_reo") else 0
-    s += 4 if row.get("delinquent_30p") else 0
-    s += 3 if row.get("special_servicing") else 0
-    s += 3 if row.get("matured_unpaid") else 0
-    dscr = row.get("dscr")
-    if isinstance(dscr, (int, float)) and not math.isnan(dscr):
-        s += 2 if dscr < 1.0 else (1 if dscr < 1.25 else 0)
-    s += 1 if row.get("watchlist_proxy") else 0
-    m = row.get("months_to_maturity")
-    if isinstance(m, (int, float)) and not math.isnan(m) and m <= 24:
-        s += 1
-    return s
+# Plain-English risk flags for one property. Severity 3 = in trouble now, 2 = warning sign,
+# 1 = worth knowing but not a warning on its own (never puts a loan on the "warning signs" list).
+def risk_flags(row) -> list[tuple[int, str]]:
+    def num(k):
+        v = row.get(k)
+        try:
+            v = float(v)
+        except (TypeError, ValueError):
+            return None
+        return None if math.isnan(v) else v
+
+    f = []
+    workout = row.get("workout_desc") if isinstance(row.get("workout_desc"), str) else ""
+    if row.get("foreclosure_or_reo"):
+        f.append((3, "Lender owns the property (REO)" if "REO" in workout else "In foreclosure"))
+    status = row.get("payment_status_desc") if isinstance(row.get("payment_status_desc"), str) else ""
+    if row.get("matured_unpaid"):
+        f.append((3, "Past maturity, not paid off"))
+    elif row.get("delinquent_30p"):
+        f.append((3, status or "30+ days late"))
+    if row.get("special_servicing") and not row.get("foreclosure_or_reo"):
+        f.append((3, "With the special servicer" + (f" ({workout.lower()})" if workout and workout not in ("Other", "To be determined") else "")))
+    dscr = num("dscr")
+    if dscr is not None:
+        if dscr < 1.0:
+            f.append((2, f"Income does not cover the debt payment (DSCR {dscr:.2f})"))
+        elif dscr < 1.10:
+            f.append((2, f"Thin debt coverage (DSCR {dscr:.2f})"))
+    occ, occ0 = num("occupancy"), num("occ_at_issue")
+    hotel = row.get("property_type_name") == "Hotel"
+    if occ == 0:
+        occ = None  # 0% is usually a blank field in the filing, not an empty building
+    if occ is not None:
+        if occ < (0.55 if hotel else 0.80):
+            f.append((2, f"Occupancy {occ * 100:.0f}%"))
+        if occ0 is not None and occ0 - occ >= 0.20:
+            f.append((2, f"Occupancy down {100 * (occ0 - occ):.0f} points since the loan was made"))
+    lease = pd.to_datetime(row.get("tenant1_lease_exp"), errors="coerce")
+    end = pd.to_datetime(row.get("period_end"), errors="coerce")
+    if pd.notna(lease) and pd.notna(end) and end <= lease <= end + pd.Timedelta(days=365):
+        f.append((2, "Biggest tenant's lease ends within 12 months"))
+    # Advances on a loan that is current or under 30 days late are usually just payment timing, so only flag them otherwise.
+    if (num("advances") or 0) > 0 and status not in ("", "Current", "In grace period", "Late, under 30 days"):
+        f.append((2, "Servicer is covering missed payments"))
+    m = num("months_to_maturity")
+    if m is not None and 0 <= m <= 12 and not row.get("matured_unpaid"):
+        f.append((1, "Due within 12 months"))
+    if str(row.get("modified")).lower() == "true":
+        f.append((1, "Loan has been modified"))
+    return f
 
 
-def top_loans(df: pd.DataFrame, per_county: int = 15) -> dict:
+def _tidy(v):
+    """Filers sometimes send characters SEC stores as '??' (e.g. 'Caf??')."""
+    if isinstance(v, str):
+        v = v.replace("Caf??", "Café").replace("??", "")
+        v = re.sub(r"(\(\d+\))+$", "", v).strip()  # footnote markers like "Aventura Mall(2)(33)"
+    return v
+
+
+def top_loans(df: pd.DataFrame, per_county: int = 15, coming_due: int = 8) -> dict:
+    """Per county: properties with warning signs (worst first), then the biggest loans due within
+    24 months that show no warning sign. Each property carries its plain-English flags."""
     d = df[df["active"] & df["fips"].notna() & (df["balance"] > 0)].copy()
     if d.empty:
         return {}
-    d["stress"] = d.apply(stress_rank, axis=1)
+    flags = d.apply(risk_flags, axis=1)
+    d["flags"] = flags.map(lambda fl: [[sv, t] for sv, t in sorted(fl, key=lambda x: -x[0])])
+    d["severity"] = flags.map(lambda fl: max([s for s, _ in fl], default=0))
+    d["stress"] = flags.map(lambda fl: sum(s * s for s, _ in fl if s >= 2))
     # Collapse split notes on the same building across trusts.
     agg = d.groupby(["fips", "property_key"]).agg(
         property_name=("property_name", "first"), city=("city", "first"), state=("state", "first"),
@@ -100,14 +150,20 @@ def top_loans(df: pd.DataFrame, per_county: int = 15) -> dict:
         occupancy=("occupancy", "first"), maturity=("maturity_effective", "max"),
         months_to_maturity=("months_to_maturity", "max"), payment_status=("payment_status_desc", "first"),
         special_servicing=("special_servicing", "max"), workout=("workout_desc", "first"),
-        watchlist_reasons=("watchlist_reasons", "first"), financials_end=("financials_end", "first"),
-        stress=("stress", "max"), deals=("deal", lambda x: sorted(set(x))[:5]), tenant=("tenant1", "first"),
+        financials_end=("financials_end", "first"), severity=("severity", "max"), stress=("stress", "max"),
+        flags=("flags", lambda x: max(x, key=len)), deals=("deal", lambda x: sorted(set(x))[:5]),
+        tenant=("tenant1", "first"),
     ).reset_index()
-    agg = agg.sort_values(["fips", "stress", "balance"], ascending=[True, False, False])
+    agg["list"] = np.where(agg["severity"] >= 2, "warning",
+                           np.where(agg["months_to_maturity"].between(-12, 24), "due", ""))
+    agg = agg.sort_values(["fips", "severity", "stress", "balance"], ascending=[True, False, False, False])
     out = {}
     for f, g in agg.groupby("fips"):
-        recs = g.head(per_county).drop(columns=["fips", "property_key"]).to_dict("records")
-        out[f] = [{k: _clean(v) for k, v in r.items()} for r in recs]
+        warn = g[g["list"] == "warning"].head(per_county)
+        due = g[g["list"] == "due"].sort_values("balance", ascending=False).head(coming_due)
+        recs = pd.concat([warn, due]).drop(columns=["fips", "property_key", "stress"]).to_dict("records")
+        if recs:
+            out[f] = [{k: _tidy(_clean(v)) for k, v in r.items()} for r in recs]
     return out
 
 

@@ -90,3 +90,18 @@ def test_county_detail_wall():
     assert det["00002"]["wall"]["2026 or past due"] == [30000000, 30000000]
     assert det["00001"]["types"]["OF"][0] == 10000000
     assert det["00001"]["occ_now"] < det["00001"]["occ_issue"]
+
+
+def test_risk_flags_plain_english():
+    from engine.build import risk_flags, _tidy
+    healthy = {"dscr": 1.8, "occupancy": 0.95, "occ_at_issue": 0.96, "payment_status_desc": "Current",
+               "advances": 500.0, "months_to_maturity": 30.0, "property_type_name": "Office"}
+    assert [s for s, _ in risk_flags(healthy)] == []
+    bad = dict(healthy, dscr=0.9, occupancy=0.6, delinquent_30p=True, payment_status_desc="90+ days late")
+    texts = [t for _, t in risk_flags(bad)]
+    assert "90+ days late" in texts and any("DSCR 0.90" in t for t in texts)
+    assert any("Occupancy down 36 points" in t for t in texts)
+    hotel = dict(healthy, property_type_name="Hotel", occupancy=0.70, occ_at_issue=0.75)
+    assert risk_flags(hotel) == []
+    assert _tidy("Front Porch Caf??") == "Front Porch Café"
+    assert _tidy("Aventura Mall(2)(33)") == "Aventura Mall"

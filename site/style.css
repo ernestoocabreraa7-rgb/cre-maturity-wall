@@ -166,3 +166,9 @@ details summary { cursor: pointer; font-weight: 650; }
   .stat { min-width: 0; flex: 1 1 40%; }
   .legend .sw div, .legend .lb span { width: 28px; }
 }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.tag { font-size: 11px; border-radius: 4px; padding: 1px 6px; line-height: 1.5; border: 1px solid transparent; }
+.tag.s3 { background: rgba(235,98,99,.16); color: #ff8a8a; border-color: rgba(235,98,99,.35); }
+.tag.s2 { background: rgba(240,112,63,.14); color: #f59a72; border-color: rgba(240,112,63,.3); }
+.tag.s1 { background: var(--surface-2); color: var(--ink-2); border-color: var(--line); }
+.note .tag { padding: 0 4px; }

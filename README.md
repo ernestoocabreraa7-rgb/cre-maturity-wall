@@ -55,7 +55,7 @@ from Census 2024 cartographic boundaries via the **Build map geometry** workflow
 
 * `county_metrics.json`: one entry per county (FIPS code), grouped by layer. This is what the map loads.
 * `county_metrics.csv`: same data as one flat table, for spreadsheets.
-* `top_loans.json`: the 15 most stressed CMBS properties in each county, for the click-through panel.
+* `top_loans.json`: per county, up to 15 CMBS properties with warning signs (each with plain-English flags, worst first) plus the 8 biggest healthy-looking loans due within 24 months.
 * `manifest.json`: as-of dates, coverage and any errors for every source.
 * `cmbs_unmatched.csv`: CMBS properties the engine could not place in a county (to fix by hand).
 * `cmbs_county_detail.json`: per county maturity wall by year, balance by property type, occupancy and DSCR at issue vs now.
