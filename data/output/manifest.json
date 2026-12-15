@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T11:07:59.796350+00:00",
+ "built_at": "2026-12-15T11:09:50.679351+00:00",
  "counties": 3222,
  "coverage": {
   "fdic": {
@@ -11,7 +11,8 @@
    "matched_counties": 3015
   },
   "qcew": {
-   "status": "missing"
+   "rows": 3224,
+   "matched_counties": 3221
   },
   "laus": {
    "status": "missing"
@@ -24,10 +25,20 @@
    "status": "missing"
   },
   "nri": {
-   "status": "missing"
+   "rows": 3232,
+   "matched_counties": 3222
   }
  },
  "source_meta": {
+  "jobs/qcew_meta": {
+   "year": 2026,
+   "quarter": 2,
+   "counties": 3224
+  },
+  "extras/nri_meta": {
+   "file": "arcgis:National_Risk_Index_Counties",
+   "counties": 3232
+  },
   "extras/population_meta": {
    "vintage": 2025,
    "counties": 3144
@@ -75,8 +86,19 @@
    }
   },
   "jobs": {
-   "tried_at": "2026-12-15T11:07:43.045541+00:00",
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://data.bls.gov/cew/data/api/2026/2/industry/44-45.csv"
+   "tried_at": "2026-12-15T11:09:43.001087+00:00",
+   "error": null,
+   "ok_at": "2026-12-15T11:09:43.001087+00:00",
+   "result": {
+    "qcew": {
+     "year": 2026,
+     "quarter": 2,
+     "counties": 3224
+    },
+    "laus": {
+     "error": "403 Client Error: Forbidden for url: https://www.bls.gov/web/metro/laucntycur14.txt"
+    }
+   }
   },
   "population": {
    "tried_at": "2026-12-15T11:07:43.355757+00:00",
@@ -88,12 +110,17 @@
    }
   },
   "sba504": {
-   "tried_at": "2026-12-15T11:07:45.023633+00:00",
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://data.sba.gov/api/3/action/package_show?id=7-a-504-foia"
+   "tried_at": "2026-12-15T11:09:43.802625+00:00",
+   "error": "RuntimeError: SBA 504 FY2010-present file not found"
   },
   "nri": {
-   "tried_at": "2026-12-15T11:07:59.327018+00:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fema.gov:443/emergency-managers/practitioners/resilience-analysis-and-planning-tool"
+   "tried_at": "2026-12-15T11:09:50.087362+00:00",
+   "error": null,
+   "ok_at": "2026-12-15T11:09:50.087362+00:00",
+   "result": {
+    "file": "arcgis:National_Risk_Index_Counties",
+    "counties": 3232
+   }
   }
  }
 }
