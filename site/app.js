@@ -324,22 +324,22 @@
     } else if (ag.fnma_loans_since_2000) out.push(`<p class="note">Fannie Mae: fewer than 3 active apartment loans here, so figures are not shown.</p>`);
     out.push(`</div>`);
 
-    // Riskiest properties
+    // Properties: warning signs first, then the biggest healthy-looking loans coming due
     let loans = d.loans || [];
     if (S.type) loans = loans.filter(x => (TYPE_BY_NAME[x.property_type] || "OT") === S.type);
-    out.push(`<div class="sec"><h3>Riskiest properties${S.type ? `: ${esc(TYPE_NAME[S.type])}` : ""}</h3>`);
-    if (loans.length) {
-      out.push(`<table class="loans"><thead><tr><th>Property</th><th class="num">Loan</th><th class="num">Due</th><th class="num">DSCR</th><th class="num">Occ.</th></tr></thead><tbody>
-        ${loans.slice(0, 10).map(x => {
-          const st = x.special_servicing ? (x.workout || "Special servicing") : x.payment_status;
-          const bad = x.special_servicing || /late|Matured, not/.test(x.payment_status || "");
-          return `<tr><td><div class="pn">${esc(title(x.property_name) || "Unnamed")}</div><div class="sub2">${esc(title(x.city) || "")} · ${esc(x.property_type || "")}${x.tenant ? ` · top tenant ${esc(title(x.tenant))}` : ""}</div>
-            <div class="status ${bad ? "bad" : ""}">${esc(st || "")}</div></td>
-            <td class="num">${money(x.balance)}</td><td class="num">${esc((x.maturity || "").slice(0, 7))}</td>
-            <td class="num">${x.dscr != null ? x.dscr.toFixed(2) : "n/a"}</td><td class="num">${pct(x.occupancy, 0)}</td></tr>`;
-        }).join("")}</tbody></table><p class="note">From the latest monthly CMBS filings. Ranked by distress, then loan size.</p>`);
-    } else out.push(`<p class="empty">No ${S.type ? esc(TYPE_NAME[S.type].toLowerCase()) + " " : ""}CMBS properties tracked here.</p>`);
+    const legacy = loans.length && !loans[0].list;
+    const warn = legacy ? loans : loans.filter(x => x.list === "warning");
+    const due = legacy ? [] : loans.filter(x => x.list === "due");
+    const tlabel = S.type ? esc(TYPE_NAME[S.type].toLowerCase()) + " " : "";
+    out.push(`<div class="sec"><h3>Properties with warning signs${S.type ? `: ${esc(TYPE_NAME[S.type])}` : ""}</h3>`);
+    if (warn.length) {
+      out.push(loanTable(warn.slice(0, 12)));
+      out.push(`<p class="note">${warn.length >= 15 ? "The 15 worst shown" : `${warn.length} ${tlabel}${warn.length === 1 ? "property" : "properties"} here`}, worst first: <span class="tag s3">red</span> = in trouble now (late, special servicer, foreclosure), <span class="tag s2">orange</span> = warning sign (DSCR under 1.10, low or falling occupancy, big lease ending, servicer advances), <span class="tag s1">gray</span> = context only.</p>`);
+    } else out.push(`<p class="empty">${cm.cmbs_balance ? `No ${tlabel}CMBS property here shows a warning sign in its latest filing.` : "No CMBS properties tracked here."}</p>`);
     out.push(`</div>`);
+    if (due.length) {
+      out.push(`<div class="sec"><h3>Biggest loans coming due (no warning signs)</h3>${loanTable(due.slice(0, 6))}<p class="note">Loans due within 24 months that look healthy today. They still need to refinance at today's rates.</p></div>`);
+    }
 
     // Bank stress
     out.push(`<div class="sec"><h3>Local bank stress</h3>`);
@@ -388,6 +388,16 @@
     }
     out.push(`<p class="note" style="margin-top:14px">Share this county: <a href="#${f}">${esc(location.origin + location.pathname)}#${f}</a></p>`);
     return out.join("");
+  }
+  function loanTable(rows) {
+    return `<table class="loans"><thead><tr><th>Property</th><th class="num">Loan</th><th class="num">Due</th><th class="num">DSCR</th><th class="num">Occ.</th></tr></thead><tbody>
+      ${rows.map(x => {
+        const fl = (x.flags || []).map(f => Array.isArray(f) ? f : [2, f]);
+        return `<tr><td><div class="pn">${esc(title(x.property_name) || "Unnamed")}</div><div class="sub2">${esc(title(x.city) || "")} · ${esc(x.property_type || "")}${x.tenant ? ` · top tenant ${esc(title(x.tenant))}` : ""}</div>
+          ${fl.length ? `<div class="tags">${fl.map(([sv, t]) => `<span class="tag s${sv}">${esc(t)}</span>`).join("")}</div>` : ""}</td>
+          <td class="num">${money(x.balance)}</td><td class="num">${esc((x.maturity || "").slice(0, 7))}</td>
+          <td class="num">${x.dscr != null ? x.dscr.toFixed(2) : "n/a"}</td><td class="num">${x.occupancy ? pct(x.occupancy, 0) : "n/a"}</td></tr>`;
+      }).join("")}</tbody></table>`;
   }
   function mini(v, k) { return `<div class="mini"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`; }
   function kv(k, v, flag) { return `<span>${esc(k)}</span><span class="${flag ? "flag" : ""}">${v}</span>`; }
