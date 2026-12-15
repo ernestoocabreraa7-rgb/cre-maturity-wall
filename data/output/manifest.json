@@ -1,0 +1,49 @@
+{
+ "built_at": "2026-12-15T11:06:35.226755+00:00",
+ "counties": 3222,
+ "coverage": {
+  "fdic": {
+   "rows": 3197,
+   "matched_counties": 3182
+  },
+  "permits": {
+   "status": "missing"
+  },
+  "qcew": {
+   "status": "missing"
+  },
+  "laus": {
+   "status": "missing"
+  },
+  "population": {
+   "status": "missing"
+  },
+  "sba504": {
+   "status": "missing"
+  },
+  "nri": {
+   "status": "missing"
+  }
+ },
+ "source_meta": {
+  "fdic/meta": {
+   "call_report_date": "20260930",
+   "sod_year": "2026",
+   "banks": 4284,
+   "counties": 3197
+  }
+ },
+ "runs": {
+  "fdic": {
+   "tried_at": "2026-12-15T11:06:35.048803+00:00",
+   "ok_at": "2026-12-15T11:06:35.048803+00:00",
+   "error": null,
+   "result": {
+    "call_report_date": "20260930",
+    "sod_year": "2026",
+    "banks": 4284,
+    "counties": 3197
+   }
+  }
+ }
+}
