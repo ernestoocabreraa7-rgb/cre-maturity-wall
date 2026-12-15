@@ -54,7 +54,40 @@ def run_population(http: Http, today: date) -> dict:
 
 # ---------------------------------------------------------------- SBA 504
 
-SBA_PKG = "https://data.sba.gov/api/3/action/package_show?id=7-a-504-foia"
+SBA_PKGS = [
+    "https://data.sba.gov/api/3/action/package_show?id=0ff8e8e9-b967-4f4e-987c-6ac78c575087",
+    "https://data.sba.gov/api/3/action/package_show?id=7-a-504-foia",
+]
+SBA_PAGES = ["https://data.sba.gov/dataset/7-a-504-foia", "https://data.sba.gov/en/dataset/7-a-504-foia"]
+
+
+def _sba_504_url(http: Http) -> tuple[str, str]:
+    """Find the newest 'FOIA - 504 (FY2010-Present)' CSV: CKAN API first, dataset web page as fallback."""
+    import re
+    for u in SBA_PKGS:
+        try:
+            pkg = http.json(u, ok404=True)
+        except Exception as e:
+            log.warning("SBA package API %s failed: %s", u, e)
+            continue
+        if not pkg:
+            continue
+        res = [r for r in pkg["result"]["resources"]
+               if "504" in r.get("name", "") and "2010" in r.get("name", "") and r.get("url", "").endswith(".csv")]
+        if res:
+            res.sort(key=lambda r: r.get("name", ""))
+            return res[-1]["url"], res[-1]["name"]
+    for u in SBA_PAGES:
+        r = http.get(u, ok404=True)
+        if r is None:
+            continue
+        links = re.findall(r'href="([^"]+?foia-504[^"]*?fy2010[^"]*?\.csv)"', r.text, flags=re.I)
+        if links:
+            url = sorted(set(links))[-1]
+            if url.startswith("/"):
+                url = "https://data.sba.gov" + url
+            return url, url.rsplit("/", 1)[-1]
+    raise RuntimeError("SBA 504 FY2010-present file not found")
 
 
 def _col(df: pd.DataFrame, *names):
@@ -66,13 +99,7 @@ def _col(df: pd.DataFrame, *names):
 
 
 def run_sba504(http: Http, matcher, today: date) -> dict:
-    pkg = http.json(SBA_PKG)
-    res = [r for r in pkg["result"]["resources"]
-           if "504" in r.get("name", "") and "2010" in r.get("name", "") and r.get("url", "").endswith(".csv")]
-    if not res:
-        raise RuntimeError("SBA 504 FY2010-present file not found in package listing")
-    res.sort(key=lambda r: r.get("name", ""))
-    url, name = res[-1]["url"], res[-1]["name"]
+    url, name = _sba_504_url(http)
     path = CACHE / "sba" / url.rsplit("/", 1)[-1]
     http.cached(url, path)
     df = pd.read_csv(path, dtype=str, encoding="latin-1", low_memory=False)
@@ -121,12 +148,37 @@ NRI_COLS = {"RISK_SCORE": "nri_risk_score", "RISK_RATNG": "nri_risk_rating", "EA
             "RFLD_RISKS": "nri_river_flood_score", "ERQK_RISKS": "nri_earthquake_score"}
 
 
+NRI_FEATURES = ("https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/"
+                "National_Risk_Index_Counties/FeatureServer/0/query")
+
+
+def _nri_from_arcgis(http: Http) -> pd.DataFrame:
+    """FEMA's own ArcGIS feature service for NRI counties (the old zip link now redirects)."""
+    rows, offset = [], 0
+    while True:
+        js = http.json(NRI_FEATURES, params={"where": "1=1", "outFields": "*", "returnGeometry": "false",
+                                             "f": "json", "resultOffset": offset, "resultRecordCount": 1000})
+        feats = js.get("features", [])
+        rows.extend(f["attributes"] for f in feats)
+        if not feats or not js.get("exceededTransferLimit"):
+            break
+        offset += len(feats)
+    df = pd.DataFrame(rows)
+    df.columns = [c.upper() for c in df.columns]
+    return df.astype(str).replace({"None": None, "nan": None})
+
+
 def run_nri(http: Http) -> dict:
-    path = CACHE / "nri" / "NRI_Table_Counties.zip"
-    http.cached(NRI_URL, path, max_age_hours=24 * 30)
-    zf = zipfile.ZipFile(path)
-    name = [n for n in zf.namelist() if n.lower().endswith(".csv") and "count" in n.lower()][0]
-    df = pd.read_csv(zf.open(name), dtype=str, encoding="latin-1")
+    try:
+        df = _nri_from_arcgis(http)
+        name = "arcgis:National_Risk_Index_Counties"
+    except Exception as e:
+        log.warning("NRI feature service failed (%s), trying zip", e)
+        path = CACHE / "nri" / "NRI_Table_Counties.zip"
+        http.cached(NRI_URL, path, max_age_hours=24 * 30)
+        zf = zipfile.ZipFile(path)
+        name = [n for n in zf.namelist() if n.lower().endswith(".csv") and "count" in n.lower()][0]
+        df = pd.read_csv(zf.open(name), dtype=str, encoding="latin-1")
     out = pd.DataFrame({"fips": df["STCOFIPS"].str.zfill(5)})
     for src, dst in NRI_COLS.items():
         if src in df:

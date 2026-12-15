@@ -27,7 +27,7 @@ SLICES = [
     ("1023", "5", "financial"),
     ("1024", "5", "prof_business"),
     ("493", "5", "warehousing"),
-    ("44-45", "5", "retail"),
+    ("44_45", "5", "retail"),  # the API writes hyphenated sector codes with "_"
     ("721", "5", "accommodation"),
     ("62", "5", "health_care"),
     ("2362", "5", "nonres_construction"),
@@ -69,7 +69,11 @@ def run_qcew(http: Http, today: date) -> dict:
     merged = None
     for ind, own, name in SLICES:
         path = CACHE / "qcew" / f"{y}q{q}_{ind}.csv"
-        http.cached(QCEW.format(y=y, q=q, ind=ind), path)
+        try:
+            http.cached(QCEW.format(y=y, q=q, ind=ind), path)
+        except Exception as e:  # one missing slice should not sink the rest
+            log.warning("QCEW slice %s failed: %s", ind, e)
+            continue
         d = parse_qcew(path.read_bytes(), own).set_index("fips")
         d = d.rename(columns={"month3_emplvl": f"jobs_{name}", "avg_wkly_wage": f"wage_{name}",
                               "oty_month3_emplvl_chg": f"jobs_{name}_yoy_chg",
