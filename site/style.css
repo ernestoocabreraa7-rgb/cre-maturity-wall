@@ -174,3 +174,6 @@ details summary { cursor: pointer; font-weight: 650; }
 .note .tag { padding: 0 4px; }
 .mini.s3 .v { color: #ff8a8a; }
 .mini.s2 .v { color: #f59a72; }
+.dn { cursor: help; border-bottom: 1px dotted var(--ink-3); }
+.dn small { color: var(--ink-2); font-size: 10px; }
+.dn.bad { color: #ff8a8a; }

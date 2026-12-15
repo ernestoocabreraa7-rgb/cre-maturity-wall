@@ -103,7 +103,9 @@ def risk_flags(row) -> list[tuple[int, str]]:
     if row.get("special_servicing") and not row.get("foreclosure_or_reo"):
         f.append((3, "With the special servicer" + (f" ({workout.lower()})" if workout and workout not in ("Other", "To be determined") else "")))
     dscr = num("dscr")
-    if dscr is not None:
+    if bool(row.get("noi_negative")) and str(row.get("noi_negative")).lower() == "true":
+        f.append((2, "Property income does not cover its operating costs (negative NOI)"))
+    if dscr is not None and row.get("dscr_source") != "loan-wide":
         if dscr < 1.0:
             f.append((2, f"Income does not cover the debt payment (DSCR {dscr:.2f})"))
         elif dscr < 1.10:
@@ -132,6 +134,34 @@ def risk_flags(row) -> list[tuple[int, str]]:
     return f
 
 
+def fill_dscr(df: pd.DataFrame) -> pd.DataFrame:
+    """Say where each DSCR comes from, and fill gaps where the filing allows.
+
+    dscr_source: "latest" (most recent servicer figure), "at origination" (only the underwriting
+    figure is filed), "loan-wide" (a property in a multi-property loan with no figure of its own:
+    the loan's figure, reported on its first property), "negative income" (the property's latest
+    NOI is below zero, so servicers leave DSCR blank or report it as 0 or negative; the engine
+    drops those as invalid), or "not reported".
+    """
+    d = df.copy()
+    recent = d["dscr_is_recent"].astype(str).str.lower().eq("true") if "dscr_is_recent" in d else False
+    d["dscr_source"] = np.where(d["dscr"].notna(), np.where(recent, "latest", "at origination"), "not reported")
+    noi = pd.to_numeric(d.get("noi_recent"), errors="coerce")
+    neg = d["dscr"].isna() & (noi < 0)
+    d.loc[neg, "dscr_source"] = "negative income"
+    if {"cik", "asset_number", "property_seq"} <= set(d.columns):
+        first = (d[d["dscr"].notna()].sort_values("property_seq")
+                 .drop_duplicates(["cik", "asset_number"]).set_index(["cik", "asset_number"])["dscr"])
+        key = pd.MultiIndex.from_frame(d[["cik", "asset_number"]])
+        loan_dscr = pd.Series(first.reindex(key).to_numpy(), index=d.index)
+        nprops = d.groupby(["cik", "asset_number"])["property_seq"].transform("count")
+        fill = d["dscr"].isna() & ~neg & loan_dscr.notna() & (nprops > 1)
+        d.loc[fill, "dscr"] = loan_dscr[fill]
+        d.loc[fill, "dscr_source"] = "loan-wide"
+    d["noi_negative"] = neg
+    return d
+
+
 def _tidy(v):
     """Filers sometimes send characters SEC stores as '??' (e.g. 'Caf??')."""
     if isinstance(v, str):
@@ -146,6 +176,8 @@ def top_loans(df: pd.DataFrame, per_county: int = 15, coming_due: int = 8) -> di
     d = df[df["active"] & df["fips"].notna() & (df["balance"] > 0)].copy()
     if d.empty:
         return {}
+    if "dscr_source" not in d:
+        d = fill_dscr(d)
     flags = d["risk_flags"] if "risk_flags" in d else d.apply(risk_flags, axis=1)
     d["flags"] = flags.map(lambda fl: [[sv, t] for sv, t in sorted(fl, key=lambda x: -x[0])])
     d["severity"] = flags.map(lambda fl: max([s for s, _ in fl], default=0))
@@ -153,7 +185,7 @@ def top_loans(df: pd.DataFrame, per_county: int = 15, coming_due: int = 8) -> di
     # Collapse split notes on the same building across trusts.
     agg = d.groupby(["fips", "property_key"]).agg(
         property_name=("property_name", "first"), city=("city", "first"), state=("state", "first"),
-        property_type=("property_type_name", "first"), balance=("balance", "sum"), dscr=("dscr", "first"),
+        property_type=("property_type_name", "first"), balance=("balance", "sum"), dscr=("dscr", "first"), dscr_source=("dscr_source", "first"),
         occupancy=("occupancy", "first"), maturity=("maturity_effective", "max"),
         months_to_maturity=("months_to_maturity", "max"), payment_status=("payment_status_desc", "first"),
         special_servicing=("special_servicing", "max"), workout=("workout_desc", "first"),
@@ -218,6 +250,7 @@ def run() -> dict:
         df_cmbs["balance"] = pd.to_numeric(df_cmbs["balance"], errors="coerce")
         for c in ("dscr", "occupancy", "months_to_maturity"):
             df_cmbs[c] = pd.to_numeric(df_cmbs[c], errors="coerce")
+        df_cmbs = fill_dscr(df_cmbs)
         df_cmbs["risk_flags"] = df_cmbs.apply(risk_flags, axis=1)
         df_cmbs["risk_severity"] = df_cmbs["risk_flags"].map(lambda fl: max([sv for sv, _ in fl], default=0))
         c = cmbs_county(df_cmbs)

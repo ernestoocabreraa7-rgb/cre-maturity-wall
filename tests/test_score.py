@@ -105,3 +105,14 @@ def test_risk_flags_plain_english():
     assert risk_flags(hotel) == []
     assert _tidy("Front Porch Caf??") == "Front Porch Café"
     assert _tidy("Aventura Mall(2)(33)") == "Aventura Mall"
+
+
+def test_fill_dscr_sources():
+    from engine.build import fill_dscr
+    d = pd.DataFrame({"cik": ["1"] * 4 + ["2"], "asset_number": ["8", "8", "8", "8", "1"],
+                      "property_seq": [0, 1, 2, 3, 0], "dscr": [1.4, np.nan, np.nan, 0.9, np.nan],
+                      "dscr_is_recent": [True, False, False, True, False],
+                      "noi_recent": [1e6, -5e4, np.nan, 2e5, np.nan]})
+    out = fill_dscr(d)
+    assert list(out["dscr_source"]) == ["latest", "negative income", "loan-wide", "latest", "not reported"]
+    assert out.loc[2, "dscr"] == 1.4 and pd.isna(out.loc[1, "dscr"])
