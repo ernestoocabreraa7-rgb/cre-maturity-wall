@@ -1,0 +1,51 @@
+name: Build map geometry
+
+# One-off: downloads Census 2024 cartographic county and state boundaries (current FIPS codes,
+# including Connecticut planning regions), projects them to an Albers USA layout with Alaska,
+# Hawaii and Puerto Rico insets, and commits site/geo/us.topo.json. Re-run only if boundaries change.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/geometry.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Download Census boundaries
+        run: |
+          mkdir -p /tmp/geo && cd /tmp/geo
+          for f in cb_2024_us_county_5m cb_2024_us_state_5m; do
+            curl -fsSL --retry 5 -o $f.zip "https://www2.census.gov/geo/tiger/GENZ2024/shp/$f.zip"
+            unzip -o -q $f.zip
+          done
+          ls -la
+      - name: Build TopoJSON
+        run: |
+          mkdir -p site/geo
+          npx -y mapshaper@0.6 \
+            -i /tmp/geo/cb_2024_us_county_5m.shp /tmp/geo/cb_2024_us_state_5m.shp combine-files \
+            -rename-layers counties,states \
+            -filter 'Number(STATEFP) < 60 || STATEFP == "72"' target=counties \
+            -filter 'Number(STATEFP) < 60 || STATEFP == "72"' target=states \
+            -proj albersusa +PR target=counties,states \
+            -simplify 12% keep-shapes target=counties,states \
+            -filter-fields GEOID,NAME target=counties \
+            -filter-fields STUSPS,NAME target=states \
+            -o site/geo/us.topo.json format=topojson id-field=GEOID,STUSPS quantization=40000 target=counties,states
+          ls -la site/geo
+      - name: Commit
+        run: |
+          git config user.name "data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/geo/us.topo.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Map geometry: Census 2024 counties and states, Albers USA"
+          git push

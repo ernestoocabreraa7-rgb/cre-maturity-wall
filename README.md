@@ -1,4 +1,9 @@
-# Maturity Wall Live: data engine
+# Maturity Wall Live
+
+A free, daily-updated map of commercial real estate (CRE) stress in every US county.
+The website lives in `site/` and is published to GitHub Pages after every data refresh.
+
+## Data engine
 
 This repo downloads free public data on US commercial real estate (CRE) stress, cleans it,
 matches everything to counties, and writes map-ready files. A GitHub Action runs it every
@@ -19,6 +24,33 @@ weekday morning, so the data stays current without anyone touching it.
 | Small-business CRE loans | SBA 504 loan file | Active owner-occupied CRE loans and charge-offs by county | Quarterly |
 | Climate and insurance risk | FEMA National Risk Index | Natural hazard risk score and expected annual building losses | Static |
 
+## County stress score (`engine/score.py`)
+
+Every county gets a 0-100 score: the share of US counties it is more stressed than. Bands: Low (under 40),
+Elevated (40-70), High (70-90), Severe (top 10%). It blends three pillars, each a weighted average of
+percentile ranks:
+
+| Pillar | Weight | Measures |
+|---|---|---|
+| Loan risk | 50% | CMBS balance distressed (special servicing, 30+ days late, foreclosure/REO, matured unpaid); due within 24 months; due within 24 months with DSCR under 1.25 or occupancy under 80%; DSCR under 1.0; watchlist triggers; occupancy lost since issue. Fannie Mae apartment county totals (seriously delinquent, DSCR under 1.0, due in 24 months) blend in by balance. |
+| Bank stress | 25% | Local banks' CRE loans to capital, deposits at banks over the 300% CRE and 100% construction flags, CRE noncurrent and past-due rates |
+| Supply vs demand | 25% | Job growth, office-using job growth, change in unemployment, apartment permits per 1,000 residents and per net new job, population growth, domestic migration |
+
+Small samples are pulled toward the national value (credibility weighting by loan count, population or
+deposits) and ranked against well-measured counties, so one bad loan cannot top the list. Counties with no
+tracked loans get a neutral loan pillar. Each county also gets its top three "drivers" in plain English.
+
+## Website (`site/`, `engine/site.py`)
+
+A static page (D3, no build step): shaded county map with layers (overall score, each pillar, CMBS distress,
+CMBS maturities, Fannie DSCR), property-type filters, state zoom, county search, a most-stressed list and a
+"new this week" loan event feed. Clicking a county opens its maturity wall, riskiest properties, Fannie
+apartment totals, bank stress, supply vs jobs and trend. Every county has a shareable link (`#48453`).
+
+`python -m engine.site --out _site` assembles the page and its data. The **Publish website** workflow runs
+it after each **Update data** run and deploys to GitHub Pages. Map geometry (`site/geo/us.topo.json`) comes
+from Census 2024 cartographic boundaries via the **Build map geometry** workflow.
+
 ## Output files (`data/output/`)
 
 * `county_metrics.json`: one entry per county (FIPS code), grouped by layer. This is what the map loads.
@@ -26,6 +58,11 @@ weekday morning, so the data stays current without anyone touching it.
 * `top_loans.json`: the 15 most stressed CMBS properties in each county, for the click-through panel.
 * `manifest.json`: as-of dates, coverage and any errors for every source.
 * `cmbs_unmatched.csv`: CMBS properties the engine could not place in a county (to fix by hand).
+* `cmbs_county_detail.json`: per county maturity wall by year, balance by property type, occupancy and DSCR at issue vs now.
+* `events.json`: loan events found by comparing each filing with the last one (special servicing transfers,
+  new delinquencies, foreclosures, maturity defaults, cures, new deals), kept 120 days.
+* `summary.json`: national headline numbers.
+* `data/history/*.csv`: weekly score and CMBS distress history per county.
 
 The full property-level CMBS file is too big for git and is attached to the **Latest data** release.
 
@@ -45,7 +82,7 @@ The full property-level CMBS file is too big for git and is attached to the **La
 * Bank data is spread to counties by deposits, so it is an estimate, and giant national banks
   are shown separately ("all banks") from local banks under $100B.
 * Census permits are residential only. Nonresidential construction jobs stand in for commercial building activity.
-* Fannie Mae's multifamily loan data is not included: its terms bar republishing without written consent.
+* Fannie Mae multifamily data appears only as county totals (`data/agency/fannie_county.csv`, counties with fewer than 3 active loans suppressed), built privately from Fannie Mae's Multifamily Loan Performance Data. No loan-level Fannie rows are in this repo.
 
 ## Running it
 
