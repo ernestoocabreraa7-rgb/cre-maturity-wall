@@ -25,9 +25,9 @@
   }
  },
  "jobs": {
-  "tried_at": "2026-12-15T11:43:05.137785+00:00",
+  "tried_at": "2026-12-15T11:46:56.778916+00:00",
   "error": null,
-  "ok_at": "2026-12-15T11:43:05.137785+00:00",
+  "ok_at": "2026-12-15T11:46:56.778916+00:00",
   "result": {
    "qcew": {
     "year": 2026,
@@ -35,7 +35,8 @@
     "counties": 3224
    },
    "laus": {
-    "error": "404 Client Error: Not Found for url: https://www.bls.gov/web/metro/laucntycur14.txt"
+    "month": "2026-09",
+    "counties": 3221
    }
   }
  },
@@ -49,7 +50,7 @@
   }
  },
  "sba504": {
-  "tried_at": "2026-12-15T11:45:12.320225+00:00",
+  "tried_at": "2026-12-15T11:49:03.556480+00:00",
   "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
  },
  "nri": {
