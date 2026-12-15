@@ -111,7 +111,9 @@ def parse_laus(text: str) -> pd.DataFrame:
 
 
 def run_laus(http: Http) -> dict:
-    r = http.get(LAUS)
+    # www.bls.gov wants a User-Agent that names a contact; data.bls.gov (QCEW) is fine with the generic one.
+    from ..common import user_agent
+    r = http.get(LAUS, headers={"User-Agent": user_agent()})
     df = parse_laus(r.text)
     last = df["period"].max()
     yago = last - pd.DateOffset(years=1)

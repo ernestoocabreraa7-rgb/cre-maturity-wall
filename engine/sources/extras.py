@@ -58,7 +58,13 @@ SBA_PKGS = [
     "https://data.sba.gov/api/3/action/package_show?id=0ff8e8e9-b967-4f4e-987c-6ac78c575087",
     "https://data.sba.gov/api/3/action/package_show?id=7-a-504-foia",
 ]
-SBA_PAGES = ["https://data.sba.gov/dataset/7-a-504-foia", "https://data.sba.gov/en/dataset/7-a-504-foia"]
+SBA_PAGES = [
+    # Resource pages of the "FOIA - 504 (FY2010-Present)" file (updated in place each quarter).
+    "https://data.sba.gov/en/dataset/7-a-504-foia/resource/4ad7f0f1-9da6-4d90-8bdb-89a6f821a1a9",
+    "https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468",
+    "https://data.sba.gov/dataset/7-a-504-foia",
+    "https://data.sba.gov/en/dataset/7-a-504-foia",
+]
 
 
 def _sba_504_url(http: Http) -> tuple[str, str]:
@@ -81,7 +87,9 @@ def _sba_504_url(http: Http) -> tuple[str, str]:
         r = http.get(u, ok404=True)
         if r is None:
             continue
-        links = re.findall(r'href="([^"]+?foia-504[^"]*?fy2010[^"]*?\.csv)"', r.text, flags=re.I)
+        links = [l for l in re.findall(r'href="([^"]+?\.csv)"', r.text, flags=re.I)
+                 if "504" in l and "2010" in l.lower()]
+        log.info("SBA page %s: %d candidate links", u, len(links))
         if links:
             url = sorted(set(links))[-1]
             if url.startswith("/"):
