@@ -429,7 +429,11 @@ def combine(state: dict, today: date) -> pd.DataFrame:
 def load_latest() -> pd.DataFrame:
     p = OUT / "properties_latest.csv.gz"
     if not p.exists():
-        return pd.DataFrame()
+        # Not in git: rebuild from the per-trust files in the download cache (runs that skip CMBS need this).
+        state = read_json(STATE_FILE, None)
+        if not state or combine(state, date.today()).empty:
+            log.warning("no CMBS property file and no cached trust files; CMBS layer left empty")
+            return pd.DataFrame()
     df = pd.read_csv(p, dtype={"fips": str, "zip": str, "cik": str, "payment_status": str, "workout_code": str},
                      low_memory=False)
     for c in ("delinquent_30p", "matured_unpaid", "special_servicing", "foreclosure_or_reo", "defeased",
