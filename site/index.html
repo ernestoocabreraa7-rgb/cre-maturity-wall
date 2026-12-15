@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maturity Wall Live: US commercial real estate stress by county</title>
+<meta name="description" content="A free, daily-updated map of commercial real estate stress in every US county: CMBS loans coming due, distressed properties, local bank CRE exposure, and apartment supply vs jobs.">
+<meta property="og:title" content="Maturity Wall Live">
+<meta property="og:description" content="Commercial real estate stress in every US county, rebuilt every morning from SEC, FDIC, Fannie Mae, Census and BLS data.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Maturity Wall Live</h1>
+    <p class="sub">Commercial real estate stress in every US county, rebuilt every morning from public loan, bank and market data.</p>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<main class="layout">
+  <aside class="side">
+    <section class="controls">
+      <label class="ctl">Map shows
+        <select id="layer"></select>
+      </label>
+      <div class="ctl">Property type <span class="hint" id="typeHint"></span>
+        <div class="chips" id="types"></div>
+      </div>
+      <div class="row2">
+        <label class="ctl">State
+          <select id="state"><option value="">All of the US</option></select>
+        </label>
+        <label class="ctl">Find a county
+          <input id="search" list="countyList" placeholder="e.g. Travis, TX" autocomplete="off">
+          <datalist id="countyList"></datalist>
+        </label>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 id="topTitle">Most stressed counties</h2>
+      <p class="note">Counties with at least 5 tracked loans.</p>
+      <ol class="toplist" id="toplist"></ol>
+    </section>
+
+    <section class="block">
+      <h2 id="feedTitle">New this week</h2>
+      <p class="note" id="feedNote"></p>
+      <ul class="feed" id="feed"></ul>
+    </section>
+
+    <section class="block">
+      <details>
+        <summary>How the stress score works</summary>
+        <div class="method">
+          <p>Each county gets a score from 0 to 100: the share of US counties it is more stressed than. It blends three parts:</p>
+          <ul>
+            <li><b>Loan risk (50%)</b>: from every loan in public CMBS deals (SEC filings) and Fannie Mae apartment loan totals: balance in special servicing, late or in foreclosure; balance coming due within 24 months, and how much of that has weak income or occupancy; DSCR under 1.0; watchlist triggers; occupancy lost since the loan was made.</li>
+            <li><b>Bank stress (25%)</b>: local banks' CRE loans vs capital (regulators look hard above 300%), deposits at banks over that line, and CRE loans that are late or noncurrent (FDIC call reports, spread to counties by branch deposits).</li>
+            <li><b>Supply vs demand (25%)</b>: job growth, office-using jobs, change in unemployment, apartments permitted per resident and per new job, population growth and migration (Census, BLS).</li>
+          </ul>
+          <p>Measures that rest on little data (a few loans, a small county) are pulled toward the national average before ranking, so one bad loan cannot top the list. Counties with no tracked loans get a neutral loan score.</p>
+          <p><b>Limits</b>: public CMBS covers SEC-registered deals since late 2016, not bank, life company, debt fund or private CMBS loans. Loan financials are often 6 to 18 months old. This is a screening tool, not investment advice.</p>
+        </div>
+      </details>
+      <p class="note" id="sources"></p>
+    </section>
+  </aside>
+
+  <section class="mapwrap">
+    <div id="map" aria-label="US county map"></div>
+    <div class="legend" id="legend"></div>
+    <div class="zoom">
+      <button id="zin" title="Zoom in" aria-label="Zoom in">+</button>
+      <button id="zout" title="Zoom out" aria-label="Zoom out">&minus;</button>
+      <button id="zreset" title="Whole US" aria-label="Show the whole US">US</button>
+    </div>
+    <div class="tip" id="tip" role="tooltip"></div>
+  </section>
+
+  <aside class="panel" id="panel" aria-live="polite">
+    <div class="panel-empty" id="panelEmpty">
+      <h2>Click any county</h2>
+      <p>See its loans coming due, the riskiest properties, local bank stress, apartment supply vs jobs, and how things have moved since the loans were made.</p>
+      <p class="note">Tip: every county has its own link, so you can share exactly what you are looking at.</p>
+    </div>
+    <div id="panelBody" hidden></div>
+  </aside>
+</main>
+
+<footer class="foot">
+  Data: SEC EDGAR (CMBS Form ABS-EE), Fannie Mae Multifamily Loan Performance Data (county totals only), FDIC, Census Bureau, BLS, FEMA.
+  Not affiliated with any of them. Not investment advice.
+  <a href="data/county_metrics.csv" download>Download all county data (CSV)</a> &middot;
+  <a href="https://github.com/ernestoocabreraa7-rgb/cre-maturity-wall">Source code</a>
+</footer>
+
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

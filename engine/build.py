@@ -16,6 +16,7 @@ import pandas as pd
 
 from .common import DATA, log, read_json, write_csv, write_json
 from .geo import load_counties
+from . import insights, score
 from .sources import cmbs
 
 OUT = DATA / "output"
@@ -134,11 +135,13 @@ SOURCES = [
     ("population", DATA / "extras" / "county_population.csv"),
     ("sba504", DATA / "extras" / "county_sba504.csv"),
     ("nri", DATA / "extras" / "county_nri.csv"),
+    ("agency", DATA / "agency" / "fannie_county.csv"),
 ]
 LAYERS = {
     "cmbs": "cmbs_", "banks": "bank_", "permits": "permits_", "jobs": ("jobs_", "wage_", "estabs_"),
     "unemployment": ("unemp_", "labor_force"), "population": ("population", "pop_", "domestic_"),
-    "sba504": "sba504_", "risk": "nri_", "supply_demand": ("mf_units_per_new_job",),
+    "sba504": "sba504_", "risk": "nri_", "supply_demand": ("mf_units_per_new_job", "mf_permits_per_new_job"),
+    "agency": "fnma_", "score": "score",
 }
 
 
@@ -188,6 +191,10 @@ def run() -> dict:
         base["mf_units_per_new_job"] = (base["permits_12m_units_mf"] / base["jobs_total_yoy_chg"]).where(
             base["jobs_total_yoy_chg"] > 0)
 
+    base = score.score(base, df_cmbs if len(df_cmbs) else None)
+    drivers = dict(zip(base["fips"], base.pop("score_drivers")))
+    insights.run(base, df_cmbs, drivers)
+
     write_csv(base, OUT / "county_metrics.csv")
     nested = {}
     for rec in base.to_dict("records"):
@@ -197,6 +204,8 @@ def run() -> dict:
             vals = {k: _clean(v) for k, v in rec.items() if k.startswith(prefix) and _clean(v) is not None}
             if vals:
                 entry[layer] = vals
+        if drivers.get(f):
+            entry.setdefault("score", {})["score_drivers"] = drivers[f]
         nested[f] = entry
     write_json(OUT / "county_metrics.json", nested, indent=None)
 

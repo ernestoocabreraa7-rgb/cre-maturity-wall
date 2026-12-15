@@ -1,0 +1,6 @@
+{
+ "source": "Fannie Mae Multifamily Loan Performance Data",
+ "as_of": "2026-06-01",
+ "counties": 896,
+ "note": "County totals only; counties with fewer than 3 active loans are suppressed."
+}
