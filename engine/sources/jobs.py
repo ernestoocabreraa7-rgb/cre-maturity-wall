@@ -17,7 +17,7 @@ import pandas as pd
 from ..common import CACHE, DATA, Http, log, write_csv, write_json
 
 QCEW = "https://data.bls.gov/cew/data/api/{y}/{q}/industry/{ind}.csv"
-LAUS = "https://www.bls.gov/web/metro/laucntycur14.txt"
+LAUS = "https://www.bls.gov/web/metro/laucntycur14.zip"  # zip holding a .txt or .xlsx
 OUT = DATA / "jobs"
 
 # (industry_code, own_code, short name)
@@ -113,8 +113,17 @@ def parse_laus(text: str) -> pd.DataFrame:
 def run_laus(http: Http) -> dict:
     # www.bls.gov wants a User-Agent that names a contact; data.bls.gov (QCEW) is fine with the generic one.
     from ..common import user_agent
+    import zipfile
     r = http.get(LAUS, headers={"User-Agent": user_agent()})
-    df = parse_laus(r.text)
+    zf = zipfile.ZipFile(io.BytesIO(r.content))
+    name = sorted(zf.namelist(), key=lambda n: (not n.lower().endswith(".txt"), n))[0]
+    raw = zf.read(name)
+    if name.lower().endswith((".xlsx", ".xls")):
+        x = pd.read_excel(io.BytesIO(raw), header=None, dtype=str).fillna("")
+        text = "\n".join("|".join(str(v) for v in row) for row in x.itertuples(index=False))
+    else:
+        text = raw.decode("latin-1")
+    df = parse_laus(text)
     last = df["period"].max()
     yago = last - pd.DateOffset(years=1)
     cur = df[df["period"] == last].set_index("fips")

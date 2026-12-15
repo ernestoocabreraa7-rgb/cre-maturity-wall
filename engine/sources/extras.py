@@ -72,7 +72,9 @@ def _sba_504_url(http: Http) -> tuple[str, str]:
     import re
     for u in SBA_PKGS:
         try:
-            pkg = http.json(u, ok404=True)
+            probe = http.s.get(u, timeout=60)
+            log.info("SBA probe %s -> HTTP %s", u, probe.status_code)
+            pkg = probe.json() if probe.ok else None
         except Exception as e:
             log.warning("SBA package API %s failed: %s", u, e)
             continue
