@@ -11,7 +11,7 @@ on:
         type: boolean
         default: false
       only:
-        description: "Run one source only (cmbs, fdic, permits, jobs, population, sba504, nri), blank for all"
+        description: "Sources to run, comma-separated (cmbs,fdic,permits,jobs,population,sba504,nri); blank for all that are due"
         type: string
         default: ""
 

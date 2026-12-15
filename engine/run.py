@@ -34,10 +34,15 @@ SCHEDULE = {
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--only", action="append", choices=list(SCHEDULE))
+    ap.add_argument("--only", action="append", help="source(s) to run; repeat or comma-separate: " + ", ".join(SCHEDULE))
     ap.add_argument("--build-only", action="store_true")
     ap.add_argument("--max-new-cmbs", type=int, default=None, help="cap CMBS filings processed this run")
     args = ap.parse_args(argv)
+    if args.only:
+        args.only = [x.strip() for o in args.only for x in o.split(",") if x.strip()]
+        bad = set(args.only) - set(SCHEDULE)
+        if bad:
+            ap.error(f"unknown source(s): {', '.join(sorted(bad))}")
     setup_logging()
     ensure_dirs(DATA, CACHE)
     today = date.today()
