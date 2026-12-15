@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-15T12:32:22.828234+00:00",
+ "built_at": "2026-12-15T12:51:48.372250+00:00",
  "counties": 3222,
  "coverage": {
   "cmbs": {
@@ -41,6 +41,10 @@
   "nri": {
    "rows": 3232,
    "matched_counties": 3222
+  },
+  "agency": {
+   "rows": 1596,
+   "matched_counties": 1594
   }
  },
  "source_meta": {
@@ -60,6 +64,12 @@
   "extras/population_meta": {
    "vintage": 2025,
    "counties": 3144
+  },
+  "agency/meta": {
+   "source": "Fannie Mae Multifamily Loan Performance Data",
+   "as_of": "2026-06-01",
+   "counties": 896,
+   "note": "County totals only; counties with fewer than 3 active loans are suppressed."
   },
   "fdic/meta": {
    "call_report_date": "20260930",
@@ -133,9 +143,9 @@
    "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
   },
   "nri": {
-   "tried_at": "2026-12-15T11:09:50.087362+00:00",
+   "tried_at": "2026-12-15T12:51:28.863058+00:00",
    "error": null,
-   "ok_at": "2026-12-15T11:09:50.087362+00:00",
+   "ok_at": "2026-12-15T12:51:28.863058+00:00",
    "result": {
     "file": "arcgis:National_Risk_Index_Counties",
     "counties": 3232

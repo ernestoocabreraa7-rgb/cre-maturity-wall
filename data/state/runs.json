@@ -54,9 +54,9 @@
   "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
  },
  "nri": {
-  "tried_at": "2026-12-15T11:09:50.087362+00:00",
+  "tried_at": "2026-12-15T12:51:28.863058+00:00",
   "error": null,
-  "ok_at": "2026-12-15T11:09:50.087362+00:00",
+  "ok_at": "2026-12-15T12:51:28.863058+00:00",
   "result": {
    "file": "arcgis:National_Risk_Index_Counties",
    "counties": 3232
