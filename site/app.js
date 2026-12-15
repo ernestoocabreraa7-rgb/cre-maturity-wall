@@ -400,14 +400,28 @@
     return out.join("");
   }
   function loanTable(rows) {
-    return `<table class="loans"><thead><tr><th>Property</th><th class="num">Loan</th><th class="num">Due</th><th class="num">DSCR</th><th class="num">Occ.</th></tr></thead><tbody>
+    return `<table class="loans"><thead><tr><th>Property</th><th class="num">Loan</th><th class="num">Due</th><th class="num" title="DSCR = property income ÷ mortgage payment. Under 1.0 means income does not cover the payment.">DSCR</th><th class="num">Occ.</th></tr></thead><tbody>
       ${rows.map(x => {
         const fl = (x.flags || []).map(f => Array.isArray(f) ? f : [2, f]);
         return `<tr><td><div class="pn">${esc(title(x.property_name) || "Unnamed")}</div><div class="sub2">${esc(title(x.city) || "")} · ${esc(x.property_type || "")}${x.tenant ? ` · top tenant ${esc(title(x.tenant))}` : ""}</div>
           ${fl.length ? `<div class="tags">${fl.map(([sv, t]) => `<span class="tag s${sv}">${esc(t)}</span>`).join("")}</div>` : ""}</td>
           <td class="num">${money(x.balance)}</td><td class="num">${esc((x.maturity || "").slice(0, 7))}</td>
-          <td class="num">${x.dscr != null ? x.dscr.toFixed(2) : "n/a"}</td><td class="num">${x.occupancy ? pct(x.occupancy, 0) : "n/a"}</td></tr>`;
+          <td class="num">${dscrCell(x)}</td><td class="num">${x.occupancy ? pct(x.occupancy, 0) : "n/a"}</td></tr>`;
       }).join("")}</tbody></table>`;
+  }
+  const DSCR_NOTE = {
+    "at origination": "Only the DSCR from when the loan was made is in the filing; the servicer has not reported a newer one.",
+    "loan-wide": "This property is one of several backing a single loan. The filing gives DSCR for the whole loan, not this building.",
+    "negative income": "The property's latest income is below its operating costs, so there is nothing left to pay the mortgage. Servicers leave DSCR blank in that case.",
+    "not reported": "The servicer has not filed financials for this property yet (common for new loans or when the borrower has not sent statements).",
+  };
+  function dscrCell(x) {
+    const src = x.dscr_source;
+    if (src === "negative income") return `<span class="dn bad" title="${esc(DSCR_NOTE[src])}">below 0</span>`;
+    if (x.dscr == null) return `<span class="dn" title="${esc(DSCR_NOTE["not reported"])}">not reported</span>`;
+    const v = x.dscr.toFixed(2);
+    if (src === "at origination" || src === "loan-wide") return `<span class="dn" title="${esc(DSCR_NOTE[src])}">${v}<br><small>${src === "loan-wide" ? "whole loan" : "at origination"}</small></span>`;
+    return v;
   }
   function mini(v, k, cls = "") { return `<div class="mini ${cls}"><div class="v">${v}</div><div class="k">${esc(k)}</div></div>`; }
   function kv(k, v, flag) { return `<span>${esc(k)}</span><span class="${flag ? "flag" : ""}">${v}</span>`; }
