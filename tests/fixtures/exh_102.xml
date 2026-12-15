@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assetData xmlns="http://www.sec.gov/edgar/document/absee/cmbs/assetdata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<assets>
+<assetTypeNumber>Prospectus Loan ID</assetTypeNumber><assetNumber>1</assetNumber>
+<reportingPeriodBeginningDate>11-13-2026</reportingPeriodBeginningDate><reportingPeriodEndDate>12-11-2026</reportingPeriodEndDate>
+<originatorName>Bank A</originatorName><originationDate>10-15-2016</originationDate>
+<originalLoanAmount>50000000.00</originalLoanAmount><maturityDate>06-06-2027</maturityDate>
+<interestOnlyIndicator>true</interestOnlyIndicator><NumberProperties>1</NumberProperties>
+<property>
+<propertyName>590 Middlefield Office</propertyName><propertyCity>Palo Alto</propertyCity><propertyState>CA</propertyState>
+<propertyZip>94301</propertyZip><propertyCounty>Santa Clara</propertyCounty><propertyTypeCode>OF</propertyTypeCode>
+<netRentableSquareFeetNumber>100000</netRentableSquareFeetNumber><valuationSecuritizationAmount>80000000</valuationSecuritizationAmount>
+<physicalOccupancySecuritizationPercentage>0.95</physicalOccupancySecuritizationPercentage>
+<mostRecentPhysicalOccupancyPercentage>.60000000</mostRecentPhysicalOccupancyPercentage>
+<propertyStatusCode>6</propertyStatusCode>
+<mostRecentDebtServiceCoverageNetCashFlowpercentage>0.56</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+<mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+<largestTenant>BigCo</largestTenant><squareFeetLargestTenantNumber>60000</squareFeetLargestTenantNumber>
+<leaseExpirationLargestTenantDate>03-31-2027</leaseExpirationLargestTenantDate>
+</property>
+<reportPeriodEndActualBalanceAmount>48000000.00</reportPeriodEndActualBalanceAmount>
+<paymentStatusLoanCode>1</paymentStatusLoanCode>
+<mostRecentSpecialServicerTransferDate>08-01-2026</mostRecentSpecialServicerTransferDate>
+<workoutStrategyCode>13</workoutStrategyCode>
+</assets>
+<assets>
+<assetNumber>2</assetNumber><reportingPeriodEndDate>12-11-2026</reportingPeriodEndDate>
+<maturityDate>11-06-2031</maturityDate><NumberProperties>2</NumberProperties>
+<property><propertyName>Galleria A</propertyName><propertyState>MO</propertyState><propertyCounty>Saint Louis</propertyCounty><propertyZip>63117</propertyZip><propertyTypeCode>RT</propertyTypeCode><valuationSecuritizationAmount>30000000</valuationSecuritizationAmount><debtServiceCoverageNetCashFlowSecuritizationPercentage>1.80</debtServiceCoverageNetCashFlowSecuritizationPercentage></property>
+<property><propertyName>Apts B</propertyName><propertyState>MO</propertyState><propertyCounty>St. Louis City</propertyCounty><propertyTypeCode>MF</propertyTypeCode><valuationSecuritizationAmount>10000000</valuationSecuritizationAmount><propertyStatusCode>6</propertyStatusCode></property>
+<reportPeriodEndActualBalanceAmount>20000000.00</reportPeriodEndActualBalanceAmount>
+<paymentStatusLoanCode>0</paymentStatusLoanCode>
+<mostRecentSpecialServicerTransferDate>06-16-2020</mostRecentSpecialServicerTransferDate>
+<mostRecentMasterServicerReturnDate>05-17-2022</mostRecentMasterServicerReturnDate>
+</assets>
+<assets>
+<assetNumber>3</assetNumber><reportingPeriodEndDate>12-11-2026</reportingPeriodEndDate><maturityDate>01-01-2030</maturityDate>
+<property><propertyName>Defeased Tower</propertyName><propertyState>NY</propertyState><propertyCounty>Manhattan</propertyCounty><propertyTypeCode>OF</propertyTypeCode><propertyStatusCode>3</propertyStatusCode></property>
+<reportPeriodEndActualBalanceAmount>10000000.00</reportPeriodEndActualBalanceAmount><paymentStatusLoanCode>0</paymentStatusLoanCode>
+</assets>
+</assetData>

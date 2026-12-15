@@ -1,0 +1,211 @@
+"""Join every source into one map-ready table per county.
+
+Outputs (data/output/):
+  county_metrics.csv    one row per county, every metric, flat columns
+  county_metrics.json   same, keyed by FIPS, grouped by layer (what the map loads)
+  top_loans.json        up to 15 most stressed CMBS properties per county (for the click panel)
+  manifest.json         as-of date and coverage for each source
+"""
+from __future__ import annotations
+
+import json
+import math
+
+import numpy as np
+import pandas as pd
+
+from .common import DATA, log, read_json, write_csv, write_json
+from .geo import load_counties
+from .sources import cmbs
+
+OUT = DATA / "output"
+TYPES = ["Office", "Retail", "Multifamily", "Hotel", "Industrial", "Mixed use", "Self storage", "Healthcare",
+         "Manufactured housing", "Other"]
+
+
+def _slug(t: str) -> str:
+    return t.lower().replace(" ", "_")
+
+
+def cmbs_county(df: pd.DataFrame) -> pd.DataFrame:
+    d = df[df["active"] & df["fips"].notna() & (df["balance"] > 0)].copy()
+    if d.empty:
+        return pd.DataFrame(columns=["fips"])
+    b = d["balance"]
+    flags = {
+        "maturing_12m": d["months_to_maturity"].between(-12, 12),
+        "maturing_24m": d["months_to_maturity"].between(-12, 24),
+        "dscr_below_1": d["dscr"] < 1.0,
+        "delinquent_30p": d["delinquent_30p"],
+        "special_servicing": d["special_servicing"],
+        "watchlist_proxy": d["watchlist_proxy"],
+        "distressed": d["distressed"],
+        "foreclosure_reo": d["foreclosure_or_reo"],
+    }
+    for k, m in flags.items():
+        d[f"bal_{k}"] = b.where(m.fillna(False), 0)
+    for t in TYPES:
+        d[f"bal_type_{_slug(t)}"] = b.where(d["property_type_name"] == t, 0)
+    d["w_dscr"] = (d["dscr"].clip(upper=5) * b).where(d["dscr"].notna())
+    d["w_dscr_b"] = b.where(d["dscr"].notna())
+    d["w_occ"] = (d["occupancy"] * b).where(d["occupancy"].notna())
+    d["w_occ_b"] = b.where(d["occupancy"].notna())
+    g = d.groupby("fips")
+    sums = g[[c for c in d.columns if c.startswith(("bal_", "w_"))]].sum()
+    out = pd.DataFrame(index=sums.index)
+    out["cmbs_properties"] = g["property_key"].nunique()
+    out["cmbs_loans"] = g.apply(lambda x: x[["cik", "asset_number"]].drop_duplicates().shape[0], include_groups=False)
+    out["cmbs_balance"] = g["balance"].sum()
+    for k in flags:
+        out[f"cmbs_bal_{k}"] = sums[f"bal_{k}"]
+        out[f"cmbs_share_{k}"] = sums[f"bal_{k}"] / out["cmbs_balance"]
+    for t in TYPES:
+        out[f"cmbs_bal_{_slug(t)}"] = sums[f"bal_type_{_slug(t)}"]
+    out["cmbs_wavg_dscr"] = sums["w_dscr"] / sums["w_dscr_b"].replace(0, np.nan)
+    out["cmbs_wavg_occupancy"] = sums["w_occ"] / sums["w_occ_b"].replace(0, np.nan)
+    off = d[d["property_type_name"] == "Office"]
+    if len(off):
+        og = off.groupby("fips")
+        out["cmbs_office_share_distressed"] = og.apply(
+            lambda x: x.loc[x["distressed"], "balance"].sum() / x["balance"].sum(), include_groups=False)
+    return out.reset_index()
+
+
+def stress_rank(row: pd.Series) -> float:
+    s = 0.0
+    s += 5 if row.get("foreclosure_or_reo") else 0
+    s += 4 if row.get("delinquent_30p") else 0
+    s += 3 if row.get("special_servicing") else 0
+    s += 3 if row.get("matured_unpaid") else 0
+    dscr = row.get("dscr")
+    if isinstance(dscr, (int, float)) and not math.isnan(dscr):
+        s += 2 if dscr < 1.0 else (1 if dscr < 1.25 else 0)
+    s += 1 if row.get("watchlist_proxy") else 0
+    m = row.get("months_to_maturity")
+    if isinstance(m, (int, float)) and not math.isnan(m) and m <= 24:
+        s += 1
+    return s
+
+
+def top_loans(df: pd.DataFrame, per_county: int = 15) -> dict:
+    d = df[df["active"] & df["fips"].notna() & (df["balance"] > 0)].copy()
+    if d.empty:
+        return {}
+    d["stress"] = d.apply(stress_rank, axis=1)
+    # Collapse split notes on the same building across trusts.
+    agg = d.groupby(["fips", "property_key"]).agg(
+        property_name=("property_name", "first"), city=("city", "first"), state=("state", "first"),
+        property_type=("property_type_name", "first"), balance=("balance", "sum"), dscr=("dscr", "first"),
+        occupancy=("occupancy", "first"), maturity=("maturity_effective", "max"),
+        months_to_maturity=("months_to_maturity", "max"), payment_status=("payment_status_desc", "first"),
+        special_servicing=("special_servicing", "max"), workout=("workout_desc", "first"),
+        watchlist_reasons=("watchlist_reasons", "first"), financials_end=("financials_end", "first"),
+        stress=("stress", "max"), deals=("deal", lambda x: sorted(set(x))[:5]), tenant=("tenant1", "first"),
+    ).reset_index()
+    agg = agg.sort_values(["fips", "stress", "balance"], ascending=[True, False, False])
+    out = {}
+    for f, g in agg.groupby("fips"):
+        recs = g.head(per_county).drop(columns=["fips", "property_key"]).to_dict("records")
+        out[f] = [{k: _clean(v) for k, v in r.items()} for r in recs]
+    return out
+
+
+def _clean(v):
+    if isinstance(v, float):
+        return None if math.isnan(v) else round(v, 4)
+    if isinstance(v, (np.integer,)):
+        return int(v)
+    if isinstance(v, (np.floating,)):
+        return None if np.isnan(v) else round(float(v), 4)
+    if isinstance(v, (np.bool_,)):
+        return bool(v)
+    if isinstance(v, pd.Timestamp):
+        return v.strftime("%Y-%m-%d")
+    if v is pd.NaT:
+        return None
+    return v
+
+
+SOURCES = [
+    ("fdic", DATA / "fdic" / "county_bank_pressure.csv"),
+    ("permits", DATA / "permits" / "county_permits.csv"),
+    ("qcew", DATA / "jobs" / "county_qcew.csv"),
+    ("laus", DATA / "jobs" / "county_unemployment.csv"),
+    ("population", DATA / "extras" / "county_population.csv"),
+    ("sba504", DATA / "extras" / "county_sba504.csv"),
+    ("nri", DATA / "extras" / "county_nri.csv"),
+]
+LAYERS = {
+    "cmbs": "cmbs_", "banks": "bank_", "permits": "permits_", "jobs": ("jobs_", "wage_", "estabs_"),
+    "unemployment": ("unemp_", "labor_force"), "population": ("population", "pop_", "domestic_"),
+    "sba504": "sba504_", "risk": "nri_", "supply_demand": ("mf_units_per_new_job",),
+}
+
+
+def run() -> dict:
+    counties = load_counties()
+    base = counties[["fips", "state", "name", "lat", "lon"]].copy()
+    coverage = {}
+
+    df_cmbs = cmbs.load_latest()
+    if len(df_cmbs):
+        df_cmbs["balance"] = pd.to_numeric(df_cmbs["balance"], errors="coerce")
+        for c in ("dscr", "occupancy", "months_to_maturity"):
+            df_cmbs[c] = pd.to_numeric(df_cmbs[c], errors="coerce")
+        c = cmbs_county(df_cmbs)
+        base = base.merge(c, on="fips", how="left")
+        active = df_cmbs[df_cmbs["active"]]
+        coverage["cmbs"] = {
+            "trusts": int(df_cmbs["cik"].nunique()),
+            "property_rows": int(len(df_cmbs)),
+            "active_balance": float(active["balance"].sum()),
+            "county_match_rate_by_balance": float(active.loc[active["fips"].notna(), "balance"].sum()
+                                                  / max(active["balance"].sum(), 1)),
+            "match_methods": active["fips_method"].value_counts(dropna=False).to_dict()
+            if "fips_method" in active else {},
+            "latest_filing": str(df_cmbs["filed"].max()),
+        }
+        write_json(OUT / "top_loans.json", top_loans(df_cmbs), indent=None)
+        unmatched = active[active["fips"].isna()][["deal", "property_name", "city", "state", "zip", "county_name",
+                                                    "balance"]]
+        write_csv(unmatched.sort_values("balance", ascending=False), OUT / "cmbs_unmatched.csv")
+
+    for name, path in SOURCES:
+        if not path.exists():
+            coverage[name] = {"status": "missing"}
+            continue
+        d = pd.read_csv(path, dtype={"fips": str})
+        d["fips"] = d["fips"].str.zfill(5)
+        d = d.drop_duplicates("fips")
+        known = d["fips"].isin(base["fips"])
+        coverage[name] = {"rows": int(len(d)), "matched_counties": int(known.sum())}
+        base = base.merge(d[known], on="fips", how="left")
+
+    # Simple cross-layer ratios for scoring in the next step.
+    if {"permits_12m_units_mf", "population"} <= set(base.columns):
+        base["permits_mf_per_1k_pop"] = base["permits_12m_units_mf"] / base["population"] * 1000
+    if {"permits_12m_units_mf", "jobs_total_yoy_chg"} <= set(base.columns):
+        base["mf_units_per_new_job"] = (base["permits_12m_units_mf"] / base["jobs_total_yoy_chg"]).where(
+            base["jobs_total_yoy_chg"] > 0)
+
+    write_csv(base, OUT / "county_metrics.csv")
+    nested = {}
+    for rec in base.to_dict("records"):
+        f = rec["fips"]
+        entry = {"name": rec["name"], "state": rec["state"], "lat": _clean(rec["lat"]), "lon": _clean(rec["lon"])}
+        for layer, prefix in LAYERS.items():
+            vals = {k: _clean(v) for k, v in rec.items() if k.startswith(prefix) and _clean(v) is not None}
+            if vals:
+                entry[layer] = vals
+        nested[f] = entry
+    write_json(OUT / "county_metrics.json", nested, indent=None)
+
+    runs = read_json(DATA / "state" / "runs.json", {})
+    metas = {}
+    for p in DATA.glob("*/*meta.json"):
+        metas[f"{p.parent.name}/{p.stem}"] = json.loads(p.read_text())
+    manifest = {"built_at": pd.Timestamp.utcnow().isoformat(), "counties": int(len(base)), "coverage": coverage,
+                "source_meta": metas, "runs": runs}
+    write_json(OUT / "manifest.json", manifest)
+    log.info("built county_metrics: %d counties, %d columns", len(base), base.shape[1])
+    return manifest

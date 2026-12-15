@@ -1,0 +1,5 @@
+.cache/
+__pycache__/
+*.part
+.pytest_cache/
+data/cmbs/properties_latest.csv.gz
