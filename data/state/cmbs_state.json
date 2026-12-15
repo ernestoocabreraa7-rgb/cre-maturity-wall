@@ -1,0 +1,3296 @@
+{
+ "cik_class": {
+  "2006654": "other",
+  "1954336": "other",
+  "1932377": "other",
+  "2006652": "other",
+  "1914281": "other",
+  "1136586": "other",
+  "1005007": "cmbs",
+  "1842012": "other",
+  "1934479": "other",
+  "2006933": "other",
+  "1946472": "other",
+  "1129987": "other",
+  "1951752": "other",
+  "1944019": "other",
+  "1347185": "other",
+  "1126530": "other",
+  "1131131": "other",
+  "1259380": "other",
+  "2158812": "cmbs",
+  "1910595": "other",
+  "2016902": "other",
+  "2153060": "cmbs",
+  "2160315": "cmbs",
+  "2161311": "other",
+  "2163490": "other",
+  "1843627": "other",
+  "1843643": "other",
+  "1843653": "other",
+  "1843657": "other",
+  "1845211": "other",
+  "1845213": "other",
+  "1903753": "other",
+  "1903756": "other",
+  "1903763": "other",
+  "1976111": "other",
+  "1999511": "other",
+  "1999671": "other",
+  "1999854": "other",
+  "1999855": "other",
+  "1999856": "other",
+  "2037952": "other",
+  "2037953": "other",
+  "2037955": "other",
+  "2037956": "other",
+  "1974820": "other",
+  "1890433": "other",
+  "2009921": "other",
+  "2067387": "other",
+  "2036081": "other",
+  "2082136": "other",
+  "1383094": "other",
+  "1133438": "other",
+  "1946521": "other",
+  "1957685": "other",
+  "1959426": "other",
+  "1968204": "other",
+  "1969339": "other",
+  "1979069": "other",
+  "1980857": "other",
+  "1991088": "other",
+  "1995430": "other",
+  "2003007": "other",
+  "2003263": "other",
+  "2013919": "other",
+  "2016948": "other",
+  "2025329": "other",
+  "2026197": "other",
+  "2029255": "other",
+  "2036780": "other",
+  "2037519": "other",
+  "2047316": "other",
+  "2049715": "other",
+  "2057719": "other",
+  "2060535": "other",
+  "2063979": "other",
+  "2071240": "other",
+  "2074530": "other",
+  "2083722": "other",
+  "2084404": "other",
+  "2089777": "other",
+  "2094950": "other",
+  "2099048": "other",
+  "2104651": "other",
+  "2116462": "other",
+  "2117307": "other",
+  "2137261": "other",
+  "2138743": "other",
+  "2142044": "other",
+  "2147611": "other",
+  "2150706": "other",
+  "2150707": "other",
+  "1260125": "other",
+  "2159643": "cmbs",
+  "1770373": "other",
+  "1929381": "other",
+  "1963240": "other",
+  "1967111": "other",
+  "1977224": "other",
+  "1987878": "other",
+  "1998559": "other",
+  "1999550": "other",
+  "2014176": "other",
+  "2020251": "other",
+  "2023756": "other",
+  "2029654": "other",
+  "2033921": "other",
+  "2042453": "other",
+  "2048913": "other",
+  "2057342": "other",
+  "2076811": "other",
+  "2082903": "other",
+  "2092555": "other",
+  "2100629": "other",
+  "2113024": "other",
+  "2137917": "other",
+  "2144097": "other",
+  "2152109": "other",
+  "1980826": "other",
+  "2010413": "other",
+  "2087070": "other",
+  "1477336": "other",
+  "1129068": "other",
+  "1244832": "other",
+  "1690110": "cmbs",
+  "2033569": "other",
+  "2049366": "other",
+  "2061777": "other",
+  "2074129": "other",
+  "2100562": "other",
+  "2120825": "other",
+  "2142914": "other",
+  "1182534": "other",
+  "2033250": "other",
+  "2016973": "other",
+  "2064615": "other",
+  "2151670": "other",
+  "2079358": "other",
+  "2096965": "other",
+  "1993977": "other",
+  "1951118": "other",
+  "1957424": "other",
+  "1998822": "other",
+  "2044492": "other",
+  "2115657": "other",
+  "1986424": "other",
+  "1778232": "cmbs",
+  "1763207": "cmbs",
+  "1787000": "cmbs",
+  "1798388": "cmbs",
+  "1789954": "cmbs",
+  "1731056": "cmbs",
+  "1810050": "cmbs",
+  "1771501": "cmbs",
+  "1710765": "cmbs",
+  "1833522": "cmbs",
+  "1742373": "cmbs",
+  "1693737": "cmbs",
+  "1704459": "cmbs",
+  "1718483": "cmbs",
+  "1763501": "cmbs",
+  "1774801": "cmbs",
+  "1693368": "cmbs",
+  "1792158": "cmbs",
+  "1814389": "cmbs",
+  "1933877": "other",
+  "1946790": "other",
+  "1955778": "other",
+  "1973043": "other",
+  "1984199": "other",
+  "1994222": "other",
+  "2002262": "other",
+  "2012786": "other",
+  "2036936": "other",
+  "2026605": "other",
+  "2047571": "other",
+  "2058316": "other",
+  "2063142": "other",
+  "2063141": "other",
+  "2099539": "other",
+  "2099540": "other",
+  "2099541": "other",
+  "2099542": "other",
+  "2004982": "cmbs",
+  "1714154": "cmbs",
+  "1961629": "cmbs",
+  "1735733": "cmbs",
+  "1702745": "cmbs",
+  "1706403": "cmbs",
+  "1114926": "other",
+  "890975": "other",
+  "2155221": "cmbs",
+  "1690255": "cmbs",
+  "1718304": "cmbs",
+  "1731044": "cmbs",
+  "1740450": "cmbs",
+  "1751874": "cmbs",
+  "1757925": "cmbs",
+  "1783287": "cmbs",
+  "1791183": "cmbs",
+  "2145996": "cmbs",
+  "1921064": "cmbs",
+  "1924870": "cmbs",
+  "1979859": "cmbs",
+  "1970781": "cmbs",
+  "1992084": "cmbs",
+  "2016841": "cmbs",
+  "1083199": "other",
+  "1439697": "other",
+  "1719959": "cmbs",
+  "1927678": "cmbs",
+  "2032772": "cmbs",
+  "1745529": "cmbs",
+  "1871630": "cmbs",
+  "1824482": "cmbs",
+  "1801338": "cmbs",
+  "2062966": "cmbs",
+  "2017898": "cmbs",
+  "1695154": "cmbs",
+  "2047638": "cmbs",
+  "1699099": "cmbs",
+  "1689111": "cmbs",
+  "1709967": "cmbs",
+  "1802215": "cmbs",
+  "2084969": "cmbs",
+  "1900454": "cmbs",
+  "1728339": "cmbs",
+  "1790013": "cmbs",
+  "1735646": "cmbs",
+  "2134864": "cmbs",
+  "1716186": "cmbs",
+  "1758901": "cmbs",
+  "1775756": "cmbs",
+  "2116726": "cmbs",
+  "1844998": "cmbs",
+  "1991192": "cmbs",
+  "2060542": "cmbs",
+  "2030476": "cmbs",
+  "2080258": "cmbs",
+  "2044630": "cmbs",
+  "1880187": "cmbs",
+  "1907059": "cmbs",
+  "1895116": "cmbs",
+  "1827183": "cmbs",
+  "1851115": "cmbs",
+  "1982178": "cmbs",
+  "1946375": "cmbs",
+  "2012265": "cmbs",
+  "1706060": "cmbs",
+  "1744982": "cmbs",
+  "1727836": "cmbs",
+  "2089470": "cmbs",
+  "1711142": "cmbs",
+  "2109998": "cmbs",
+  "1713226": "cmbs",
+  "1769322": "cmbs",
+  "1731058": "cmbs",
+  "1721905": "cmbs",
+  "1716263": "cmbs",
+  "1758292": "cmbs",
+  "1749360": "cmbs",
+  "1785812": "cmbs",
+  "1760337": "cmbs",
+  "1720748": "cmbs",
+  "1793856": "cmbs",
+  "1724177": "cmbs",
+  "1719195": "cmbs",
+  "1736862": "cmbs",
+  "1740040": "cmbs",
+  "1716602": "cmbs",
+  "1732963": "cmbs",
+  "2058145": "cmbs",
+  "2012481": "cmbs",
+  "1763502": "cmbs",
+  "2067195": "cmbs",
+  "1720474": "cmbs",
+  "1787490": "cmbs",
+  "1710261": "cmbs",
+  "1752594": "cmbs",
+  "1958501": "cmbs",
+  "1745511": "cmbs",
+  "1774962": "cmbs",
+  "1694649": "cmbs",
+  "1806944": "cmbs",
+  "1715846": "cmbs",
+  "1690577": "cmbs",
+  "1792905": "cmbs",
+  "1880921": "cmbs",
+  "1858865": "cmbs",
+  "1832874": "cmbs",
+  "1926900": "cmbs",
+  "2145539": "cmbs",
+  "1803702": "cmbs",
+  "1776086": "cmbs",
+  "1739423": "cmbs",
+  "2104049": "cmbs",
+  "1902565": "cmbs",
+  "1721373": "cmbs",
+  "1832873": "cmbs",
+  "1786008": "cmbs",
+  "1756271": "cmbs",
+  "2078775": "cmbs",
+  "1793165": "cmbs",
+  "1991524": "cmbs",
+  "2044491": "cmbs",
+  "1691198": "cmbs",
+  "1708131": "cmbs",
+  "1907570": "other",
+  "1920761": "other",
+  "1931330": "other",
+  "1938750": "other",
+  "1946318": "other",
+  "1954436": "other",
+  "1964225": "other",
+  "1975195": "other",
+  "1979451": "other",
+  "1987418": "other",
+  "1996670": "other",
+  "2005087": "other",
+  "2013062": "other",
+  "2021010": "other",
+  "2026417": "other",
+  "2035303": "other",
+  "2049379": "other",
+  "2056803": "other",
+  "2067124": "other",
+  "2078220": "other",
+  "2092528": "other",
+  "2101848": "other",
+  "2114382": "other",
+  "2132838": "other",
+  "2150254": "other",
+  "2061324": "other",
+  "2073963": "other",
+  "2086449": "other",
+  "2128772": "other",
+  "2153522": "other",
+  "1713393": "cmbs",
+  "1715824": "cmbs",
+  "1700668": "cmbs",
+  "1710360": "cmbs",
+  "1764759": "cmbs",
+  "1771200": "cmbs",
+  "1781089": "cmbs",
+  "1787001": "cmbs",
+  "1793651": "cmbs",
+  "1794303": "cmbs",
+  "1800294": "cmbs",
+  "1821946": "cmbs",
+  "1840644": "cmbs",
+  "1862080": "cmbs",
+  "1894714": "cmbs",
+  "2012263": "cmbs",
+  "2034418": "cmbs",
+  "2038432": "cmbs",
+  "2049534": "cmbs",
+  "2057363": "cmbs",
+  "2061839": "cmbs",
+  "2060845": "cmbs",
+  "2061838": "cmbs",
+  "2061932": "cmbs",
+  "2121298": "cmbs",
+  "2126766": "cmbs",
+  "2143199": "cmbs",
+  "2093117": "cmbs",
+  "1950140": "cmbs",
+  "1966434": "cmbs",
+  "1812604": "cmbs",
+  "1891818": "cmbs",
+  "2061325": "cmbs",
+  "1981769": "cmbs",
+  "1823722": "cmbs",
+  "1901814": "cmbs",
+  "1985684": "cmbs",
+  "1843823": "cmbs",
+  "1797679": "cmbs",
+  "2074653": "cmbs",
+  "1913593": "cmbs",
+  "1763001": "cmbs",
+  "1864196": "cmbs",
+  "2076111": "cmbs",
+  "2097938": "cmbs",
+  "1924780": "cmbs",
+  "2135998": "cmbs",
+  "1851817": "cmbs",
+  "2020017": "cmbs",
+  "2104401": "cmbs",
+  "2077702": "cmbs",
+  "2063020": "cmbs",
+  "2152423": "cmbs",
+  "2022685": "cmbs",
+  "2091664": "cmbs",
+  "2063021": "cmbs",
+  "1937985": "cmbs",
+  "1744707": "cmbs",
+  "2030072": "cmbs",
+  "2153909": "cmbs",
+  "2130435": "cmbs",
+  "2096187": "cmbs",
+  "1754913": "cmbs",
+  "2034721": "cmbs",
+  "1763333": "cmbs",
+  "1696707": "cmbs",
+  "1772527": "cmbs",
+  "1967945": "cmbs",
+  "1707817": "cmbs",
+  "1780131": "cmbs",
+  "1994342": "cmbs",
+  "2093119": "cmbs",
+  "1984262": "cmbs",
+  "2029929": "cmbs",
+  "1790441": "cmbs",
+  "2098047": "cmbs",
+  "1710798": "cmbs",
+  "1998392": "cmbs",
+  "1729832": "cmbs",
+  "2107796": "cmbs",
+  "1770572": "cmbs",
+  "1716187": "cmbs",
+  "2013825": "cmbs",
+  "1996001": "cmbs",
+  "1736659": "cmbs",
+  "2037111": "cmbs",
+  "2109197": "cmbs",
+  "1688957": "cmbs",
+  "1776721": "cmbs",
+  "2006370": "cmbs",
+  "1741690": "cmbs",
+  "2039768": "cmbs",
+  "1719199": "cmbs",
+  "1699462": "cmbs",
+  "2002215": "cmbs",
+  "2133003": "cmbs",
+  "1748940": "cmbs",
+  "1863688": "cmbs",
+  "1780859": "cmbs",
+  "1695924": "cmbs",
+  "1833563": "cmbs",
+  "1867467": "cmbs",
+  "1753233": "cmbs",
+  "1799385": "cmbs",
+  "2047317": "cmbs",
+  "1723291": "cmbs",
+  "1858289": "cmbs",
+  "2023106": "cmbs",
+  "1780678": "cmbs",
+  "1698685": "cmbs",
+  "1757928": "cmbs",
+  "1889297": "cmbs",
+  "1752363": "cmbs",
+  "1714679": "cmbs",
+  "2077898": "cmbs",
+  "2053102": "cmbs",
+  "1789356": "cmbs",
+  "1803858": "cmbs",
+  "1891774": "cmbs",
+  "2028411": "cmbs",
+  "2024274": "cmbs",
+  "1818654": "cmbs",
+  "1916018": "cmbs",
+  "1728085": "cmbs",
+  "1791239": "cmbs",
+  "1966002": "cmbs",
+  "2059498": "cmbs",
+  "2148615": "cmbs",
+  "1822166": "cmbs",
+  "1746406": "cmbs",
+  "1937096": "cmbs",
+  "1827054": "cmbs",
+  "1797056": "cmbs",
+  "1766367": "cmbs",
+  "2106400": "cmbs",
+  "1840121": "cmbs",
+  "1792157": "cmbs",
+  "1782003": "cmbs",
+  "1885855": "cmbs",
+  "2110410": "cmbs",
+  "2134743": "cmbs",
+  "1797288": "cmbs",
+  "1912509": "cmbs",
+  "1722194": "cmbs",
+  "2136440": "cmbs",
+  "2039612": "cmbs",
+  "1785881": "cmbs",
+  "1816147": "cmbs",
+  "1881326": "cmbs",
+  "2044180": "cmbs",
+  "1740849": "cmbs",
+  "2039535": "cmbs",
+  "2049300": "cmbs",
+  "1757018": "cmbs",
+  "1818254": "cmbs",
+  "2056663": "cmbs",
+  "1701638": "cmbs",
+  "2063065": "cmbs",
+  "2055003": "cmbs",
+  "1890702": "cmbs",
+  "1948175": "cmbs",
+  "1703075": "cmbs",
+  "2086308": "cmbs",
+  "1793744": "cmbs",
+  "1654238": "other",
+  "1866493": "cmbs",
+  "1702746": "cmbs",
+  "1718322": "cmbs",
+  "1872347": "cmbs",
+  "2041680": "cmbs",
+  "1706303": "cmbs",
+  "1883246": "cmbs",
+  "1705163": "cmbs",
+  "1778749": "cmbs",
+  "2056713": "cmbs",
+  "1784958": "cmbs",
+  "2098810": "cmbs",
+  "1751743": "cmbs",
+  "2071746": "cmbs",
+  "1791295": "cmbs",
+  "2138709": "cmbs",
+  "1758882": "cmbs",
+  "1895567": "cmbs",
+  "1792414": "cmbs",
+  "1912724": "cmbs",
+  "2140978": "cmbs",
+  "1799463": "cmbs",
+  "1723306": "cmbs",
+  "1920442": "cmbs",
+  "1766660": "cmbs",
+  "1803308": "cmbs",
+  "2148771": "cmbs",
+  "1979748": "cmbs",
+  "1731627": "cmbs",
+  "2091562": "cmbs",
+  "1950141": "cmbs",
+  "1742383": "cmbs",
+  "1816861": "cmbs",
+  "1769961": "cmbs",
+  "1749973": "cmbs",
+  "1974587": "cmbs",
+  "1830315": "cmbs",
+  "2006016": "cmbs",
+  "1773339": "cmbs",
+  "1848411": "cmbs",
+  "1907569": "cmbs",
+  "2022503": "cmbs",
+  "1856967": "cmbs",
+  "2036193": "cmbs",
+  "1789307": "cmbs",
+  "1541507": "other",
+  "1987419": "cmbs",
+  "2061936": "cmbs",
+  "2027304": "cmbs",
+  "1903688": "cmbs",
+  "1957662": "cmbs",
+  "2063015": "cmbs",
+  "1995500": "cmbs",
+  "2044614": "cmbs",
+  "2061934": "cmbs",
+  "2034419": "cmbs",
+  "1932997": "cmbs",
+  "1994754": "cmbs",
+  "1972920": "cmbs",
+  "2128774": "cmbs",
+  "2006440": "cmbs",
+  "1942599": "cmbs",
+  "2051421": "cmbs",
+  "2061933": "cmbs",
+  "2016125": "cmbs",
+  "1984246": "cmbs",
+  "2136643": "cmbs",
+  "2024812": "cmbs",
+  "2048804": "cmbs",
+  "2038433": "cmbs",
+  "2108968": "cmbs",
+  "2155223": "cmbs",
+  "1258361": "cmbs",
+  "1547361": "cmbs",
+  "2167004": "cmbs",
+  "2168148": "cmbs",
+  "1979860": "other",
+  "2021594": "other",
+  "2049336": "other",
+  "2033494": "other",
+  "2069400": "other",
+  "2085172": "other",
+  "2119372": "other",
+  "2143474": "other",
+  "2153325": "other",
+  "1734103": "cmbs",
+  "2063009": "cmbs"
+ },
+ "latest": {
+  "1005007": {
+   "accession": "0001539497-26-002126",
+   "filed": "2026-08-07",
+   "deal": "Banc of America Merrill Lynch Commercial Mortgage Inc.",
+   "loans": 61,
+   "url": "https://www.sec.gov/Archives/edgar/data/1005007/000153949726002126/exh_102.xml"
+  },
+  "2158812": {
+   "accession": "0001539497-26-002722",
+   "filed": "2026-10-21",
+   "deal": "AXDB 2026-MULT1 Mortgage Trust",
+   "loans": 62,
+   "url": "https://www.sec.gov/Archives/edgar/data/2158812/000153949726002722/exh_102.xml"
+  },
+  "2153060": {
+   "accession": "0001539497-26-002757",
+   "filed": "2026-10-26",
+   "deal": "Benchmark 2026-V24 Mortgage Trust",
+   "loans": 81,
+   "url": "https://www.sec.gov/Archives/edgar/data/2153060/000153949726002757/exh_102.xml"
+  },
+  "2160315": {
+   "accession": "0001539497-26-002841",
+   "filed": "2026-11-03",
+   "deal": "Benchmark 2026-B44 Mortgage Trust",
+   "loans": 85,
+   "url": "https://www.sec.gov/Archives/edgar/data/2160315/000153949726002841/exh_102.xml"
+  },
+  "2159643": {
+   "accession": "0001539497-26-003025",
+   "filed": "2026-11-17",
+   "deal": "BANK5 2026-5YR25",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/2159643/000153949726003025/exh_102.xml"
+  },
+  "1690110": {
+   "accession": "0001888524-26-020572",
+   "filed": "2026-11-19",
+   "deal": "CFCRE 2016-C7 Mortgage Trust",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/1690110/000188852426020572/exh_102.xml"
+  },
+  "1778232": {
+   "accession": "0001888524-26-020690",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2019-GC40",
+   "loans": 35,
+   "url": "https://www.sec.gov/Archives/edgar/data/1778232/000188852426020690/exh_102.xml"
+  },
+  "1763207": {
+   "accession": "0001888524-26-020694",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2019-GC38",
+   "loans": 59,
+   "url": "https://www.sec.gov/Archives/edgar/data/1763207/000188852426020694/exh_102.xml"
+  },
+  "1787000": {
+   "accession": "0001888524-26-020699",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2019-GC42",
+   "loans": 36,
+   "url": "https://www.sec.gov/Archives/edgar/data/1787000/000188852426020699/exh_102.xml"
+  },
+  "1798388": {
+   "accession": "0001888524-26-020710",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2020-GC45",
+   "loans": 52,
+   "url": "https://www.sec.gov/Archives/edgar/data/1798388/000188852426020710/exh_102.xml"
+  },
+  "1789954": {
+   "accession": "0001888524-26-020714",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2019-GSA1",
+   "loans": 49,
+   "url": "https://www.sec.gov/Archives/edgar/data/1789954/000188852426020714/exh_102.xml"
+  },
+  "1731056": {
+   "accession": "0001888524-26-020722",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2018-GS9",
+   "loans": 238,
+   "url": "https://www.sec.gov/Archives/edgar/data/1731056/000188852426020722/exh_102.xml"
+  },
+  "1810050": {
+   "accession": "0001888524-26-020724",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2020-GC47",
+   "loans": 73,
+   "url": "https://www.sec.gov/Archives/edgar/data/1810050/000188852426020724/exh_102.xml"
+  },
+  "1771501": {
+   "accession": "0001888524-26-020727",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2019-GC39",
+   "loans": 36,
+   "url": "https://www.sec.gov/Archives/edgar/data/1771501/000188852426020727/exh_102.xml"
+  },
+  "1710765": {
+   "accession": "0001888524-26-020734",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2017-GS7",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1710765/000188852426020734/exh_102.xml"
+  },
+  "1833522": {
+   "accession": "0001888524-26-020736",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2020-GSA2",
+   "loans": 46,
+   "url": "https://www.sec.gov/Archives/edgar/data/1833522/000188852426020736/exh_102.xml"
+  },
+  "1742373": {
+   "accession": "0001888524-26-020754",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2018-GS10",
+   "loans": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/1742373/000188852426020754/exh_102.xml"
+  },
+  "1693737": {
+   "accession": "0001888524-26-020763",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2017-GS5",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/1693737/000188852426020763/exh_102.xml"
+  },
+  "1704459": {
+   "accession": "0001888524-26-020767",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2017-GS6",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/1704459/000188852426020767/exh_102.xml"
+  },
+  "1718483": {
+   "accession": "0001888524-26-020771",
+   "filed": "2026-11-23",
+   "deal": "GS Mortgage Securities Trust 2017-GS8",
+   "loans": 210,
+   "url": "https://www.sec.gov/Archives/edgar/data/1718483/000188852426020771/exh_102.xml"
+  },
+  "1763501": {
+   "accession": "0001888524-26-020775",
+   "filed": "2026-11-23",
+   "deal": "JPMCC Commercial Mortgage Securities Trust 2019-COR4",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1763501/000188852426020775/exh_102.xml"
+  },
+  "1774801": {
+   "accession": "0001888524-26-020781",
+   "filed": "2026-11-23",
+   "deal": "JPMCC Commercial Mortgage Securities Trust 2019-COR5",
+   "loans": 46,
+   "url": "https://www.sec.gov/Archives/edgar/data/1774801/000188852426020781/exh_102.xml"
+  },
+  "1693368": {
+   "accession": "0001888524-26-020785",
+   "filed": "2026-11-23",
+   "deal": "CD 2017-CD3 Mortgage Trust",
+   "loans": 52,
+   "url": "https://www.sec.gov/Archives/edgar/data/1693368/000188852426020785/exh_102.xml"
+  },
+  "1792158": {
+   "accession": "0001888524-26-020814",
+   "filed": "2026-11-23",
+   "deal": "JPMDB Commercial Mortgage Securities Trust 2019-COR6",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/1792158/000188852426020814/exh_102.xml"
+  },
+  "1814389": {
+   "accession": "0001888524-26-020845",
+   "filed": "2026-11-23",
+   "deal": "JPMDB Commercial Mortgage Securities Trust 2020-COR7",
+   "loans": 34,
+   "url": "https://www.sec.gov/Archives/edgar/data/1814389/000188852426020845/exh_102.xml"
+  },
+  "2004982": {
+   "accession": "0001888524-26-020928",
+   "filed": "2026-11-24",
+   "deal": "Benchmark 2024-V5 Mortgage Trust",
+   "loans": 36,
+   "url": "https://www.sec.gov/Archives/edgar/data/2004982/000188852426020928/exh_102.xml"
+  },
+  "1714154": {
+   "accession": "0001888524-26-020936",
+   "filed": "2026-11-24",
+   "deal": "COMM 2017-COR2 Mortgage Trust",
+   "loans": 42,
+   "url": "https://www.sec.gov/Archives/edgar/data/1714154/000188852426020936/exh_102.xml"
+  },
+  "1961629": {
+   "accession": "0001888524-26-020938",
+   "filed": "2026-11-24",
+   "deal": "FIVE 2023-V1 Mortgage Trust",
+   "loans": 26,
+   "url": "https://www.sec.gov/Archives/edgar/data/1961629/000188852426020938/exh_102.xml"
+  },
+  "1735733": {
+   "accession": "0001888524-26-020945",
+   "filed": "2026-11-24",
+   "deal": "COMM 2018-COR3 Mortgage Trust",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/1735733/000188852426020945/exh_102.xml"
+  },
+  "1702745": {
+   "accession": "0001888524-26-020951",
+   "filed": "2026-11-24",
+   "deal": "CD 2017-CD4 Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1702745/000188852426020951/exh_102.xml"
+  },
+  "1706403": {
+   "accession": "0001888524-26-020953",
+   "filed": "2026-11-24",
+   "deal": "DBJPM 2017-C6 Mortgage Trust",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/1706403/000188852426020953/exh_102.xml"
+  },
+  "2155221": {
+   "accession": "0001539497-26-003108",
+   "filed": "2026-11-25",
+   "deal": "Benchmark 2026-V25 Mortgage Trust",
+   "loans": 85,
+   "url": "https://www.sec.gov/Archives/edgar/data/2155221/000153949726003108/exh_102.xml"
+  },
+  "1690255": {
+   "accession": "0001628297-26-001010",
+   "filed": "2026-11-25",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6",
+   "loans": 54,
+   "url": "https://www.sec.gov/Archives/edgar/data/1690255/000162829726001010/ex102.xml"
+  },
+  "1718304": {
+   "accession": "0001628297-26-001012",
+   "filed": "2026-11-25",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-C4",
+   "loans": 57,
+   "url": "https://www.sec.gov/Archives/edgar/data/1718304/000162829726001012/ex102.xml"
+  },
+  "1731044": {
+   "accession": "0001628297-26-001016",
+   "filed": "2026-11-25",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2",
+   "loans": 52,
+   "url": "https://www.sec.gov/Archives/edgar/data/1731044/000162829726001016/ex102.xml"
+  },
+  "1740450": {
+   "accession": "0001628297-26-001018",
+   "filed": "2026-11-25",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C5",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1740450/000162829726001018/ex102.xml"
+  },
+  "1751874": {
+   "accession": "0001628297-26-001020",
+   "filed": "2026-11-25",
+   "deal": "BENCHMARK 2018-B6 MORTGAGE TRUST",
+   "loans": 52,
+   "url": "https://www.sec.gov/Archives/edgar/data/1751874/000162829726001020/ex102.xml"
+  },
+  "1757925": {
+   "accession": "0001628297-26-001022",
+   "filed": "2026-11-25",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6",
+   "loans": 73,
+   "url": "https://www.sec.gov/Archives/edgar/data/1757925/000162829726001022/ex102.xml"
+  },
+  "1783287": {
+   "accession": "0001628297-26-001024",
+   "filed": "2026-11-25",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41",
+   "loans": 43,
+   "url": "https://www.sec.gov/Archives/edgar/data/1783287/000162829726001024/ex102.xml"
+  },
+  "1791183": {
+   "accession": "0001628297-26-001026",
+   "filed": "2026-11-25",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43",
+   "loans": 87,
+   "url": "https://www.sec.gov/Archives/edgar/data/1791183/000162829726001026/ex102.xml"
+  },
+  "2145996": {
+   "accession": "0001888524-26-020984",
+   "filed": "2026-11-25",
+   "deal": "D2-Natixis Multifamily Mortgage Trust 2026-M1",
+   "loans": 20,
+   "url": "https://www.sec.gov/Archives/edgar/data/2145996/000188852426020984/exh_102.xml"
+  },
+  "1921064": {
+   "accession": "0001888524-26-021014",
+   "filed": "2026-11-25",
+   "deal": "BENCHMARK 2022-B35 MORTGAGE TRUST",
+   "loans": 44,
+   "url": "https://www.sec.gov/Archives/edgar/data/1921064/000188852426021014/exh_102.xml"
+  },
+  "1924870": {
+   "accession": "0001888524-26-021018",
+   "filed": "2026-11-25",
+   "deal": "Citigroup Commercial Mortgage Trust 2022-GC48",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/1924870/000188852426021018/exh_102.xml"
+  },
+  "1979859": {
+   "accession": "0001888524-26-021024",
+   "filed": "2026-11-25",
+   "deal": "Benchmark 2023-B39 Mortgage Trust",
+   "loans": 23,
+   "url": "https://www.sec.gov/Archives/edgar/data/1979859/000188852426021024/exh_102.xml"
+  },
+  "1970781": {
+   "accession": "0001888524-26-021026",
+   "filed": "2026-11-25",
+   "deal": "Benchmark 2023-V2 Mortgage Trust",
+   "loans": 27,
+   "url": "https://www.sec.gov/Archives/edgar/data/1970781/000188852426021026/exh_102.xml"
+  },
+  "1992084": {
+   "accession": "0001888524-26-021033",
+   "filed": "2026-11-25",
+   "deal": "Benchmark 2023-V4 Mortgage Trust",
+   "loans": 28,
+   "url": "https://www.sec.gov/Archives/edgar/data/1992084/000188852426021033/exh_102.xml"
+  },
+  "2016841": {
+   "accession": "0001888524-26-021035",
+   "filed": "2026-11-25",
+   "deal": "Benchmark 2024-V7 Mortgage Trust",
+   "loans": 27,
+   "url": "https://www.sec.gov/Archives/edgar/data/2016841/000188852426021035/exh_102.xml"
+  },
+  "1719959": {
+   "accession": "0001888524-26-021041",
+   "filed": "2026-11-27",
+   "deal": "CD 2017-CD6 Mortgage Trust",
+   "loans": 142,
+   "url": "https://www.sec.gov/Archives/edgar/data/1719959/000188852426021041/exh_102.xml"
+  },
+  "1927678": {
+   "accession": "0001888524-26-021049",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2022-B36 Mortgage Trust",
+   "loans": 31,
+   "url": "https://www.sec.gov/Archives/edgar/data/1927678/000188852426021049/exh_102.xml"
+  },
+  "2032772": {
+   "accession": "0001888524-26-021051",
+   "filed": "2026-11-27",
+   "deal": "BANK5 2024-5YR9",
+   "loans": 60,
+   "url": "https://www.sec.gov/Archives/edgar/data/2032772/000188852426021051/exh_102.xml"
+  },
+  "1745529": {
+   "accession": "0001888524-26-021055",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2018-B5 Mortgage Trust",
+   "loans": 228,
+   "url": "https://www.sec.gov/Archives/edgar/data/1745529/000188852426021055/exh_102.xml"
+  },
+  "1871630": {
+   "accession": "0001888524-26-021059",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2021-B28 Mortgage Trust",
+   "loans": 71,
+   "url": "https://www.sec.gov/Archives/edgar/data/1871630/000188852426021059/exh_102.xml"
+  },
+  "1824482": {
+   "accession": "0001888524-26-021061",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2020-B20 Mortgage Trust",
+   "loans": 34,
+   "url": "https://www.sec.gov/Archives/edgar/data/1824482/000188852426021061/exh_102.xml"
+  },
+  "1801338": {
+   "accession": "0001888524-26-021069",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2020-IG1 Mortgage Trust",
+   "loans": 13,
+   "url": "https://www.sec.gov/Archives/edgar/data/1801338/000188852426021069/exh_102.xml"
+  },
+  "2062966": {
+   "accession": "0001888524-26-021071",
+   "filed": "2026-11-27",
+   "deal": "BANK 2025-BNK50",
+   "loans": 77,
+   "url": "https://www.sec.gov/Archives/edgar/data/2062966/000188852426021071/exh_102.xml"
+  },
+  "2017898": {
+   "accession": "0001888524-26-021073",
+   "filed": "2026-11-27",
+   "deal": "BANK5 Trust 2024-5YR6",
+   "loans": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/2017898/000188852426021073/exh_102.xml"
+  },
+  "1695154": {
+   "accession": "0001888524-26-021081",
+   "filed": "2026-11-27",
+   "deal": "JPMCC Commercial Mortgage Securities Trust 2017-JP5",
+   "loans": 43,
+   "url": "https://www.sec.gov/Archives/edgar/data/1695154/000188852426021081/exh_102.xml"
+  },
+  "2047638": {
+   "accession": "0001888524-26-021083",
+   "filed": "2026-11-27",
+   "deal": "BANK5 2025-5YR13",
+   "loans": 66,
+   "url": "https://www.sec.gov/Archives/edgar/data/2047638/000188852426021083/exh_102.xml"
+  },
+  "1699099": {
+   "accession": "0001888524-26-021085",
+   "filed": "2026-11-27",
+   "deal": "JPMDB Commercial Mortgage Securities Trust 2017-C5",
+   "loans": 60,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699099/000188852426021085/exh_102.xml"
+  },
+  "1689111": {
+   "accession": "0001888524-26-021093",
+   "filed": "2026-11-27",
+   "deal": "JPMCC Commercial Mortgage Securities Trust 2016-JP4",
+   "loans": 77,
+   "url": "https://www.sec.gov/Archives/edgar/data/1689111/000188852426021093/exh_102.xml"
+  },
+  "1709967": {
+   "accession": "0001888524-26-021099",
+   "filed": "2026-11-27",
+   "deal": "JPMCC Commercial Mortgage Securities Trust 2017-JP7",
+   "loans": 179,
+   "url": "https://www.sec.gov/Archives/edgar/data/1709967/000188852426021099/exh_102.xml"
+  },
+  "1802215": {
+   "accession": "0001888524-26-021103",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2020-B17 Mortgage Trust",
+   "loans": 35,
+   "url": "https://www.sec.gov/Archives/edgar/data/1802215/000188852426021103/exh_102.xml"
+  },
+  "2084969": {
+   "accession": "0001888524-26-021115",
+   "filed": "2026-11-27",
+   "deal": "BANK5 2025-5YR17",
+   "loans": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/2084969/000188852426021115/exh_102.xml"
+  },
+  "1900454": {
+   "accession": "0001888524-26-021119",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2022-B32 Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1900454/000188852426021119/exh_102.xml"
+  },
+  "1728339": {
+   "accession": "0001888524-26-021121",
+   "filed": "2026-11-27",
+   "deal": "BENCHMARK 2018-B2 Mortgage Trust",
+   "loans": 45,
+   "url": "https://www.sec.gov/Archives/edgar/data/1728339/000188852426021121/exh_102.xml"
+  },
+  "1790013": {
+   "accession": "0001888524-26-021123",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2019-B14 Mortgage Trust",
+   "loans": 53,
+   "url": "https://www.sec.gov/Archives/edgar/data/1790013/000188852426021123/exh_102.xml"
+  },
+  "1735646": {
+   "accession": "0001888524-26-021125",
+   "filed": "2026-11-27",
+   "deal": "JPMDB Commercial Mortgage Securities Trust 2018-C8",
+   "loans": 79,
+   "url": "https://www.sec.gov/Archives/edgar/data/1735646/000188852426021125/exh_102.xml"
+  },
+  "2134864": {
+   "accession": "0001888524-26-021131",
+   "filed": "2026-11-27",
+   "deal": "JPMF1 Multifamily Mortgage Trust 2026-FX1",
+   "loans": 17,
+   "url": "https://www.sec.gov/Archives/edgar/data/2134864/000188852426021131/exh_102.xml"
+  },
+  "1716186": {
+   "accession": "0001888524-26-021141",
+   "filed": "2026-11-27",
+   "deal": "JPMDB Commercial Mortgage Securities Trust 2017-C7",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/1716186/000188852426021141/exh_102.xml"
+  },
+  "1758901": {
+   "accession": "0001888524-26-021144",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2018-B8 Mortgage Trust",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/1758901/000188852426021144/exh_102.xml"
+  },
+  "1775756": {
+   "accession": "0001888524-26-021152",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2019-B11 Mortgage Trust",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1775756/000188852426021152/exh_102.xml"
+  },
+  "2116726": {
+   "accession": "0001888524-26-021160",
+   "filed": "2026-11-27",
+   "deal": "BANK5 2026-5YR21",
+   "loans": 31,
+   "url": "https://www.sec.gov/Archives/edgar/data/2116726/000188852426021160/exh_102.xml"
+  },
+  "1844998": {
+   "accession": "0001888524-26-021163",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2021-B24 Mortgage Trust",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1844998/000188852426021163/exh_102.xml"
+  },
+  "1991192": {
+   "accession": "0001888524-26-021171",
+   "filed": "2026-11-27",
+   "deal": "Benchmark 2023-B40 Mortgage Trust",
+   "loans": 20,
+   "url": "https://www.sec.gov/Archives/edgar/data/1991192/000188852426021171/exh_102.xml"
+  },
+  "2060542": {
+   "accession": "0001888524-26-021191",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2025-V15 Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/2060542/000188852426021191/exh_102.xml"
+  },
+  "2030476": {
+   "accession": "0001888524-26-021195",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2024-V9 Mortgage Trust",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/2030476/000188852426021195/exh_102.xml"
+  },
+  "2080258": {
+   "accession": "0001888524-26-021199",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2025-B41 Mortgage Trust",
+   "loans": 43,
+   "url": "https://www.sec.gov/Archives/edgar/data/2080258/000188852426021199/exh_102.xml"
+  },
+  "2044630": {
+   "accession": "0001888524-26-021203",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2024-V12 Mortgage Trust",
+   "loans": 170,
+   "url": "https://www.sec.gov/Archives/edgar/data/2044630/000188852426021203/exh_102.xml"
+  },
+  "1880187": {
+   "accession": "0001888524-26-021207",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2021-B29 Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1880187/000188852426021207/exh_102.xml"
+  },
+  "1907059": {
+   "accession": "0001888524-26-021213",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2022-B33 Mortgage Trust",
+   "loans": 44,
+   "url": "https://www.sec.gov/Archives/edgar/data/1907059/000188852426021213/exh_102.xml"
+  },
+  "1895116": {
+   "accession": "0001888524-26-021215",
+   "filed": "2026-11-30",
+   "deal": "GS Mortgage Securities Trust 2021-GSA3",
+   "loans": 97,
+   "url": "https://www.sec.gov/Archives/edgar/data/1895116/000188852426021215/exh_102.xml"
+  },
+  "1827183": {
+   "accession": "0001888524-26-021219",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2020-B21 Mortgage Trust",
+   "loans": 39,
+   "url": "https://www.sec.gov/Archives/edgar/data/1827183/000188852426021219/exh_102.xml"
+  },
+  "1851115": {
+   "accession": "0001888524-26-021227",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2021-B25 Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1851115/000188852426021227/exh_102.xml"
+  },
+  "1982178": {
+   "accession": "0001888524-26-021229",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2023-V3 Mortgage Trust",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1982178/000188852426021229/exh_102.xml"
+  },
+  "1946375": {
+   "accession": "0001888524-26-021231",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2022-B37 Mortgage Trust",
+   "loans": 39,
+   "url": "https://www.sec.gov/Archives/edgar/data/1946375/000188852426021231/exh_102.xml"
+  },
+  "2012265": {
+   "accession": "0001888524-26-021236",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2024-V6 Mortgage Trust",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012265/000188852426021236/exh_102.xml"
+  },
+  "1706060": {
+   "accession": "0001888524-26-021242",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2017-C1",
+   "loans": 148,
+   "url": "https://www.sec.gov/Archives/edgar/data/1706060/000188852426021242/exh_102.xml"
+  },
+  "1744982": {
+   "accession": "0001888524-26-021247",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C12",
+   "loans": 65,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744982/000188852426021247/exh_102.xml"
+  },
+  "1727836": {
+   "accession": "0001888524-26-021255",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C8",
+   "loans": 67,
+   "url": "https://www.sec.gov/Archives/edgar/data/1727836/000188852426021255/exh_102.xml"
+  },
+  "2089470": {
+   "accession": "0001888524-26-021257",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2025-V18 Mortgage Trust",
+   "loans": 101,
+   "url": "https://www.sec.gov/Archives/edgar/data/2089470/000188852426021257/exh_102.xml"
+  },
+  "1711142": {
+   "accession": "0001888524-26-021259",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2017-C2",
+   "loans": 59,
+   "url": "https://www.sec.gov/Archives/edgar/data/1711142/000188852426021259/exh_102.xml"
+  },
+  "2109998": {
+   "accession": "0001888524-26-021263",
+   "filed": "2026-11-30",
+   "deal": "Benchmark 2026-V21 Mortgage Trust",
+   "loans": 49,
+   "url": "https://www.sec.gov/Archives/edgar/data/2109998/000188852426021263/exh_102.xml"
+  },
+  "1713226": {
+   "accession": "0001888524-26-021269",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2017-C3",
+   "loans": 42,
+   "url": "https://www.sec.gov/Archives/edgar/data/1713226/000188852426021269/exh_102.xml"
+  },
+  "1769322": {
+   "accession": "0001888524-26-021273",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2019-C16",
+   "loans": 54,
+   "url": "https://www.sec.gov/Archives/edgar/data/1769322/000188852426021273/exh_102.xml"
+  },
+  "1731058": {
+   "accession": "0001888524-26-021279",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C9",
+   "loans": 43,
+   "url": "https://www.sec.gov/Archives/edgar/data/1731058/000188852426021279/exh_102.xml"
+  },
+  "1721905": {
+   "accession": "0001888524-26-021283",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2017-C6",
+   "loans": 144,
+   "url": "https://www.sec.gov/Archives/edgar/data/1721905/000188852426021283/exh_102.xml"
+  },
+  "1716263": {
+   "accession": "0001888524-26-021285",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2017-C4",
+   "loans": 100,
+   "url": "https://www.sec.gov/Archives/edgar/data/1716263/000188852426021285/exh_102.xml"
+  },
+  "1758292": {
+   "accession": "0001888524-26-021287",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C14",
+   "loans": 45,
+   "url": "https://www.sec.gov/Archives/edgar/data/1758292/000188852426021287/exh_102.xml"
+  },
+  "1749360": {
+   "accession": "0001888524-26-021291",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C13",
+   "loans": 53,
+   "url": "https://www.sec.gov/Archives/edgar/data/1749360/000188852426021291/exh_102.xml"
+  },
+  "1785812": {
+   "accession": "0001888524-26-021297",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2019-C17",
+   "loans": 114,
+   "url": "https://www.sec.gov/Archives/edgar/data/1785812/000188852426021297/exh_102.xml"
+  },
+  "1760337": {
+   "accession": "0001888524-26-021299",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C15",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/1760337/000188852426021299/exh_102.xml"
+  },
+  "1720748": {
+   "accession": "0001888524-26-021303",
+   "filed": "2026-11-30",
+   "deal": "CCUBS Commercial Mortgage Trust 2017-C1",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/1720748/000188852426021303/exh_102.xml"
+  },
+  "1793856": {
+   "accession": "0001888524-26-021309",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2019-C18",
+   "loans": 145,
+   "url": "https://www.sec.gov/Archives/edgar/data/1793856/000188852426021309/exh_102.xml"
+  },
+  "1724177": {
+   "accession": "0001888524-26-021311",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2017-C7",
+   "loans": 129,
+   "url": "https://www.sec.gov/Archives/edgar/data/1724177/000188852426021311/exh_102.xml"
+  },
+  "1719195": {
+   "accession": "0001888524-26-021315",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2017-C5",
+   "loans": 49,
+   "url": "https://www.sec.gov/Archives/edgar/data/1719195/000188852426021315/exh_102.xml"
+  },
+  "1736862": {
+   "accession": "0001888524-26-021319",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C10",
+   "loans": 97,
+   "url": "https://www.sec.gov/Archives/edgar/data/1736862/000188852426021319/exh_102.xml"
+  },
+  "1740040": {
+   "accession": "0001888524-26-021323",
+   "filed": "2026-11-30",
+   "deal": "UBS Commercial Mortgage Trust 2018-C11",
+   "loans": 48,
+   "url": "https://www.sec.gov/Archives/edgar/data/1740040/000188852426021323/exh_102.xml"
+  },
+  "1716602": {
+   "accession": "0001888524-26-021327",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2017-CX9 Commercial Mortgage Trust",
+   "loans": 21,
+   "url": "https://www.sec.gov/Archives/edgar/data/1716602/000188852426021327/exh_102.xml"
+  },
+  "1732963": {
+   "accession": "0001888524-26-021333",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2018-CX11 Commercial Mortgage Trust",
+   "loans": 56,
+   "url": "https://www.sec.gov/Archives/edgar/data/1732963/000188852426021333/exh_102.xml"
+  },
+  "2058145": {
+   "accession": "0001888524-26-021335",
+   "filed": "2026-11-30",
+   "deal": "BANK 2025-BNK49",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/2058145/000188852426021335/exh_102.xml"
+  },
+  "2012481": {
+   "accession": "0001888524-26-021339",
+   "filed": "2026-11-30",
+   "deal": "BANK5 2024-5YR8",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012481/000188852426021339/exh_102.xml"
+  },
+  "1763502": {
+   "accession": "0001888524-26-021343",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2019-C15 Commercial Mortgage Trust",
+   "loans": 36,
+   "url": "https://www.sec.gov/Archives/edgar/data/1763502/000188852426021343/exh_102.xml"
+  },
+  "2067195": {
+   "accession": "0001888524-26-021349",
+   "filed": "2026-11-30",
+   "deal": "Morgan Stanley Bank of America Merrill Lynch Trust 2025-C35",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/2067195/000188852426021349/exh_102.xml"
+  },
+  "1720474": {
+   "accession": "0001888524-26-021352",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2017-CX10 Commercial Mortgage Trust",
+   "loans": 28,
+   "url": "https://www.sec.gov/Archives/edgar/data/1720474/000188852426021352/exh_102.xml"
+  },
+  "1787490": {
+   "accession": "0001888524-26-021357",
+   "filed": "2026-11-30",
+   "deal": "BANK 2019-BNK21",
+   "loans": 99,
+   "url": "https://www.sec.gov/Archives/edgar/data/1787490/000188852426021357/exh_102.xml"
+  },
+  "1710261": {
+   "accession": "0001888524-26-021361",
+   "filed": "2026-11-30",
+   "deal": "BANK 2017-BNK6",
+   "loans": 200,
+   "url": "https://www.sec.gov/Archives/edgar/data/1710261/000188852426021361/exh_102.xml"
+  },
+  "1752594": {
+   "accession": "0001888524-26-021364",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2018-C14 Commercial Mortgage Trust",
+   "loans": 76,
+   "url": "https://www.sec.gov/Archives/edgar/data/1752594/000188852426021364/exh_102.xml"
+  },
+  "1958501": {
+   "accession": "0001888524-26-021373",
+   "filed": "2026-11-30",
+   "deal": "BANK 2023-BNK45",
+   "loans": 43,
+   "url": "https://www.sec.gov/Archives/edgar/data/1958501/000188852426021373/exh_102.xml"
+  },
+  "1745511": {
+   "accession": "0001888524-26-021378",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2018-CX12 Commercial Mortgage Trust",
+   "loans": 126,
+   "url": "https://www.sec.gov/Archives/edgar/data/1745511/000188852426021378/exh_102.xml"
+  },
+  "1774962": {
+   "accession": "0001888524-26-021383",
+   "filed": "2026-11-30",
+   "deal": "BANK 2019-BNK18",
+   "loans": 248,
+   "url": "https://www.sec.gov/Archives/edgar/data/1774962/000188852426021383/exh_102.xml"
+  },
+  "1694649": {
+   "accession": "0001888524-26-021385",
+   "filed": "2026-11-30",
+   "deal": "Bank of America Merrill Lynch Commercial Mortgage Trust 2017",
+   "loans": 103,
+   "url": "https://www.sec.gov/Archives/edgar/data/1694649/000188852426021385/exh_102.xml"
+  },
+  "1806944": {
+   "accession": "0001888524-26-021387",
+   "filed": "2026-11-30",
+   "deal": "BANK 2020-BNK27",
+   "loans": 50,
+   "url": "https://www.sec.gov/Archives/edgar/data/1806944/000188852426021387/exh_102.xml"
+  },
+  "1715846": {
+   "accession": "0001888524-26-021401",
+   "filed": "2026-11-30",
+   "deal": "Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34",
+   "loans": 189,
+   "url": "https://www.sec.gov/Archives/edgar/data/1715846/000188852426021401/exh_102.xml"
+  },
+  "1690577": {
+   "accession": "0001888524-26-021403",
+   "filed": "2026-11-30",
+   "deal": "Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32",
+   "loans": 89,
+   "url": "https://www.sec.gov/Archives/edgar/data/1690577/000188852426021403/exh_102.xml"
+  },
+  "1792905": {
+   "accession": "0001888524-26-021405",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2019-C18 Commercial Mortgage Trust",
+   "loans": 55,
+   "url": "https://www.sec.gov/Archives/edgar/data/1792905/000188852426021405/exh_102.xml"
+  },
+  "1880921": {
+   "accession": "0001888524-26-021407",
+   "filed": "2026-11-30",
+   "deal": "BANK 2021-BNK36",
+   "loans": 136,
+   "url": "https://www.sec.gov/Archives/edgar/data/1880921/000188852426021407/exh_102.xml"
+  },
+  "1858865": {
+   "accession": "0001888524-26-021411",
+   "filed": "2026-11-30",
+   "deal": "BANK 2021-BNK33",
+   "loans": 155,
+   "url": "https://www.sec.gov/Archives/edgar/data/1858865/000188852426021411/exh_102.xml"
+  },
+  "1832874": {
+   "accession": "0001888524-26-021415",
+   "filed": "2026-11-30",
+   "deal": "BANK 2020-BNK30",
+   "loans": 69,
+   "url": "https://www.sec.gov/Archives/edgar/data/1832874/000188852426021415/exh_102.xml"
+  },
+  "1926900": {
+   "accession": "0001888524-26-021423",
+   "filed": "2026-11-30",
+   "deal": "BANK 2022-BNK42",
+   "loans": 73,
+   "url": "https://www.sec.gov/Archives/edgar/data/1926900/000188852426021423/exh_102.xml"
+  },
+  "2145539": {
+   "accession": "0001888524-26-021425",
+   "filed": "2026-11-30",
+   "deal": "Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36",
+   "loans": 63,
+   "url": "https://www.sec.gov/Archives/edgar/data/2145539/000188852426021425/exh_102.xml"
+  },
+  "1803702": {
+   "accession": "0001888524-26-021427",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2020-C19 Commercial Mortgage Trust",
+   "loans": 30,
+   "url": "https://www.sec.gov/Archives/edgar/data/1803702/000188852426021427/exh_102.xml"
+  },
+  "1776086": {
+   "accession": "0001888524-26-021431",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2019-C16 Commercial Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1776086/000188852426021431/exh_102.xml"
+  },
+  "1739423": {
+   "accession": "0001888524-26-021435",
+   "filed": "2026-11-30",
+   "deal": "BANK 2018-BNK12",
+   "loans": 100,
+   "url": "https://www.sec.gov/Archives/edgar/data/1739423/000188852426021435/exh_102.xml"
+  },
+  "2104049": {
+   "accession": "0001888524-26-021441",
+   "filed": "2026-11-30",
+   "deal": "BANK5 2026-5YR20",
+   "loans": 276,
+   "url": "https://www.sec.gov/Archives/edgar/data/2104049/000188852426021441/exh_102.xml"
+  },
+  "1902565": {
+   "accession": "0001888524-26-021443",
+   "filed": "2026-11-30",
+   "deal": "BANK 2022-BNK39",
+   "loans": 102,
+   "url": "https://www.sec.gov/Archives/edgar/data/1902565/000188852426021443/exh_102.xml"
+  },
+  "1721373": {
+   "accession": "0001888524-26-021446",
+   "filed": "2026-11-30",
+   "deal": "BANK 2017-BNK9",
+   "loans": 93,
+   "url": "https://www.sec.gov/Archives/edgar/data/1721373/000188852426021446/exh_102.xml"
+  },
+  "1832873": {
+   "accession": "0001888524-26-021453",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2021-C20 Commercial Mortgage Trust",
+   "loans": 29,
+   "url": "https://www.sec.gov/Archives/edgar/data/1832873/000188852426021453/exh_102.xml"
+  },
+  "1786008": {
+   "accession": "0001888524-26-021457",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2019-C17 Commercial Mortgage Trust",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/1786008/000188852426021457/exh_102.xml"
+  },
+  "1756271": {
+   "accession": "0001888524-26-021459",
+   "filed": "2026-11-30",
+   "deal": "BANK 2018-BNK15",
+   "loans": 126,
+   "url": "https://www.sec.gov/Archives/edgar/data/1756271/000188852426021459/exh_102.xml"
+  },
+  "2078775": {
+   "accession": "0001888524-26-021465",
+   "filed": "2026-11-30",
+   "deal": "BANK5 2025-5YR16",
+   "loans": 196,
+   "url": "https://www.sec.gov/Archives/edgar/data/2078775/000188852426021465/exh_102.xml"
+  },
+  "1793165": {
+   "accession": "0001888524-26-021474",
+   "filed": "2026-11-30",
+   "deal": "BANK 2019-BNK24",
+   "loans": 113,
+   "url": "https://www.sec.gov/Archives/edgar/data/1793165/000188852426021474/exh_102.xml"
+  },
+  "1991524": {
+   "accession": "0001888524-26-021481",
+   "filed": "2026-11-30",
+   "deal": "BANK5 2023-5YR3",
+   "loans": 79,
+   "url": "https://www.sec.gov/Archives/edgar/data/1991524/000188852426021481/exh_102.xml"
+  },
+  "2044491": {
+   "accession": "0001888524-26-021483",
+   "filed": "2026-11-30",
+   "deal": "BANK5 2024-5YR12",
+   "loans": 168,
+   "url": "https://www.sec.gov/Archives/edgar/data/2044491/000188852426021483/exh_102.xml"
+  },
+  "1691198": {
+   "accession": "0001888524-26-021489",
+   "filed": "2026-11-30",
+   "deal": "CSMC 2016-NXSR Commercial Mortgage Trust",
+   "loans": 66,
+   "url": "https://www.sec.gov/Archives/edgar/data/1691198/000188852426021489/exh_102.xml"
+  },
+  "1708131": {
+   "accession": "0001888524-26-021493",
+   "filed": "2026-11-30",
+   "deal": "CSAIL 2017-C8 Commercial Mortgage Trust",
+   "loans": 64,
+   "url": "https://www.sec.gov/Archives/edgar/data/1708131/000188852426021493/exh_102.xml"
+  },
+  "1713393": {
+   "accession": "0001628297-26-001030",
+   "filed": "2026-12-01",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1",
+   "loans": 78,
+   "url": "https://www.sec.gov/Archives/edgar/data/1713393/000162829726001030/ex102.xml"
+  },
+  "1715824": {
+   "accession": "0001628297-26-001032",
+   "filed": "2026-12-01",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8",
+   "loans": 181,
+   "url": "https://www.sec.gov/Archives/edgar/data/1715824/000162829726001032/ex102.xml"
+  },
+  "1700668": {
+   "accession": "0001628297-26-001034",
+   "filed": "2026-12-01",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7",
+   "loans": 68,
+   "url": "https://www.sec.gov/Archives/edgar/data/1700668/000162829726001034/ex102.xml"
+  },
+  "1710360": {
+   "accession": "0001628297-26-001036",
+   "filed": "2026-12-01",
+   "deal": "CD 2017-CD5 MORTGAGE TRUST",
+   "loans": 145,
+   "url": "https://www.sec.gov/Archives/edgar/data/1710360/000162829726001036/ex102.xml"
+  },
+  "1764759": {
+   "accession": "0001628297-26-001038",
+   "filed": "2026-12-01",
+   "deal": "BENCHMARK 2019-B9 MORTGAGE TRUST",
+   "loans": 98,
+   "url": "https://www.sec.gov/Archives/edgar/data/1764759/000162829726001038/ex102.xml"
+  },
+  "1771200": {
+   "accession": "0001628297-26-001040",
+   "filed": "2026-12-01",
+   "deal": "CF 2019-CF1 Mortgage Trust",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/1771200/000162829726001040/ex102.xml"
+  },
+  "1781089": {
+   "accession": "0001628297-26-001042",
+   "filed": "2026-12-01",
+   "deal": "BENCHMARK 2019-B12 MORTGAGE TRUST",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1781089/000162829726001042/ex102.xml"
+  },
+  "1787001": {
+   "accession": "0001628297-26-001044",
+   "filed": "2026-12-01",
+   "deal": "CF 2019-CF2 Mortgage Trust",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1787001/000162829726001044/ex102.xml"
+  },
+  "1793651": {
+   "accession": "0001628297-26-001046",
+   "filed": "2026-12-01",
+   "deal": "BENCHMARK 2019-B15 MORTGAGE TRUST",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/1793651/000162829726001046/ex102.xml"
+  },
+  "1794303": {
+   "accession": "0001628297-26-001048",
+   "filed": "2026-12-01",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7",
+   "loans": 123,
+   "url": "https://www.sec.gov/Archives/edgar/data/1794303/000162829726001048/ex102.xml"
+  },
+  "1800294": {
+   "accession": "0001628297-26-001050",
+   "filed": "2026-12-01",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46",
+   "loans": 46,
+   "url": "https://www.sec.gov/Archives/edgar/data/1800294/000162829726001050/ex102.xml"
+  },
+  "1821946": {
+   "accession": "0001628297-26-001052",
+   "filed": "2026-12-01",
+   "deal": "BENCHMARK 2020-B19 MORTGAGE TRUST",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1821946/000162829726001052/ex102.xml"
+  },
+  "1840644": {
+   "accession": "0001628297-26-001054",
+   "filed": "2026-12-01",
+   "deal": "BENCHMARK 2021-B23 MORTGAGE TRUST",
+   "loans": 53,
+   "url": "https://www.sec.gov/Archives/edgar/data/1840644/000162829726001054/ex102.xml"
+  },
+  "1862080": {
+   "accession": "0001628297-26-001056",
+   "filed": "2026-12-01",
+   "deal": "BENCHMARK 2021-B27 MORTGAGE TRUST",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1862080/000162829726001056/ex102.xml"
+  },
+  "1894714": {
+   "accession": "0001628297-26-001058",
+   "filed": "2026-12-01",
+   "deal": "BENCHMARK 2021-B31 MORTGAGE TRUST",
+   "loans": 57,
+   "url": "https://www.sec.gov/Archives/edgar/data/1894714/000162829726001058/ex102.xml"
+  },
+  "2012263": {
+   "accession": "0001628297-26-001060",
+   "filed": "2026-12-01",
+   "deal": "BMO 2024-C8 Mortgage Trust",
+   "loans": 55,
+   "url": "https://www.sec.gov/Archives/edgar/data/2012263/000162829726001060/ex102.xml"
+  },
+  "2034418": {
+   "accession": "0001628297-26-001062",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2024-V10 Mortgage Trust",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/2034418/000162829726001062/ex102.xml"
+  },
+  "2038432": {
+   "accession": "0001628297-26-001064",
+   "filed": "2026-12-01",
+   "deal": "BMO 2024-C10 Mortgage Trust",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/2038432/000162829726001064/ex102.xml"
+  },
+  "2049534": {
+   "accession": "0001628297-26-001066",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2025-V13 Mortgage Trust",
+   "loans": 36,
+   "url": "https://www.sec.gov/Archives/edgar/data/2049534/000162829726001066/ex102.xml"
+  },
+  "2057363": {
+   "accession": "0001628297-26-001068",
+   "filed": "2026-12-01",
+   "deal": "BMO 2025-5C10 Mortgage Trust",
+   "loans": 34,
+   "url": "https://www.sec.gov/Archives/edgar/data/2057363/000162829726001068/ex102.xml"
+  },
+  "2061839": {
+   "accession": "0001628297-26-001070",
+   "filed": "2026-12-01",
+   "deal": "BMO 2025-C12 Mortgage Trust",
+   "loans": 62,
+   "url": "https://www.sec.gov/Archives/edgar/data/2061839/000162829726001070/ex102.xml"
+  },
+  "2060845": {
+   "accession": "0001628297-26-001072",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2025-V16 Mortgage Trust",
+   "loans": 167,
+   "url": "https://www.sec.gov/Archives/edgar/data/2060845/000162829726001072/ex102.xml"
+  },
+  "2061838": {
+   "accession": "0001628297-26-001074",
+   "filed": "2026-12-01",
+   "deal": "BMO 2025-C13 Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/2061838/000162829726001074/ex102.xml"
+  },
+  "2061932": {
+   "accession": "0001628297-26-001076",
+   "filed": "2026-12-01",
+   "deal": "BMO 2026-C14 Mortgage Trust",
+   "loans": 107,
+   "url": "https://www.sec.gov/Archives/edgar/data/2061932/000162829726001076/ex102.xml"
+  },
+  "2121298": {
+   "accession": "0001628297-26-001078",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2026-B43 Mortgage Trust",
+   "loans": 67,
+   "url": "https://www.sec.gov/Archives/edgar/data/2121298/000162829726001078/ex102.xml"
+  },
+  "2126766": {
+   "accession": "0001628297-26-001080",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2026-V22 Mortgage Trust",
+   "loans": 151,
+   "url": "https://www.sec.gov/Archives/edgar/data/2126766/000162829726001080/ex102.xml"
+  },
+  "2143199": {
+   "accession": "0001628297-26-001082",
+   "filed": "2026-12-01",
+   "deal": "Citigroup Commercial Mortgage Trust 2026-MFAM1",
+   "loans": 27,
+   "url": "https://www.sec.gov/Archives/edgar/data/2143199/000162829726001082/ex102.xml"
+  },
+  "2093117": {
+   "accession": "0001628297-26-001084",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2025-V19 Mortgage Trust",
+   "loans": 28,
+   "url": "https://www.sec.gov/Archives/edgar/data/2093117/000162829726001084/ex102.xml"
+  },
+  "1950140": {
+   "accession": "0001888524-26-021499",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2022-C18",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/1950140/000188852426021499/exh_102.xml"
+  },
+  "1966434": {
+   "accession": "0001888524-26-021503",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2023-C19",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1966434/000188852426021503/exh_102.xml"
+  },
+  "1812604": {
+   "accession": "0001888524-26-021507",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2020-C7",
+   "loans": 167,
+   "url": "https://www.sec.gov/Archives/edgar/data/1812604/000188852426021507/exh_102.xml"
+  },
+  "1891818": {
+   "accession": "0001888524-26-021513",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2021-C12",
+   "loans": 67,
+   "url": "https://www.sec.gov/Archives/edgar/data/1891818/000188852426021513/exh_102.xml"
+  },
+  "2061325": {
+   "accession": "0001888524-26-021515",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-5C34",
+   "loans": 76,
+   "url": "https://www.sec.gov/Archives/edgar/data/2061325/000188852426021515/exh_102.xml"
+  },
+  "1981769": {
+   "accession": "0001888524-26-021521",
+   "filed": "2026-12-01",
+   "deal": "BBCMS 2023-C20",
+   "loans": 51,
+   "url": "https://www.sec.gov/Archives/edgar/data/1981769/000188852426021521/exh_102.xml"
+  },
+  "1823722": {
+   "accession": "0001888524-26-021523",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2020-C8",
+   "loans": 48,
+   "url": "https://www.sec.gov/Archives/edgar/data/1823722/000188852426021523/exh_102.xml"
+  },
+  "1901814": {
+   "accession": "0001888524-26-021529",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2022-C14",
+   "loans": 57,
+   "url": "https://www.sec.gov/Archives/edgar/data/1901814/000188852426021529/exh_102.xml"
+  },
+  "1985684": {
+   "accession": "0001888524-26-021535",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2023-C21",
+   "loans": 25,
+   "url": "https://www.sec.gov/Archives/edgar/data/1985684/000188852426021535/exh_102.xml"
+  },
+  "1843823": {
+   "accession": "0001888524-26-021537",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2021-C9",
+   "loans": 57,
+   "url": "https://www.sec.gov/Archives/edgar/data/1843823/000188852426021537/exh_102.xml"
+  },
+  "1797679": {
+   "accession": "0001888524-26-021543",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2020-C6",
+   "loans": 45,
+   "url": "https://www.sec.gov/Archives/edgar/data/1797679/000188852426021543/exh_102.xml"
+  },
+  "2074653": {
+   "accession": "0001888524-26-021545",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-C35",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/2074653/000188852426021545/exh_102.xml"
+  },
+  "1913593": {
+   "accession": "0001888524-26-021549",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2022-C15",
+   "loans": 49,
+   "url": "https://www.sec.gov/Archives/edgar/data/1913593/000188852426021549/exh_102.xml"
+  },
+  "1763001": {
+   "accession": "0001888524-26-021555",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2019-C49",
+   "loans": 78,
+   "url": "https://www.sec.gov/Archives/edgar/data/1763001/000188852426021555/exh_102.xml"
+  },
+  "1864196": {
+   "accession": "0001888524-26-021559",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2021-C10",
+   "loans": 58,
+   "url": "https://www.sec.gov/Archives/edgar/data/1864196/000188852426021559/exh_102.xml"
+  },
+  "2076111": {
+   "accession": "0001888524-26-021563",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-5C36",
+   "loans": 175,
+   "url": "https://www.sec.gov/Archives/edgar/data/2076111/000188852426021563/exh_102.xml"
+  },
+  "2097938": {
+   "accession": "0001888524-26-021567",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-C39",
+   "loans": 36,
+   "url": "https://www.sec.gov/Archives/edgar/data/2097938/000188852426021567/exh_102.xml"
+  },
+  "1924780": {
+   "accession": "0001888524-26-021569",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2022-C16",
+   "loans": 60,
+   "url": "https://www.sec.gov/Archives/edgar/data/1924780/000188852426021569/exh_102.xml"
+  },
+  "2135998": {
+   "accession": "0001888524-26-021579",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2026-5C42",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/2135998/000188852426021579/exh_102.xml"
+  },
+  "1851817": {
+   "accession": "0001888524-26-021582",
+   "filed": "2026-12-01",
+   "deal": "WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59",
+   "loans": 114,
+   "url": "https://www.sec.gov/Archives/edgar/data/1851817/000188852426021582/exh_102.xml"
+  },
+  "2020017": {
+   "accession": "0001888524-26-021585",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-C26",
+   "loans": 121,
+   "url": "https://www.sec.gov/Archives/edgar/data/2020017/000188852426021585/exh_102.xml"
+  },
+  "2104401": {
+   "accession": "0001888524-26-021589",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2026-5C40",
+   "loans": 44,
+   "url": "https://www.sec.gov/Archives/edgar/data/2104401/000188852426021589/exh_102.xml"
+  },
+  "2077702": {
+   "accession": "0001888524-26-021592",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-5C37",
+   "loans": 30,
+   "url": "https://www.sec.gov/Archives/edgar/data/2077702/000188852426021592/exh_102.xml"
+  },
+  "2063020": {
+   "accession": "0001888524-26-021601",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2025-5C4",
+   "loans": 89,
+   "url": "https://www.sec.gov/Archives/edgar/data/2063020/000188852426021601/exh_102.xml"
+  },
+  "2152423": {
+   "accession": "0001888524-26-021603",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2026-M1",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/2152423/000188852426021603/exh_102.xml"
+  },
+  "2022685": {
+   "accession": "0001888524-26-021605",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-5C27",
+   "loans": 122,
+   "url": "https://www.sec.gov/Archives/edgar/data/2022685/000188852426021605/exh_102.xml"
+  },
+  "2091664": {
+   "accession": "0001888524-26-021613",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-5C38",
+   "loans": 88,
+   "url": "https://www.sec.gov/Archives/edgar/data/2091664/000188852426021613/exh_102.xml"
+  },
+  "2063021": {
+   "accession": "0001888524-26-021615",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2025-5C5",
+   "loans": 51,
+   "url": "https://www.sec.gov/Archives/edgar/data/2063021/000188852426021615/exh_102.xml"
+  },
+  "1937985": {
+   "accession": "0001888524-26-021617",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2022-C17",
+   "loans": 63,
+   "url": "https://www.sec.gov/Archives/edgar/data/1937985/000188852426021617/exh_102.xml"
+  },
+  "1744707": {
+   "accession": "0001888524-26-021622",
+   "filed": "2026-12-01",
+   "deal": "BANK 2018-BNK13",
+   "loans": 67,
+   "url": "https://www.sec.gov/Archives/edgar/data/1744707/000188852426021622/exh_102.xml"
+  },
+  "2030072": {
+   "accession": "0001888524-26-021627",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-C28",
+   "loans": 60,
+   "url": "https://www.sec.gov/Archives/edgar/data/2030072/000188852426021627/exh_102.xml"
+  },
+  "2153909": {
+   "accession": "0001888524-26-021629",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2026-5C43",
+   "loans": 117,
+   "url": "https://www.sec.gov/Archives/edgar/data/2153909/000188852426021629/exh_102.xml"
+  },
+  "2130435": {
+   "accession": "0001888524-26-021631",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2026-5C41",
+   "loans": 97,
+   "url": "https://www.sec.gov/Archives/edgar/data/2130435/000188852426021631/exh_102.xml"
+  },
+  "2096187": {
+   "accession": "0001888524-26-021637",
+   "filed": "2026-12-01",
+   "deal": "BANK5 2025-5YR18",
+   "loans": 81,
+   "url": "https://www.sec.gov/Archives/edgar/data/2096187/000188852426021637/exh_102.xml"
+  },
+  "1754913": {
+   "accession": "0001888524-26-021639",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2018-C2",
+   "loans": 102,
+   "url": "https://www.sec.gov/Archives/edgar/data/1754913/000188852426021639/exh_102.xml"
+  },
+  "2034721": {
+   "accession": "0001888524-26-021645",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-5C29",
+   "loans": 64,
+   "url": "https://www.sec.gov/Archives/edgar/data/2034721/000188852426021645/exh_102.xml"
+  },
+  "1763333": {
+   "accession": "0001888524-26-021647",
+   "filed": "2026-12-01",
+   "deal": "BANK 2019-BNK16",
+   "loans": 129,
+   "url": "https://www.sec.gov/Archives/edgar/data/1763333/000188852426021647/exh_102.xml"
+  },
+  "1696707": {
+   "accession": "0001888524-26-021653",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2017-C1",
+   "loans": 87,
+   "url": "https://www.sec.gov/Archives/edgar/data/1696707/000188852426021653/exh_102.xml"
+  },
+  "1772527": {
+   "accession": "0001888524-26-021655",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2019-C3",
+   "loans": 50,
+   "url": "https://www.sec.gov/Archives/edgar/data/1772527/000188852426021655/exh_102.xml"
+  },
+  "1967945": {
+   "accession": "0001888524-26-021661",
+   "filed": "2026-12-01",
+   "deal": "BANK5 2023-5YR1",
+   "loans": 156,
+   "url": "https://www.sec.gov/Archives/edgar/data/1967945/000188852426021661/exh_102.xml"
+  },
+  "1707817": {
+   "accession": "0001888524-26-021667",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2017-C38",
+   "loans": 225,
+   "url": "https://www.sec.gov/Archives/edgar/data/1707817/000188852426021667/exh_102.xml"
+  },
+  "1780131": {
+   "accession": "0001888524-26-021671",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2019-C4",
+   "loans": 400,
+   "url": "https://www.sec.gov/Archives/edgar/data/1780131/000188852426021671/exh_102.xml"
+  },
+  "1994342": {
+   "accession": "0001888524-26-021675",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2023-C22",
+   "loans": 28,
+   "url": "https://www.sec.gov/Archives/edgar/data/1994342/000188852426021675/exh_102.xml"
+  },
+  "2093119": {
+   "accession": "0001888524-26-021685",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2025-5C7",
+   "loans": 25,
+   "url": "https://www.sec.gov/Archives/edgar/data/2093119/000188852426021685/exh_102.xml"
+  },
+  "1984262": {
+   "accession": "0001888524-26-021691",
+   "filed": "2026-12-01",
+   "deal": "BANK 2023-BNK46",
+   "loans": 39,
+   "url": "https://www.sec.gov/Archives/edgar/data/1984262/000188852426021691/exh_102.xml"
+  },
+  "2029929": {
+   "accession": "0001888524-26-021695",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2024-C63",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/2029929/000188852426021695/exh_102.xml"
+  },
+  "1790441": {
+   "accession": "0001888524-26-021697",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2019-C5",
+   "loans": 59,
+   "url": "https://www.sec.gov/Archives/edgar/data/1790441/000188852426021697/exh_102.xml"
+  },
+  "2098047": {
+   "accession": "0001888524-26-021701",
+   "filed": "2026-12-01",
+   "deal": "BANK 2025-BNK51",
+   "loans": 74,
+   "url": "https://www.sec.gov/Archives/edgar/data/2098047/000188852426021701/exh_102.xml"
+  },
+  "1710798": {
+   "accession": "0001888524-26-021704",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2017-C39",
+   "loans": 157,
+   "url": "https://www.sec.gov/Archives/edgar/data/1710798/000188852426021704/exh_102.xml"
+  },
+  "1998392": {
+   "accession": "0001888524-26-021711",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2023-5C23",
+   "loans": 31,
+   "url": "https://www.sec.gov/Archives/edgar/data/1998392/000188852426021711/exh_102.xml"
+  },
+  "1729832": {
+   "accession": "0001888524-26-021717",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2018-C43",
+   "loans": 148,
+   "url": "https://www.sec.gov/Archives/edgar/data/1729832/000188852426021717/exh_102.xml"
+  },
+  "2107796": {
+   "accession": "0001888524-26-021719",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2026-5C8",
+   "loans": 49,
+   "url": "https://www.sec.gov/Archives/edgar/data/2107796/000188852426021719/exh_102.xml"
+  },
+  "1770572": {
+   "accession": "0001888524-26-021733",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2019-C50",
+   "loans": 371,
+   "url": "https://www.sec.gov/Archives/edgar/data/1770572/000188852426021733/exh_102.xml"
+  },
+  "1716187": {
+   "accession": "0001888524-26-021735",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2017-C40",
+   "loans": 160,
+   "url": "https://www.sec.gov/Archives/edgar/data/1716187/000188852426021735/exh_102.xml"
+  },
+  "2013825": {
+   "accession": "0001888524-26-021737",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-5C25",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/2013825/000188852426021737/exh_102.xml"
+  },
+  "1996001": {
+   "accession": "0001888524-26-021739",
+   "filed": "2026-12-01",
+   "deal": "BANK5 2023-5YR4",
+   "loans": 74,
+   "url": "https://www.sec.gov/Archives/edgar/data/1996001/000188852426021739/exh_102.xml"
+  },
+  "1736659": {
+   "accession": "0001888524-26-021741",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2018-C44",
+   "loans": 60,
+   "url": "https://www.sec.gov/Archives/edgar/data/1736659/000188852426021741/exh_102.xml"
+  },
+  "2037111": {
+   "accession": "0001888524-26-021743",
+   "filed": "2026-12-01",
+   "deal": "BANK5 2024-5YR10",
+   "loans": 95,
+   "url": "https://www.sec.gov/Archives/edgar/data/2037111/000188852426021743/exh_102.xml"
+  },
+  "2109197": {
+   "accession": "0001888524-26-021753",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2026-C66",
+   "loans": 57,
+   "url": "https://www.sec.gov/Archives/edgar/data/2109197/000188852426021753/exh_102.xml"
+  },
+  "1688957": {
+   "accession": "0001888524-26-021755",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2016-C37",
+   "loans": 157,
+   "url": "https://www.sec.gov/Archives/edgar/data/1688957/000188852426021755/exh_102.xml"
+  },
+  "1776721": {
+   "accession": "0001888524-26-021759",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2019-C51",
+   "loans": 114,
+   "url": "https://www.sec.gov/Archives/edgar/data/1776721/000188852426021759/exh_102.xml"
+  },
+  "2006370": {
+   "accession": "0001888524-26-021761",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-C24",
+   "loans": 50,
+   "url": "https://www.sec.gov/Archives/edgar/data/2006370/000188852426021761/exh_102.xml"
+  },
+  "1741690": {
+   "accession": "0001888524-26-021763",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2018-C45",
+   "loans": 96,
+   "url": "https://www.sec.gov/Archives/edgar/data/1741690/000188852426021763/exh_102.xml"
+  },
+  "2039768": {
+   "accession": "0001888524-26-021773",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2024-5C2",
+   "loans": 153,
+   "url": "https://www.sec.gov/Archives/edgar/data/2039768/000188852426021773/exh_102.xml"
+  },
+  "1719199": {
+   "accession": "0001888524-26-021777",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2017-C41",
+   "loans": 103,
+   "url": "https://www.sec.gov/Archives/edgar/data/1719199/000188852426021777/exh_102.xml"
+  },
+  "1699462": {
+   "accession": "0001888524-26-021779",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2017-RB1",
+   "loans": 81,
+   "url": "https://www.sec.gov/Archives/edgar/data/1699462/000188852426021779/exh_102.xml"
+  },
+  "2002215": {
+   "accession": "0001888524-26-021781",
+   "filed": "2026-12-01",
+   "deal": "MSWF Commercial Mortgage Trust 2023-2",
+   "loans": 118,
+   "url": "https://www.sec.gov/Archives/edgar/data/2002215/000188852426021781/exh_102.xml"
+  },
+  "2133003": {
+   "accession": "0001888524-26-021785",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2026-5C9",
+   "loans": 146,
+   "url": "https://www.sec.gov/Archives/edgar/data/2133003/000188852426021785/exh_102.xml"
+  },
+  "1748940": {
+   "accession": "0001888524-26-021791",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2018-C46",
+   "loans": 61,
+   "url": "https://www.sec.gov/Archives/edgar/data/1748940/000188852426021791/exh_102.xml"
+  },
+  "1863688": {
+   "accession": "0001888524-26-021793",
+   "filed": "2026-12-01",
+   "deal": "BANK 2021-BNK34",
+   "loans": 58,
+   "url": "https://www.sec.gov/Archives/edgar/data/1863688/000188852426021793/exh_102.xml"
+  },
+  "1780859": {
+   "accession": "0001888524-26-021797",
+   "filed": "2026-12-01",
+   "deal": "BANK 2019-BNK19",
+   "loans": 88,
+   "url": "https://www.sec.gov/Archives/edgar/data/1780859/000188852426021797/exh_102.xml"
+  },
+  "1695924": {
+   "accession": "0001888524-26-021799",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2017-RC1",
+   "loans": 82,
+   "url": "https://www.sec.gov/Archives/edgar/data/1695924/000188852426021799/exh_102.xml"
+  },
+  "1833563": {
+   "accession": "0001888524-26-021805",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2020-B22 Mortgage Trust",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/1833563/000188852426021805/exh_102.xml"
+  },
+  "1867467": {
+   "accession": "0001888524-26-021811",
+   "filed": "2026-12-01",
+   "deal": "WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60",
+   "loans": 119,
+   "url": "https://www.sec.gov/Archives/edgar/data/1867467/000188852426021811/exh_102.xml"
+  },
+  "1753233": {
+   "accession": "0001888524-26-021813",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2018-C47",
+   "loans": 113,
+   "url": "https://www.sec.gov/Archives/edgar/data/1753233/000188852426021813/exh_102.xml"
+  },
+  "1799385": {
+   "accession": "0001888524-26-021817",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2020-C55",
+   "loans": 109,
+   "url": "https://www.sec.gov/Archives/edgar/data/1799385/000188852426021817/exh_102.xml"
+  },
+  "2047317": {
+   "accession": "0001888524-26-021825",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2025-5C3",
+   "loans": 77,
+   "url": "https://www.sec.gov/Archives/edgar/data/2047317/000188852426021825/exh_102.xml"
+  },
+  "1723291": {
+   "accession": "0001888524-26-021830",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2017-C42",
+   "loans": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/1723291/000188852426021830/exh_102.xml"
+  },
+  "1858289": {
+   "accession": "0001888524-26-021834",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2021-B26 Mortgage Trust",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1858289/000188852426021834/exh_102.xml"
+  },
+  "2023106": {
+   "accession": "0001888524-26-021838",
+   "filed": "2026-12-01",
+   "deal": "BANK 2024-BNK47",
+   "loans": 119,
+   "url": "https://www.sec.gov/Archives/edgar/data/2023106/000188852426021838/exh_102.xml"
+  },
+  "1780678": {
+   "accession": "0001888524-26-021840",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2019-C52",
+   "loans": 137,
+   "url": "https://www.sec.gov/Archives/edgar/data/1780678/000188852426021840/exh_102.xml"
+  },
+  "1698685": {
+   "accession": "0001888524-26-021842",
+   "filed": "2026-12-01",
+   "deal": "BANK 2017-BNK4",
+   "loans": 75,
+   "url": "https://www.sec.gov/Archives/edgar/data/1698685/000188852426021842/exh_102.xml"
+  },
+  "1757928": {
+   "accession": "0001888524-26-021844",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2018-C48",
+   "loans": 108,
+   "url": "https://www.sec.gov/Archives/edgar/data/1757928/000188852426021844/exh_102.xml"
+  },
+  "1889297": {
+   "accession": "0001888524-26-021848",
+   "filed": "2026-12-01",
+   "deal": "BANK 2021-BNK37",
+   "loans": 149,
+   "url": "https://www.sec.gov/Archives/edgar/data/1889297/000188852426021848/exh_102.xml"
+  },
+  "1752363": {
+   "accession": "0001888524-26-021858",
+   "filed": "2026-12-01",
+   "deal": "DBGS 2018-C1 Mortgage Trust",
+   "loans": 117,
+   "url": "https://www.sec.gov/Archives/edgar/data/1752363/000188852426021858/exh_102.xml"
+  },
+  "1714679": {
+   "accession": "0001888524-26-021864",
+   "filed": "2026-12-01",
+   "deal": "BANK 2017-BNK7",
+   "loans": 87,
+   "url": "https://www.sec.gov/Archives/edgar/data/1714679/000188852426021864/exh_102.xml"
+  },
+  "2077898": {
+   "accession": "0001888524-26-021866",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2025-5C6",
+   "loans": 26,
+   "url": "https://www.sec.gov/Archives/edgar/data/2077898/000188852426021866/exh_102.xml"
+  },
+  "2053102": {
+   "accession": "0001888524-26-021868",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2025-C64",
+   "loans": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/2053102/000188852426021868/exh_102.xml"
+  },
+  "1789356": {
+   "accession": "0001888524-26-021874",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2019-C53",
+   "loans": 95,
+   "url": "https://www.sec.gov/Archives/edgar/data/1789356/000188852426021874/exh_102.xml"
+  },
+  "1803858": {
+   "accession": "0001888524-26-021876",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2020-C56",
+   "loans": 73,
+   "url": "https://www.sec.gov/Archives/edgar/data/1803858/000188852426021876/exh_102.xml"
+  },
+  "1891774": {
+   "accession": "0001888524-26-021879",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2021-C61",
+   "loans": 179,
+   "url": "https://www.sec.gov/Archives/edgar/data/1891774/000188852426021879/exh_102.xml"
+  },
+  "2028411": {
+   "accession": "0001888524-26-021881",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2024-5C1",
+   "loans": 55,
+   "url": "https://www.sec.gov/Archives/edgar/data/2028411/000188852426021881/exh_102.xml"
+  },
+  "2024274": {
+   "accession": "0001888524-26-021886",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2024-V8 Mortgage Trust",
+   "loans": 98,
+   "url": "https://www.sec.gov/Archives/edgar/data/2024274/000188852426021886/exh_102.xml"
+  },
+  "1818654": {
+   "accession": "0001888524-26-021896",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2020-C57",
+   "loans": 81,
+   "url": "https://www.sec.gov/Archives/edgar/data/1818654/000188852426021896/exh_102.xml"
+  },
+  "1916018": {
+   "accession": "0001888524-26-021898",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2022-C62",
+   "loans": 91,
+   "url": "https://www.sec.gov/Archives/edgar/data/1916018/000188852426021898/exh_102.xml"
+  },
+  "1728085": {
+   "accession": "0001888524-26-021900",
+   "filed": "2026-12-01",
+   "deal": "BANK 2018-BNK10",
+   "loans": 193,
+   "url": "https://www.sec.gov/Archives/edgar/data/1728085/000188852426021900/exh_102.xml"
+  },
+  "1791239": {
+   "accession": "0001888524-26-021908",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2019-C54",
+   "loans": 100,
+   "url": "https://www.sec.gov/Archives/edgar/data/1791239/000188852426021908/exh_102.xml"
+  },
+  "1966002": {
+   "accession": "0001888524-26-021910",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2023-B38 Mortgage Trust",
+   "loans": 25,
+   "url": "https://www.sec.gov/Archives/edgar/data/1966002/000188852426021910/exh_102.xml"
+  },
+  "2059498": {
+   "accession": "0001888524-26-021914",
+   "filed": "2026-12-01",
+   "deal": "BANK5 2025-5YR14",
+   "loans": 85,
+   "url": "https://www.sec.gov/Archives/edgar/data/2059498/000188852426021914/exh_102.xml"
+  },
+  "2148615": {
+   "accession": "0001888524-26-021918",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2026-V23 Mortgage Trust",
+   "loans": 30,
+   "url": "https://www.sec.gov/Archives/edgar/data/2148615/000188852426021918/exh_102.xml"
+  },
+  "1822166": {
+   "accession": "0001888524-26-021920",
+   "filed": "2026-12-01",
+   "deal": "BANK 2020-BNK28",
+   "loans": 101,
+   "url": "https://www.sec.gov/Archives/edgar/data/1822166/000188852426021920/exh_102.xml"
+  },
+  "1746406": {
+   "accession": "0001888524-26-021926",
+   "filed": "2026-12-01",
+   "deal": "CD 2018-CD7 Mortgage Trust",
+   "loans": 39,
+   "url": "https://www.sec.gov/Archives/edgar/data/1746406/000188852426021926/exh_102.xml"
+  },
+  "1937096": {
+   "accession": "0001888524-26-021940",
+   "filed": "2026-12-01",
+   "deal": "BANK 2022-BNK43",
+   "loans": 110,
+   "url": "https://www.sec.gov/Archives/edgar/data/1937096/000188852426021940/exh_102.xml"
+  },
+  "1827054": {
+   "accession": "0001888524-26-021942",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2020-C58",
+   "loans": 84,
+   "url": "https://www.sec.gov/Archives/edgar/data/1827054/000188852426021942/exh_102.xml"
+  },
+  "1797056": {
+   "accession": "0001888524-26-021944",
+   "filed": "2026-12-01",
+   "deal": "BANK 2020-BNK25",
+   "loans": 108,
+   "url": "https://www.sec.gov/Archives/edgar/data/1797056/000188852426021944/exh_102.xml"
+  },
+  "1766367": {
+   "accession": "0001888524-26-021946",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2019-B10 Mortgage Trust",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/1766367/000188852426021946/exh_102.xml"
+  },
+  "2106400": {
+   "accession": "0001888524-26-021956",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2026-V20 Mortgage Trust",
+   "loans": 34,
+   "url": "https://www.sec.gov/Archives/edgar/data/2106400/000188852426021956/exh_102.xml"
+  },
+  "1840121": {
+   "accession": "0001888524-26-021958",
+   "filed": "2026-12-01",
+   "deal": "BANK 2021-BNK31",
+   "loans": 143,
+   "url": "https://www.sec.gov/Archives/edgar/data/1840121/000188852426021958/exh_102.xml"
+  },
+  "1792157": {
+   "accession": "0001888524-26-021963",
+   "filed": "2026-12-01",
+   "deal": "COMM 2019-GC44 Mortgage Trust",
+   "loans": 43,
+   "url": "https://www.sec.gov/Archives/edgar/data/1792157/000188852426021963/exh_102.xml"
+  },
+  "1782003": {
+   "accession": "0001888524-26-021978",
+   "filed": "2026-12-01",
+   "deal": "CD 2019-CD8 Mortgage Trust",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/1782003/000188852426021978/exh_102.xml"
+  },
+  "1885855": {
+   "accession": "0001888524-26-021980",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2021-B30 Mortgage Trust",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1885855/000188852426021980/exh_102.xml"
+  },
+  "2110410": {
+   "accession": "0001888524-26-021983",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2026-B42 Mortgage Trust",
+   "loans": 62,
+   "url": "https://www.sec.gov/Archives/edgar/data/2110410/000188852426021983/exh_102.xml"
+  },
+  "2134743": {
+   "accession": "0001888524-26-021989",
+   "filed": "2026-12-01",
+   "deal": "BANK5 2026-5YR22",
+   "loans": 200,
+   "url": "https://www.sec.gov/Archives/edgar/data/2134743/000188852426021989/exh_102.xml"
+  },
+  "1797288": {
+   "accession": "0001888524-26-021997",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2020-B16 Mortgage Trust",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/1797288/000188852426021997/exh_102.xml"
+  },
+  "1912509": {
+   "accession": "0001888524-26-021999",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2022-B34 Mortgage Trust",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1912509/000188852426021999/exh_102.xml"
+  },
+  "1722194": {
+   "accession": "0001888524-26-022007",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2018-B1 Mortgage Trust",
+   "loans": 185,
+   "url": "https://www.sec.gov/Archives/edgar/data/1722194/000188852426022007/exh_102.xml"
+  },
+  "2136440": {
+   "accession": "0001888524-26-022009",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2026-5C10",
+   "loans": 70,
+   "url": "https://www.sec.gov/Archives/edgar/data/2136440/000188852426022009/exh_102.xml"
+  },
+  "2039612": {
+   "accession": "0001888524-26-022013",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-C30",
+   "loans": 41,
+   "url": "https://www.sec.gov/Archives/edgar/data/2039612/000188852426022013/exh_102.xml"
+  },
+  "1785881": {
+   "accession": "0001888524-26-022015",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2019-B13 Mortgage Trust",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1785881/000188852426022015/exh_102.xml"
+  },
+  "1816147": {
+   "accession": "0001888524-26-022023",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2020-B18 Mortgage Trust",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/1816147/000188852426022023/exh_102.xml"
+  },
+  "1881326": {
+   "accession": "0001888524-26-022027",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2021-C11",
+   "loans": 191,
+   "url": "https://www.sec.gov/Archives/edgar/data/1881326/000188852426022027/exh_102.xml"
+  },
+  "2044180": {
+   "accession": "0001888524-26-022029",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2024-5C31",
+   "loans": 39,
+   "url": "https://www.sec.gov/Archives/edgar/data/2044180/000188852426022029/exh_102.xml"
+  },
+  "1740849": {
+   "accession": "0001888524-26-022033",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2018-B4 Mortgage Trust",
+   "loans": 71,
+   "url": "https://www.sec.gov/Archives/edgar/data/1740849/000188852426022033/exh_102.xml"
+  },
+  "2039535": {
+   "accession": "0001888524-26-022037",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2024-V11 Mortgage Trust",
+   "loans": 26,
+   "url": "https://www.sec.gov/Archives/edgar/data/2039535/000188852426022037/exh_102.xml"
+  },
+  "2049300": {
+   "accession": "0001888524-26-022045",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-C32",
+   "loans": 49,
+   "url": "https://www.sec.gov/Archives/edgar/data/2049300/000188852426022045/exh_102.xml"
+  },
+  "1757018": {
+   "accession": "0001888524-26-022047",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2018-B7 Mortgage Trust",
+   "loans": 48,
+   "url": "https://www.sec.gov/Archives/edgar/data/1757018/000188852426022047/exh_102.xml"
+  },
+  "1818254": {
+   "accession": "0001888524-26-022049",
+   "filed": "2026-12-01",
+   "deal": "DBJPM 2020-C9 Mortgage Trust",
+   "loans": 31,
+   "url": "https://www.sec.gov/Archives/edgar/data/1818254/000188852426022049/exh_102.xml"
+  },
+  "2056663": {
+   "accession": "0001888524-26-022053",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2025-V14 Mortgage Trust",
+   "loans": 35,
+   "url": "https://www.sec.gov/Archives/edgar/data/2056663/000188852426022053/exh_102.xml"
+  },
+  "1701638": {
+   "accession": "0001888524-26-022061",
+   "filed": "2026-12-01",
+   "deal": "JPMCC Commercial Mortgage Securities Trust 2017-JP6",
+   "loans": 42,
+   "url": "https://www.sec.gov/Archives/edgar/data/1701638/000188852426022061/exh_102.xml"
+  },
+  "2063065": {
+   "accession": "0001888524-26-022065",
+   "filed": "2026-12-01",
+   "deal": "Benchmark 2025-V17 Mortgage Trust",
+   "loans": 155,
+   "url": "https://www.sec.gov/Archives/edgar/data/2063065/000188852426022065/exh_102.xml"
+  },
+  "2055003": {
+   "accession": "0001888524-26-022069",
+   "filed": "2026-12-01",
+   "deal": "BBCMS Mortgage Trust 2025-5C33",
+   "loans": 51,
+   "url": "https://www.sec.gov/Archives/edgar/data/2055003/000188852426022069/exh_102.xml"
+  },
+  "1890702": {
+   "accession": "0001888524-26-022071",
+   "filed": "2026-12-01",
+   "deal": "3650R 2021-PF1 Commercial Mortgage Trust",
+   "loans": 35,
+   "url": "https://www.sec.gov/Archives/edgar/data/1890702/000188852426022071/exh_102.xml"
+  },
+  "1948175": {
+   "accession": "0001888524-26-022075",
+   "filed": "2026-12-01",
+   "deal": "3650R 2022-PF2 Commercial Mortgage Trust",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/1948175/000188852426022075/exh_102.xml"
+  },
+  "1703075": {
+   "accession": "0001888524-26-022079",
+   "filed": "2026-12-01",
+   "deal": "CFCRE 2017-C8 Mortgage Trust",
+   "loans": 80,
+   "url": "https://www.sec.gov/Archives/edgar/data/1703075/000188852426022079/exh_102.xml"
+  },
+  "2086308": {
+   "accession": "0001888524-26-022083",
+   "filed": "2026-12-01",
+   "deal": "Wells Fargo Commercial Mortgage Trust 2025-C65",
+   "loans": 23,
+   "url": "https://www.sec.gov/Archives/edgar/data/2086308/000188852426022083/exh_102.xml"
+  },
+  "1793744": {
+   "accession": "0001888524-26-022087",
+   "filed": "2026-12-01",
+   "deal": "CF 2019-CF3 Mortgage Trust",
+   "loans": 48,
+   "url": "https://www.sec.gov/Archives/edgar/data/1793744/000188852426022087/exh_102.xml"
+  },
+  "1866493": {
+   "accession": "0001888524-26-022093",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2021-L6",
+   "loans": 43,
+   "url": "https://www.sec.gov/Archives/edgar/data/1866493/000188852426022093/exh_102.xml"
+  },
+  "1702746": {
+   "accession": "0001888524-26-022095",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33",
+   "loans": 77,
+   "url": "https://www.sec.gov/Archives/edgar/data/1702746/000188852426022095/exh_102.xml"
+  },
+  "1718322": {
+   "accession": "0001888524-26-022099",
+   "filed": "2026-12-02",
+   "deal": "BANK 2017-BNK8",
+   "loans": 90,
+   "url": "https://www.sec.gov/Archives/edgar/data/1718322/000188852426022099/exh_102.xml"
+  },
+  "1872347": {
+   "accession": "0001888524-26-022105",
+   "filed": "2026-12-02",
+   "deal": "BANK 2021-BNK35",
+   "loans": 116,
+   "url": "https://www.sec.gov/Archives/edgar/data/1872347/000188852426022105/exh_102.xml"
+  },
+  "2041680": {
+   "accession": "0001888524-26-022107",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2024-5YR11",
+   "loans": 83,
+   "url": "https://www.sec.gov/Archives/edgar/data/2041680/000188852426022107/exh_102.xml"
+  },
+  "1706303": {
+   "accession": "0001888524-26-022112",
+   "filed": "2026-12-02",
+   "deal": "BANK 2017-BNK5",
+   "loans": 222,
+   "url": "https://www.sec.gov/Archives/edgar/data/1706303/000188852426022112/exh_102.xml"
+  },
+  "1883246": {
+   "accession": "0001888524-26-022116",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2021-L7",
+   "loans": 61,
+   "url": "https://www.sec.gov/Archives/edgar/data/1883246/000188852426022116/exh_102.xml"
+  },
+  "1705163": {
+   "accession": "0001888524-26-022120",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2017-H1",
+   "loans": 58,
+   "url": "https://www.sec.gov/Archives/edgar/data/1705163/000188852426022120/exh_102.xml"
+  },
+  "1778749": {
+   "accession": "0001888524-26-022128",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2019-H7",
+   "loans": 53,
+   "url": "https://www.sec.gov/Archives/edgar/data/1778749/000188852426022128/exh_102.xml"
+  },
+  "2056713": {
+   "accession": "0001888524-26-022130",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C1",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/2056713/000188852426022130/exh_102.xml"
+  },
+  "1784958": {
+   "accession": "0001888524-26-022138",
+   "filed": "2026-12-02",
+   "deal": "BANK 2019-BNK20",
+   "loans": 103,
+   "url": "https://www.sec.gov/Archives/edgar/data/1784958/000188852426022138/exh_102.xml"
+  },
+  "2098810": {
+   "accession": "0001888524-26-022140",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2025-5YR19",
+   "loans": 97,
+   "url": "https://www.sec.gov/Archives/edgar/data/2098810/000188852426022140/exh_102.xml"
+  },
+  "1751743": {
+   "accession": "0001888524-26-022144",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2018-L1",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1751743/000188852426022144/exh_102.xml"
+  },
+  "2071746": {
+   "accession": "0001888524-26-022152",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2025-5YR15",
+   "loans": 77,
+   "url": "https://www.sec.gov/Archives/edgar/data/2071746/000188852426022152/exh_102.xml"
+  },
+  "1791295": {
+   "accession": "0001888524-26-022155",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2019-L3",
+   "loans": 123,
+   "url": "https://www.sec.gov/Archives/edgar/data/1791295/000188852426022155/exh_102.xml"
+  },
+  "2138709": {
+   "accession": "0001888524-26-022157",
+   "filed": "2026-12-02",
+   "deal": "BANK 2026-BNK52",
+   "loans": 85,
+   "url": "https://www.sec.gov/Archives/edgar/data/2138709/000188852426022157/exh_102.xml"
+  },
+  "1758882": {
+   "accession": "0001888524-26-022174",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2018-H4",
+   "loans": 51,
+   "url": "https://www.sec.gov/Archives/edgar/data/1758882/000188852426022174/exh_102.xml"
+  },
+  "1895567": {
+   "accession": "0001888524-26-022176",
+   "filed": "2026-12-02",
+   "deal": "BANK 2021-BNK38",
+   "loans": 74,
+   "url": "https://www.sec.gov/Archives/edgar/data/1895567/000188852426022176/exh_102.xml"
+  },
+  "1792414": {
+   "accession": "0001888524-26-022180",
+   "filed": "2026-12-02",
+   "deal": "BANK 2019-BNK23",
+   "loans": 118,
+   "url": "https://www.sec.gov/Archives/edgar/data/1792414/000188852426022180/exh_102.xml"
+  },
+  "1912724": {
+   "accession": "0001888524-26-022182",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2022-L8",
+   "loans": 39,
+   "url": "https://www.sec.gov/Archives/edgar/data/1912724/000188852426022182/exh_102.xml"
+  },
+  "2140978": {
+   "accession": "0001888524-26-022184",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2026-5YR23",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/2140978/000188852426022184/exh_102.xml"
+  },
+  "1799463": {
+   "accession": "0001888524-26-022192",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2020-L4",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/1799463/000188852426022192/exh_102.xml"
+  },
+  "1723306": {
+   "accession": "0001888524-26-022200",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2017-HR2",
+   "loans": 89,
+   "url": "https://www.sec.gov/Archives/edgar/data/1723306/000188852426022200/exh_102.xml"
+  },
+  "1920442": {
+   "accession": "0001888524-26-022204",
+   "filed": "2026-12-02",
+   "deal": "BANK 2022-BNK41",
+   "loans": 152,
+   "url": "https://www.sec.gov/Archives/edgar/data/1920442/000188852426022204/exh_102.xml"
+  },
+  "1766660": {
+   "accession": "0001888524-26-022208",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2019-L2",
+   "loans": 50,
+   "url": "https://www.sec.gov/Archives/edgar/data/1766660/000188852426022208/exh_102.xml"
+  },
+  "1803308": {
+   "accession": "0001888524-26-022211",
+   "filed": "2026-12-02",
+   "deal": "BANK 2020-BNK26",
+   "loans": 113,
+   "url": "https://www.sec.gov/Archives/edgar/data/1803308/000188852426022211/exh_102.xml"
+  },
+  "2148771": {
+   "accession": "0001888524-26-022215",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2026-5YR24",
+   "loans": 78,
+   "url": "https://www.sec.gov/Archives/edgar/data/2148771/000188852426022215/exh_102.xml"
+  },
+  "1979748": {
+   "accession": "0001888524-26-022221",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2023-5YR2",
+   "loans": 46,
+   "url": "https://www.sec.gov/Archives/edgar/data/1979748/000188852426022221/exh_102.xml"
+  },
+  "1731627": {
+   "accession": "0001888524-26-022223",
+   "filed": "2026-12-02",
+   "deal": "BANK 2018-BNK11",
+   "loans": 81,
+   "url": "https://www.sec.gov/Archives/edgar/data/1731627/000188852426022223/exh_102.xml"
+  },
+  "2091562": {
+   "accession": "0001888524-26-022229",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2",
+   "loans": 178,
+   "url": "https://www.sec.gov/Archives/edgar/data/2091562/000188852426022229/exh_102.xml"
+  },
+  "1950141": {
+   "accession": "0001888524-26-022240",
+   "filed": "2026-12-02",
+   "deal": "BANK 2022-BNK44",
+   "loans": 82,
+   "url": "https://www.sec.gov/Archives/edgar/data/1950141/000188852426022240/exh_102.xml"
+  },
+  "1742383": {
+   "accession": "0001888524-26-022242",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2018-H3",
+   "loans": 136,
+   "url": "https://www.sec.gov/Archives/edgar/data/1742383/000188852426022242/exh_102.xml"
+  },
+  "1816861": {
+   "accession": "0001888524-26-022244",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2020-HR8",
+   "loans": 89,
+   "url": "https://www.sec.gov/Archives/edgar/data/1816861/000188852426022244/exh_102.xml"
+  },
+  "1769961": {
+   "accession": "0001888524-26-022246",
+   "filed": "2026-12-02",
+   "deal": "BANK 2019-BNK17",
+   "loans": 245,
+   "url": "https://www.sec.gov/Archives/edgar/data/1769961/000188852426022246/exh_102.xml"
+  },
+  "1749973": {
+   "accession": "0001888524-26-022252",
+   "filed": "2026-12-02",
+   "deal": "BANK 2018-BNK14",
+   "loans": 148,
+   "url": "https://www.sec.gov/Archives/edgar/data/1749973/000188852426022252/exh_102.xml"
+  },
+  "1974587": {
+   "accession": "0001888524-26-022254",
+   "filed": "2026-12-02",
+   "deal": "MSWF Commercial Mortgage Trust 2023-1",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1974587/000188852426022254/exh_102.xml"
+  },
+  "1830315": {
+   "accession": "0001888524-26-022258",
+   "filed": "2026-12-02",
+   "deal": "BANK 2020-BNK29",
+   "loans": 97,
+   "url": "https://www.sec.gov/Archives/edgar/data/1830315/000188852426022258/exh_102.xml"
+  },
+  "2006016": {
+   "accession": "0001888524-26-022264",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2024-5YR5",
+   "loans": 29,
+   "url": "https://www.sec.gov/Archives/edgar/data/2006016/000188852426022264/exh_102.xml"
+  },
+  "1773339": {
+   "accession": "0001888524-26-022266",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2019-H6",
+   "loans": 46,
+   "url": "https://www.sec.gov/Archives/edgar/data/1773339/000188852426022266/exh_102.xml"
+  },
+  "1848411": {
+   "accession": "0001888524-26-022270",
+   "filed": "2026-12-02",
+   "deal": "BANK 2021-BNK32",
+   "loans": 120,
+   "url": "https://www.sec.gov/Archives/edgar/data/1848411/000188852426022270/exh_102.xml"
+  },
+  "1907569": {
+   "accession": "0001888524-26-022274",
+   "filed": "2026-12-02",
+   "deal": "BANK 2022-BNK40",
+   "loans": 113,
+   "url": "https://www.sec.gov/Archives/edgar/data/1907569/000188852426022274/exh_102.xml"
+  },
+  "2022503": {
+   "accession": "0001888524-26-022278",
+   "filed": "2026-12-02",
+   "deal": "BANK5 2024-5YR7",
+   "loans": 55,
+   "url": "https://www.sec.gov/Archives/edgar/data/2022503/000188852426022278/exh_102.xml"
+  },
+  "1856967": {
+   "accession": "0001888524-26-022284",
+   "filed": "2026-12-02",
+   "deal": "Morgan Stanley Capital I Trust 2021-L5",
+   "loans": 62,
+   "url": "https://www.sec.gov/Archives/edgar/data/1856967/000188852426022284/exh_102.xml"
+  },
+  "2036193": {
+   "accession": "0001888524-26-022290",
+   "filed": "2026-12-02",
+   "deal": "BANK 2024-BNK48",
+   "loans": 95,
+   "url": "https://www.sec.gov/Archives/edgar/data/2036193/000188852426022290/exh_102.xml"
+  },
+  "1789307": {
+   "accession": "0001888524-26-022301",
+   "filed": "2026-12-02",
+   "deal": "BANK 2019-BNK22",
+   "loans": 155,
+   "url": "https://www.sec.gov/Archives/edgar/data/1789307/000188852426022301/exh_102.xml"
+  },
+  "1987419": {
+   "accession": "0001888524-26-022311",
+   "filed": "2026-12-03",
+   "deal": "BMO 2023-C6 Mortgage Trust",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/1987419/000188852426022311/exh_102.xml"
+  },
+  "2061936": {
+   "accession": "0001888524-26-022317",
+   "filed": "2026-12-03",
+   "deal": "BMO 2025-5C11 Mortgage Trust",
+   "loans": 37,
+   "url": "https://www.sec.gov/Archives/edgar/data/2061936/000188852426022317/exh_102.xml"
+  },
+  "2027304": {
+   "accession": "0001888524-26-022319",
+   "filed": "2026-12-03",
+   "deal": "BMO 2024-5C5 Mortgage Trust",
+   "loans": 36,
+   "url": "https://www.sec.gov/Archives/edgar/data/2027304/000188852426022319/exh_102.xml"
+  },
+  "1903688": {
+   "accession": "0001888524-26-022321",
+   "filed": "2026-12-03",
+   "deal": "BMO 2022-C1 Mortgage Trust",
+   "loans": 76,
+   "url": "https://www.sec.gov/Archives/edgar/data/1903688/000188852426022321/exh_102.xml"
+  },
+  "1957662": {
+   "accession": "0001888524-26-022323",
+   "filed": "2026-12-03",
+   "deal": "BMO 2023-C4 Mortgage Trust",
+   "loans": 46,
+   "url": "https://www.sec.gov/Archives/edgar/data/1957662/000188852426022323/exh_102.xml"
+  },
+  "2063015": {
+   "accession": "0001888524-26-022331",
+   "filed": "2026-12-03",
+   "deal": "BMO 2026-5C14 Mortgage Trust",
+   "loans": 33,
+   "url": "https://www.sec.gov/Archives/edgar/data/2063015/000188852426022331/exh_102.xml"
+  },
+  "1995500": {
+   "accession": "0001888524-26-022335",
+   "filed": "2026-12-03",
+   "deal": "BMO 2023-C7 Mortgage Trust",
+   "loans": 31,
+   "url": "https://www.sec.gov/Archives/edgar/data/1995500/000188852426022335/exh_102.xml"
+  },
+  "2044614": {
+   "accession": "0001888524-26-022337",
+   "filed": "2026-12-03",
+   "deal": "BMO 2024-5C8 Mortgage Trust",
+   "loans": 130,
+   "url": "https://www.sec.gov/Archives/edgar/data/2044614/000188852426022337/exh_102.xml"
+  },
+  "2061934": {
+   "accession": "0001888524-26-022343",
+   "filed": "2026-12-03",
+   "deal": "BMO 2025-5C12 Mortgage Trust",
+   "loans": 45,
+   "url": "https://www.sec.gov/Archives/edgar/data/2061934/000188852426022343/exh_102.xml"
+  },
+  "2034419": {
+   "accession": "0001888524-26-022348",
+   "filed": "2026-12-03",
+   "deal": "BMO 2024-5C6 Mortgage Trust",
+   "loans": 32,
+   "url": "https://www.sec.gov/Archives/edgar/data/2034419/000188852426022348/exh_102.xml"
+  },
+  "1932997": {
+   "accession": "0001888524-26-022351",
+   "filed": "2026-12-03",
+   "deal": "BMO 2022-C2 Mortgage Trust",
+   "loans": 38,
+   "url": "https://www.sec.gov/Archives/edgar/data/1932997/000188852426022351/exh_102.xml"
+  },
+  "1994754": {
+   "accession": "0001888524-26-022353",
+   "filed": "2026-12-03",
+   "deal": "BMO 2023-5C2 Mortgage Trust",
+   "loans": 47,
+   "url": "https://www.sec.gov/Archives/edgar/data/1994754/000188852426022353/exh_102.xml"
+  },
+  "1972920": {
+   "accession": "0001888524-26-022357",
+   "filed": "2026-12-03",
+   "deal": "BMO 2023-C5 Mortgage Trust",
+   "loans": 34,
+   "url": "https://www.sec.gov/Archives/edgar/data/1972920/000188852426022357/exh_102.xml"
+  },
+  "2128774": {
+   "accession": "0001888524-26-022361",
+   "filed": "2026-12-03",
+   "deal": "BMO 2026-5C15 Mortgage Trust",
+   "loans": 25,
+   "url": "https://www.sec.gov/Archives/edgar/data/2128774/000188852426022361/exh_102.xml"
+  },
+  "2006440": {
+   "accession": "0001888524-26-022363",
+   "filed": "2026-12-03",
+   "deal": "BMO 2024-5C3 Mortgage Trust",
+   "loans": 74,
+   "url": "https://www.sec.gov/Archives/edgar/data/2006440/000188852426022363/exh_102.xml"
+  },
+  "1942599": {
+   "accession": "0001888524-26-022375",
+   "filed": "2026-12-03",
+   "deal": "BMO 2022-C3 Mortgage Trust",
+   "loans": 48,
+   "url": "https://www.sec.gov/Archives/edgar/data/1942599/000188852426022375/exh_102.xml"
+  },
+  "2051421": {
+   "accession": "0001888524-26-022377",
+   "filed": "2026-12-03",
+   "deal": "BMO 2025-C11 Mortgage Trust",
+   "loans": 63,
+   "url": "https://www.sec.gov/Archives/edgar/data/2051421/000188852426022377/exh_102.xml"
+  },
+  "2061933": {
+   "accession": "0001888524-26-022379",
+   "filed": "2026-12-03",
+   "deal": "BMO 2025-5C13 Mortgage Trust",
+   "loans": 30,
+   "url": "https://www.sec.gov/Archives/edgar/data/2061933/000188852426022379/exh_102.xml"
+  },
+  "2016125": {
+   "accession": "0001888524-26-022381",
+   "filed": "2026-12-03",
+   "deal": "BMO 2024-5C4 Mortgage Trust",
+   "loans": 39,
+   "url": "https://www.sec.gov/Archives/edgar/data/2016125/000188852426022381/exh_102.xml"
+  },
+  "1984246": {
+   "accession": "0001888524-26-022388",
+   "filed": "2026-12-03",
+   "deal": "BMO 2023-5C1 Mortgage Trust",
+   "loans": 49,
+   "url": "https://www.sec.gov/Archives/edgar/data/1984246/000188852426022388/exh_102.xml"
+  },
+  "2136643": {
+   "accession": "0001888524-26-022389",
+   "filed": "2026-12-03",
+   "deal": "BMO 2026-5C16 Mortgage Trust",
+   "loans": 25,
+   "url": "https://www.sec.gov/Archives/edgar/data/2136643/000188852426022389/exh_102.xml"
+  },
+  "2024812": {
+   "accession": "0001888524-26-022393",
+   "filed": "2026-12-03",
+   "deal": "BMO 2024-C9 Mortgage Trust",
+   "loans": 45,
+   "url": "https://www.sec.gov/Archives/edgar/data/2024812/000188852426022393/exh_102.xml"
+  },
+  "2048804": {
+   "accession": "0001888524-26-022397",
+   "filed": "2026-12-03",
+   "deal": "BMO 2025-5C9 Mortgage Trust",
+   "loans": 31,
+   "url": "https://www.sec.gov/Archives/edgar/data/2048804/000188852426022397/exh_102.xml"
+  },
+  "2038433": {
+   "accession": "0001888524-26-022399",
+   "filed": "2026-12-03",
+   "deal": "BMO 2024-5C7 Mortgage Trust",
+   "loans": 35,
+   "url": "https://www.sec.gov/Archives/edgar/data/2038433/000188852426022399/exh_102.xml"
+  },
+  "2108968": {
+   "accession": "0001539497-26-003176",
+   "filed": "2026-12-04",
+   "deal": "Nomura Commercial Asset Depositor Co LLC",
+   "loans": 78,
+   "url": "https://www.sec.gov/Archives/edgar/data/2108968/000153949726003176/exh_102.xml"
+  },
+  "2155223": {
+   "accession": "0001539497-26-003199",
+   "filed": "2026-12-07",
+   "deal": "BMO 2026-5C17 Mortgage Trust",
+   "loans": 40,
+   "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003199/exh_102.xml"
+  },
+  "1258361": {
+   "accession": "0001539497-26-003205",
+   "filed": "2026-12-07",
+   "deal": "CITIGROUP COMMERCIAL MORTGAGE SECURITIES INC",
+   "loans": 25,
+   "url": "https://www.sec.gov/Archives/edgar/data/1258361/000153949726003205/exh_102.xml"
+  },
+  "1547361": {
+   "accession": "0001539497-26-003238",
+   "filed": "2026-12-08",
+   "deal": "Morgan Stanley Capital I Inc.",
+   "loans": 24,
+   "url": "https://www.sec.gov/Archives/edgar/data/1547361/000153949726003238/exh_102.xml"
+  },
+  "2167004": {
+   "accession": "0001539497-26-003249",
+   "filed": "2026-12-08",
+   "deal": "BANK 2026-BNK53",
+   "loans": 85,
+   "url": "https://www.sec.gov/Archives/edgar/data/2167004/000153949726003249/exh_102.xml"
+  },
+  "2168148": {
+   "accession": "0001539497-26-003264",
+   "filed": "2026-12-08",
+   "deal": "BBCMS Mortgage Trust 2026-5C44",
+   "loans": 42,
+   "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003264/exh_102.xml"
+  },
+  "1734103": {
+   "accession": "0001628297-26-001100",
+   "filed": "2026-12-11",
+   "deal": "BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST",
+   "loans": 45,
+   "url": "https://www.sec.gov/Archives/edgar/data/1734103/000162829726001100/ex102.xml"
+  },
+  "2063009": {
+   "accession": "0001628297-26-001102",
+   "filed": "2026-12-11",
+   "deal": "BMO 2026-C15 Mortgage Trust",
+   "loans": 62,
+   "url": "https://www.sec.gov/Archives/edgar/data/2063009/000162829726001102/ex102.xml"
+  }
+ }
+}

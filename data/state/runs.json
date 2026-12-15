@@ -60,5 +60,15 @@
    "file": "arcgis:National_Risk_Index_Counties",
    "counties": 3232
   }
+ },
+ "cmbs": {
+  "tried_at": "2026-12-15T11:17:00.509656+00:00",
+  "ok_at": "2026-12-15T11:17:00.509656+00:00",
+  "error": null,
+  "result": {
+   "new": 386,
+   "deals": 385,
+   "properties": 40789
+  }
  }
 }
