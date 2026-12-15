@@ -1,7 +1,20 @@
 {
- "built_at": "2026-12-15T11:49:04.262984+00:00",
+ "built_at": "2026-12-15T12:32:22.828234+00:00",
  "counties": 3222,
  "coverage": {
+  "cmbs": {
+   "trusts": 385,
+   "property_rows": 40789,
+   "active_balance": 286786440575.44604,
+   "county_match_rate_by_balance": 0.8910537653287111,
+   "match_methods": {
+    "name": 22850,
+    "NaN": 1645,
+    "zip": 138,
+    "state": 3
+   },
+   "latest_filing": "2026-12-11"
+  },
   "fdic": {
    "rows": 3197,
    "matched_counties": 3182
@@ -31,14 +44,6 @@
   }
  },
  "source_meta": {
-  "extras/population_meta": {
-   "vintage": 2025,
-   "counties": 3144
-  },
-  "extras/nri_meta": {
-   "file": "arcgis:National_Risk_Index_Counties",
-   "counties": 3232
-  },
   "jobs/laus_meta": {
    "month": "2026-09",
    "counties": 3221
@@ -47,6 +52,14 @@
    "year": 2026,
    "quarter": 2,
    "counties": 3224
+  },
+  "extras/nri_meta": {
+   "file": "arcgis:National_Risk_Index_Counties",
+   "counties": 3232
+  },
+  "extras/population_meta": {
+   "vintage": 2025,
+   "counties": 3144
   },
   "fdic/meta": {
    "call_report_date": "20260930",
@@ -129,11 +142,11 @@
    }
   },
   "cmbs": {
-   "tried_at": "2026-12-15T11:17:00.509656+00:00",
-   "ok_at": "2026-12-15T11:17:00.509656+00:00",
+   "tried_at": "2026-12-15T12:32:16.104534+00:00",
+   "ok_at": "2026-12-15T12:32:16.104534+00:00",
    "error": null,
    "result": {
-    "new": 386,
+    "new": 0,
     "deals": 385,
     "properties": 40789
    }
