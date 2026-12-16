@@ -50,7 +50,7 @@
   }
  },
  "sba504": {
-  "tried_at": "2026-12-15T13:02:47.537070+00:00",
+  "tried_at": "2026-12-16T12:15:57.619765+00:00",
   "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
  },
  "nri": {
@@ -63,8 +63,8 @@
   }
  },
  "cmbs": {
-  "tried_at": "2026-12-15T12:32:16.104534+00:00",
-  "ok_at": "2026-12-15T12:32:16.104534+00:00",
+  "tried_at": "2026-12-16T12:13:46.356709+00:00",
+  "ok_at": "2026-12-16T12:13:46.356709+00:00",
   "error": null,
   "result": {
    "new": 0,
