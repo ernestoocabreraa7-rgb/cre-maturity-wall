@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T12:09:41.278481+00:00",
+ "built_at": "2026-12-18T12:11:32.256194+00:00",
  "counties": 3222,
  "coverage": {
   "cmbs": {
@@ -48,14 +48,11 @@
   }
  },
  "source_meta": {
-  "jobs/laus_meta": {
-   "month": "2026-09",
-   "counties": 3221
-  },
-  "jobs/qcew_meta": {
-   "year": 2026,
-   "quarter": 2,
-   "counties": 3224
+  "fdic/meta": {
+   "call_report_date": "20260930",
+   "sod_year": "2026",
+   "banks": 4284,
+   "counties": 3197
   },
   "extras/nri_meta": {
    "file": "arcgis:National_Risk_Index_Counties",
@@ -71,12 +68,6 @@
    "counties": 896,
    "note": "County totals only; counties with fewer than 3 active loans are suppressed."
   },
-  "fdic/meta": {
-   "call_report_date": "20260930",
-   "sod_year": "2026",
-   "banks": 4284,
-   "counties": 3197
-  },
   "permits/meta": {
    "latest_month": "202610",
    "window_12m": [
@@ -85,6 +76,15 @@
    ],
    "months_loaded": 23,
    "counties": 3020
+  },
+  "jobs/qcew_meta": {
+   "year": 2026,
+   "quarter": 2,
+   "counties": 3224
+  },
+  "jobs/laus_meta": {
+   "month": "2026-09",
+   "counties": 3221
   }
  },
  "runs": {
@@ -139,7 +139,7 @@
    }
   },
   "sba504": {
-   "tried_at": "2026-12-17T12:09:10.981017+00:00",
+   "tried_at": "2026-12-18T12:10:53.823119+00:00",
    "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
   },
   "nri": {
@@ -152,8 +152,8 @@
    }
   },
   "cmbs": {
-   "tried_at": "2026-12-17T12:07:04.118152+00:00",
-   "ok_at": "2026-12-17T12:07:04.118152+00:00",
+   "tried_at": "2026-12-18T12:08:42.449275+00:00",
+   "ok_at": "2026-12-18T12:08:42.449275+00:00",
    "error": null,
    "result": {
     "new": 0,
