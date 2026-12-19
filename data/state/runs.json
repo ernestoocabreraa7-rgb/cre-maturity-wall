@@ -50,7 +50,7 @@
   }
  },
  "sba504": {
-  "tried_at": "2026-12-18T12:10:53.823119+00:00",
+  "tried_at": "2026-12-19T12:00:33.899413+00:00",
   "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
  },
  "nri": {
@@ -63,11 +63,11 @@
   }
  },
  "cmbs": {
-  "tried_at": "2026-12-18T12:08:42.449275+00:00",
-  "ok_at": "2026-12-18T12:08:42.449275+00:00",
+  "tried_at": "2026-12-19T11:58:26.808426+00:00",
+  "ok_at": "2026-12-19T11:58:26.808426+00:00",
   "error": null,
   "result": {
-   "new": 0,
+   "new": 1,
    "deals": 385,
    "properties": 40789
   }
