@@ -626,11 +626,11 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2159643/000153949726003025/exh_102.xml"
   },
   "1690110": {
-   "accession": "0001888524-26-020572",
-   "filed": "2026-11-19",
+   "accession": "0001888524-26-022936",
+   "filed": "2026-12-23",
    "deal": "CFCRE 2016-C7 Mortgage Trust",
    "loans": 37,
-   "url": "https://www.sec.gov/Archives/edgar/data/1690110/000188852426020572/exh_102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1690110/000188852426022936/exh_102.xml"
   },
   "1778232": {
    "accession": "0001888524-26-022726",
@@ -815,60 +815,60 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2155221/000153949726003108/exh_102.xml"
   },
   "1690255": {
-   "accession": "0001628297-26-001010",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001113",
+   "filed": "2026-12-23",
    "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6",
    "loans": 54,
-   "url": "https://www.sec.gov/Archives/edgar/data/1690255/000162829726001010/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1690255/000162829726001113/ex102.xml"
   },
   "1718304": {
-   "accession": "0001628297-26-001012",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001115",
+   "filed": "2026-12-23",
    "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-C4",
    "loans": 57,
-   "url": "https://www.sec.gov/Archives/edgar/data/1718304/000162829726001012/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1718304/000162829726001115/ex102.xml"
   },
   "1731044": {
-   "accession": "0001628297-26-001016",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001119",
+   "filed": "2026-12-23",
    "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2",
    "loans": 52,
-   "url": "https://www.sec.gov/Archives/edgar/data/1731044/000162829726001016/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1731044/000162829726001119/ex102.xml"
   },
   "1740450": {
-   "accession": "0001628297-26-001018",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001123",
+   "filed": "2026-12-23",
    "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C5",
    "loans": 40,
-   "url": "https://www.sec.gov/Archives/edgar/data/1740450/000162829726001018/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1740450/000162829726001123/ex102.xml"
   },
   "1751874": {
-   "accession": "0001628297-26-001020",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001121",
+   "filed": "2026-12-23",
    "deal": "BENCHMARK 2018-B6 MORTGAGE TRUST",
    "loans": 52,
-   "url": "https://www.sec.gov/Archives/edgar/data/1751874/000162829726001020/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1751874/000162829726001121/ex102.xml"
   },
   "1757925": {
-   "accession": "0001628297-26-001022",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001125",
+   "filed": "2026-12-23",
    "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6",
    "loans": 73,
-   "url": "https://www.sec.gov/Archives/edgar/data/1757925/000162829726001022/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1757925/000162829726001125/ex102.xml"
   },
   "1783287": {
-   "accession": "0001628297-26-001024",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001127",
+   "filed": "2026-12-23",
    "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41",
    "loans": 43,
-   "url": "https://www.sec.gov/Archives/edgar/data/1783287/000162829726001024/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1783287/000162829726001127/ex102.xml"
   },
   "1791183": {
-   "accession": "0001628297-26-001026",
-   "filed": "2026-11-25",
+   "accession": "0001628297-26-001129",
+   "filed": "2026-12-23",
    "deal": "CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43",
    "loans": 87,
-   "url": "https://www.sec.gov/Archives/edgar/data/1791183/000162829726001026/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1791183/000162829726001129/ex102.xml"
   },
   "2145996": {
    "accession": "0001888524-26-020984",
@@ -3279,11 +3279,11 @@
    "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003264/exh_102.xml"
   },
   "1734103": {
-   "accession": "0001628297-26-001100",
-   "filed": "2026-12-11",
+   "accession": "0001628297-26-001117",
+   "filed": "2026-12-23",
    "deal": "BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST",
    "loans": 45,
-   "url": "https://www.sec.gov/Archives/edgar/data/1734103/000162829726001100/ex102.xml"
+   "url": "https://www.sec.gov/Archives/edgar/data/1734103/000162829726001117/ex102.xml"
   },
   "2063009": {
    "accession": "0001628297-26-001102",
