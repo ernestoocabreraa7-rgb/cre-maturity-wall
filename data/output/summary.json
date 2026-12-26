@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "counties": 3222,
  "counties_scored": 3219,
  "bands": {
@@ -23,5 +23,5 @@
   "balance": 466177165851,
   "counties": 896
  },
- "events_7d": 66
+ "events_7d": 39
 }
