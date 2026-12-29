@@ -1,9 +1,9 @@
 {
- "latest_month": "202610",
+ "latest_month": "202611",
  "window_12m": [
-  "202511",
-  "202610"
+  "202512",
+  "202611"
  ],
- "months_loaded": 23,
+ "months_loaded": 24,
  "counties": 3020
 }
