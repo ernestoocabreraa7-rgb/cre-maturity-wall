@@ -1,19 +1,19 @@
 {
- "built_at": "2026-12-30T12:13:31.862060+00:00",
+ "built_at": "2026-12-31T12:13:27.185651+00:00",
  "counties": 3222,
  "coverage": {
   "cmbs": {
    "trusts": 385,
-   "property_rows": 40789,
-   "active_balance": 285908070006.5045,
-   "county_match_rate_by_balance": 0.8909468794550749,
+   "property_rows": 40829,
+   "active_balance": 284588143892.9432,
+   "county_match_rate_by_balance": 0.891064902054635,
    "match_methods": {
-    "name": 22797,
-    "NaN": 1641,
-    "zip": 137,
+    "name": 22752,
+    "NaN": 1643,
+    "zip": 136,
     "state": 3
    },
-   "latest_filing": "2026-12-28"
+   "latest_filing": "2026-12-30"
   },
   "fdic": {
    "rows": 3197,
@@ -139,7 +139,7 @@
    }
   },
   "sba504": {
-   "tried_at": "2026-12-30T12:12:47.517230+00:00",
+   "tried_at": "2026-12-31T12:12:43.065371+00:00",
    "error": "RuntimeError: giving up on https://web.data.sba.gov/en/dataset/7-a-504-foia/resource/10ccbf6e-4c31-4ae4-b155-852cf20b2468"
   },
   "nri": {
@@ -152,13 +152,13 @@
    }
   },
   "cmbs": {
-   "tried_at": "2026-12-30T12:10:40.714988+00:00",
-   "ok_at": "2026-12-30T12:10:40.714988+00:00",
+   "tried_at": "2026-12-31T12:10:35.794446+00:00",
+   "ok_at": "2026-12-31T12:10:35.794446+00:00",
    "error": null,
    "result": {
-    "new": 0,
+    "new": 201,
     "deals": 385,
-    "properties": 40789
+    "properties": 40829
    }
   }
  }
