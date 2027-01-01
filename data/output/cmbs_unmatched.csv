@@ -6,25 +6,25 @@ Morgan Stanley Capital I Trust 2017-HR2,Extra Space Self Storage Portfolio,,,,,9
 BANK 2018-BNK10,LARP I Portfolio,,,,,90000000.0
 BANK5 2026-5YR20,Various,,,,,89100000.0
 BANK5 2025-5YR14,Southeast Workforce MHC Portfolio,,,,,88000000.0
-GS Mortgage Securities Trust 2017-GS7,Long Island Prime Portfolio - Uniondale,,,,,85000000.0
 BANK 2019-BNK21,Storage Post Portfolio,,,,,85000000.0
+GS Mortgage Securities Trust 2017-GS7,Long Island Prime Portfolio - Uniondale,,,,,85000000.0
 BANK5 2024-5YR10,Ignite Portfolio,,,,,83000000.0
-BANK5 2025-5YR17,Etude Self Storage West Coast Portfolio,,,,,80000000.0
 BANK 2024-BNK48,Soho Grand & The Roxy Hotel,,NY,,,80000000.0
+BANK5 2025-5YR17,Etude Self Storage West Coast Portfolio,,,,,80000000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,California Office Portfolio,,CA,,,78000000.0
 BANK 2019-BNK24,Bronx Multifamily Portfolio II,,NY,,,77000000.0
 BANK 2020-BNK26,FTERE Bronx Portfolio 3,,NY,,,76680000.0
-BANK5 2024-5YR11,Sunbelt MHC Portfolio,,,,,75000000.0
+BANK 2022-BNK41,,,,,,75000000.0
 BANK 2022-BNK39,ExchangeRight Net Leased Portfolio #52,,,,,73460000.0
 GS Mortgage Securities Trust 2017-GS7,Long Island Prime Portfolio - Melville,,,,,72300000.0
 CSAIL 2017-C8 Commercial Mortgage Trust,,,,,,72000000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C3,WAND MHC Portfolio,,,,,70500000.0
 BANK 2024-BNK48,Poindexter Industrial Portfolio,,,,,70482374.28
-BANK5 2023-5YR1,Orlando Office Portfolio,,FL,,,70000000.0
-Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,Pismo Beach & Queenstown Premium Outlets,,,,,70000000.0
-BANK5 2026-5YR25,NH Net REIT Portfolio,,,,,70000000.0
-GS Mortgage Securities Trust 2017-GS8,Spectrum Office Portfolio,,CA,,,70000000.0
 Wells Fargo Commercial Mortgage Trust 2018-C47,Starwood Hotel Portfolio,,,,,70000000.0
+Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,Pismo Beach & Queenstown Premium Outlets,,,,,70000000.0
+GS Mortgage Securities Trust 2017-GS8,Spectrum Office Portfolio,,CA,,,70000000.0
+BANK5 2026-5YR25,NH Net REIT Portfolio,,,,,70000000.0
+BANK5 2023-5YR1,Orlando Office Portfolio,,FL,,,70000000.0
 BANK 2021-BNK33,Equus Industrial Portfolio,,,,,69903870.0
 BANK5 Trust 2024-5YR6,Kleban Retail Portfolio,,,,,69800000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,U-Haul AREC Portfolio 22,,,,,69619746.77
@@ -32,27 +32,26 @@ BANK 2018-BNK15,Millennium Partners Portfolio,,,,,68967124.17
 BANK 2020-BNK25,Houston-Austin Multifamily Portfolio,,TX,,,68000000.0
 BANK 2021-BNK36,ExchangeRight Portfolio 50,,,,,66940000.0
 BANK 2018-BNK11,Extra Space - TIAA Self Storage Portfolio,,,,,66000000.0
-BANK 2018-BNK10,Brookwood Chase Portfolio,,LA,,,65000000.0
-BANK 2018-BNK14,Starwood Hotel Portfolio,,,,,65000000.0
-Benchmark 2026-V22 Mortgage Trust,Compass Storage National Portfolio,,,,,65000000.0
-BANK5 2023-5YR1,Seminole Trail Portfolio,,VA,,,65000000.0
-BANK 2023-BNK45,Orlando Office Portfolio,,FL,,,65000000.0
 Benchmark 2026-V24 Mortgage Trust,COMPASS STORAGE NATIONAL PORTFOLIO 2.0,,,,,65000000.0
+BANK 2018-BNK10,Brookwood Chase Portfolio,,LA,,,65000000.0
+Benchmark 2026-V22 Mortgage Trust,Compass Storage National Portfolio,,,,,65000000.0
+BANK 2023-BNK45,Orlando Office Portfolio,,FL,,,65000000.0
+BANK5 2023-5YR1,Seminole Trail Portfolio,,VA,,,65000000.0
 BMO 2024-5C8 Mortgage Trust,Black Spruce - Briarwood and Prospect,,NY,,,64000000.0
 BANK 2020-BNK28,FTERE Bronx Portfolio 6,,NY,,,63800000.0
 Benchmark 2026-V22 Mortgage Trust,Mountain Industrial Portfolio,,,,,63143380.54
 BANK 2019-BNK22,ExchangeRight Net Leased Portfolio #29,,,,,62527000.0
-BANK 2017-BNK8,DHG Greater Boston Hotel Portfolio,,MA,,,61358500.4
 BANK 2019-BNK23,ExchangeRight Net Leased Portfolio,,,,,61342800.0
+BANK 2017-BNK8,DHG Greater Boston Hotel Portfolio,,MA,,,61221289.73
 BANK 2022-BNK40,Life Science Office Portfolio,,,,,60500000.0
 BANK5 2025-5YR19,Badger Portfolio,,WI,,,60393600.0
 BBCMS Mortgage Trust 2025-5C38,ESA Portfolio,,,,,60160000.0
+BANK5 2026-5YR22,Southeast MHP Portfolio,,,,,60000000.0
 GS Mortgage Securities Trust 2020-GC47,Saban Self Storage Portfolio,,,,,60000000.0
 Benchmark 2026-V24 Mortgage Trust,OLD EDWARDS PORTFOLIO,,,,,60000000.0
-BANK 2018-BNK10,Extra Space SS Portfolio,,,,,60000000.0
-Benchmark 2025-V17 Mortgage Trust,Pacifica Hotel Portfolio (4-Pack),,CA,,,60000000.0
 GS Mortgage Securities Trust 2020-GC47,"Moffett Towers Buildings A, B & C",,CA,,,60000000.0
-BANK5 2026-5YR22,Southeast MHP Portfolio,,,,,60000000.0
+Benchmark 2025-V17 Mortgage Trust,Pacifica Hotel Portfolio (4-Pack),,CA,,,60000000.0
+BANK 2018-BNK10,Extra Space SS Portfolio,,,,,60000000.0
 BANK 2019-BNK24,Austin Marriott Portfolio,,TX,,,59944396.87
 BANK 2018-BNK10,Wisconsin Hotel Portfolio,,WI,,,59076244.64
 BBCMS Mortgage Trust 2025-5C38,Hyatt Place Portfolio,,,,,59000000.0
@@ -64,8 +63,8 @@ Benchmark 2018-B5 Mortgage Trust,NY & CT NNN Portfolio,,,,,57375000.0
 BMO 2026-C14 Mortgage Trust,U-Haul AREC RW Portfolio,,,,,56852380.44
 DBGS 2018-C1 Mortgage Trust,,,,,,56800000.0
 Benchmark 2025-V18 Mortgage Trust,Waterford Multifamily Portfolio,,,,,55110000.0
-BANK 2019-BNK21,,,,,,55000000.0
 BANK 2022-BNK40,,,,,,55000000.0
+BANK 2019-BNK21,,,,,,55000000.0
 Wells Fargo Commercial Mortgage Trust 2020-C57,PGH17 Self Storage Portfolio,,,,,54896852.35
 BANK 2020-BNK29,ExchangeRight Net Leased Portfolio 40,,,,,54200000.0
 Morgan Stanley Capital I Trust 2020-HR8,FTERE Bronx Portfolio 5,,NY,,,53900000.0
@@ -78,34 +77,33 @@ BANK5 2024-5YR12,Mini Mall Self Storage,,,,,52500000.0
 Benchmark 2025-V18 Mortgage Trust,REVA Portfolio,,,,,52372584.92
 BANK 2019-BNK16,ExchangeRight Net Leased Portfolio #25,,,,,52281500.0
 Wells Fargo Commercial Mortgage Trust 2026-5C8,Olive Industrial 4-Pack,,,,,52166000.0
-BANK 2018-BNK14,ExchangeRight Net Leased Portfolio #23,,,,,51435200.0
 GS Mortgage Securities Trust 2020-GC47,Chicagoland Industrial Portfolio,,IL,,,51155000.0
 Benchmark 2025-V15 Mortgage Trust,Compass SS National Portfolio,,,,,51000000.0
 BANK 2019-BNK23,FTERE Bronx Multifamily Portfolio,,NY,,,50400000.0
-BANK 2019-BNK23,Oklahoma Multifamily Portfolio,,OK,,,50054606.68
-BANK 2019-BNK23,,,,,,50000000.0
-Morgan Stanley Capital I Trust 2019-L3,ILPT Industrial Portfolio,,,,,50000000.0
-BANK 2020-BNK25,,,,,,50000000.0
-BANK 2021-BNK38,,,,,,50000000.0
-BANK 2019-BNK19,,,,,,50000000.0
-Wells Fargo Commercial Mortgage Trust 2017-C39,Long Island Prime Portfolio - Uniondale,,NY,,,50000000.0
 BANK 2018-BNK15,,,,,,50000000.0
+UBS Commercial Mortgage Trust 2018-C10,NYC REIT Mixed Use Portfolio,,NY,,,50000000.0
+BANK 2019-BNK19,,,,,,50000000.0
 BANK 2019-BNK24,,,,,,50000000.0
+BANK 2019-BNK23,,,,,,50000000.0
+BANK 2021-BNK38,,,,,,50000000.0
+Wells Fargo Commercial Mortgage Trust 2017-C39,Long Island Prime Portfolio - Uniondale,,NY,,,50000000.0
+BANK 2020-BNK25,,,,,,50000000.0
+Benchmark 2018-B5 Mortgage Trust,Workspace,,,,,50000000.0
+Morgan Stanley Capital I Trust 2019-L3,ILPT Industrial Portfolio,,,,,50000000.0
 CD 2017-CD5 MORTGAGE TRUST,,,,,,50000000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,490-504 Myrtle Avenue,,NY,,,50000000.0
-BANK 2018-BNK14,,,,,,50000000.0
 BBCMS Mortgage Trust 2024-C26,Phoenix Industrial Portfolio XI,,,,,50000000.0
-Benchmark 2018-B5 Mortgage Trust,Workspace,,,,,50000000.0
-UBS Commercial Mortgage Trust 2018-C10,NYC REIT Mixed Use Portfolio,,NY,,,50000000.0
+BANK 2019-BNK23,Oklahoma Multifamily Portfolio,,OK,,,49976787.2
 BANK 2022-BNK40,,,,,,49500000.0
-BANK 2025-BNK50,Coastal Equities Portfolio,,,,,49000000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C10,Northwest Atlanta Industrial Portfolio,,GA,,,49000000.0
+BANK 2025-BNK50,Coastal Equities Portfolio,,,,,49000000.0
 BANK 2020-BNK25,Powered Shell Portfolio Sterling,,VA,,,48900000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C3,Wilshire Office Portfolio,,CA,,,48750000.0
 BANK5 2023-5YR1,ExchangeRight Net Leased Portfolio #62,,,,,48500000.0
 Wells Fargo Commercial Mortgage Trust 2017-C38,Long Island Prime Portfolio - Melville,,NY,,,48200000.0
-BBCMS Mortgage Trust 2025-5C34,Ross RV Park Portfolio,,,,,48000000.0
+BANK 2022-BNK41,,,NY,,,48067280.0
 BANK5 2026-5YR20,,,,,,48000000.0
+BBCMS Mortgage Trust 2025-5C34,Ross RV Park Portfolio,,,,,48000000.0
 BANK 2023-BNK45,Anchorage Hiltons Portfolio,,AK,,,47856285.31
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,US Industrial Portfolio V,,,,,47558000.0
 Wells Fargo Commercial Mortgage Trust 2018-C45,Westport Self Storage Portfolio,,,,,47205986.4
@@ -114,25 +112,25 @@ BANK5 2023-5YR1,ExchangeRight Net Leased Portfolio #61,,,,,46872000.0
 BBCMS Mortgage Trust 2020-C7,Inland Self Storage Michigan Portfolio,,MI,,,46457190.01
 BANK5 2023-5YR1,National Warehouse & Distribution Portfolio,,,,,46118140.65
 BBCMS Mortgage Trust 2020-C7,Weston South Carolina Industrial Portfolio,,SC,,,46055004.24
-BANK 2018-BNK14,Millennium Partners Portfolio,,,,,45978082.78
 BANK 2019-BNK24,West LA Multifamily Portfolio,,CA,,,45800000.0
-BANK 2021-BNK35,Rochester Multifamily Portfolio,,NY,,,45722175.16
 BANK5 2024-5YR10,ExchangeRight 68,,,,,45714022.0
+BANK 2021-BNK35,Rochester Multifamily Portfolio,,NY,,,45648871.5
+BANK 2018-BNK14,Rochester Multifamily Portfolio,,NY,,,45648871.5
 BMO 2024-5C8 Mortgage Trust,ICONIQ Multifamily Portfolio,,,,,45500000.0
 GS Mortgage Securities Trust 2019-GC38,Heitman Life Storage Portfolio,,,,,45350000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,East Village Multifamily Portfolio Pool 2,,NY,,,45107662.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,,,,,,45000000.0
-BBCMS Mortgage Trust 2020-C7,ExchangeRight Net Leased Portfolio 32,,,,,45000000.0
-BANK5 2024-5YR7,,,,,,45000000.0
 BANK 2021-BNK32,Extra Space Rock 'N Roll Self Storage Portfolio,,,,,45000000.0
+BBCMS Mortgage Trust 2020-C7,ExchangeRight Net Leased Portfolio 32,,,,,45000000.0
 BANK 2019-BNK22,Storage Post Portfolio,,,,,45000000.0
+BANK5 2024-5YR7,,,,,,45000000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C9,Sunshine Lake MHC Portfolio,,,,,45000000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,,,,,,45000000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,Old Town San Diego Hotel Portfolio,,CA,,,44995067.07
-BANK 2017-BNK5,Starwood Capital Group Hotel Portfolio,,,,,44277181.86
-BANK 2019-BNK22,East Side Manhattan Multifamily Portfolio,,NY,,,44000000.0
-BBCMS Mortgage Trust 2019-C4,ExchangeRight Net Leased Portfolio 28,,,,,44000000.0
 BANK 2018-BNK13,,,,,,44000000.0
+BBCMS Mortgage Trust 2019-C4,ExchangeRight Net Leased Portfolio 28,,,,,44000000.0
+BANK 2019-BNK22,East Side Manhattan Multifamily Portfolio,,NY,,,44000000.0
 BANK 2022-BNK41,Life Science Office Portfolio,,,,,43890000.0
+BANK 2017-BNK5,Starwood Capital Group Hotel Portfolio,,,,,43576064.03
 BANK 2018-BNK13,ExchangeRight Net Leased Portfolio #22,,,,,43521600.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,Midland Office Portfolio,,TX,,,43504836.87
 BMO 2024-5C3 Mortgage Trust,ExchangeRight Net Leased Portfolio #66,,,,,43250000.0
@@ -150,26 +148,26 @@ BANK 2022-BNK41,Shearer's Industrial Portfolio,,,,,41279400.0
 Wells Fargo Commercial Mortgage Trust 2019-C51,ExchangeRight Net Leased Portfolio #27,,,,,41000000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,,,,,,40983633.81
 Wells Fargo Commercial Mortgage Trust 2017-C39,Yeshiva University Portfolio,,NY,,,40548927.55
-BBCMS Mortgage Trust 2020-C7,SSTIV Self Storage Portfolio,,,,,40500000.0
 Benchmark 2025-V16 Mortgage Trust,Prime Storage – NCRS Portfolio,,,,,40500000.0
+BBCMS Mortgage Trust 2020-C7,SSTIV Self Storage Portfolio,,,,,40500000.0
 BANK 2021-BNK31,ExchangeRight Net Leased Portfolio #42,,,,,40495000.0
 Wells Fargo Commercial Mortgage Trust 2018-C47,Virginia Beach Hotel Portfolio,,VA,,,40405405.44
 Benchmark 2026-V22 Mortgage Trust,StorQuest Self-Storage Five-Pack,,,,,40216000.0
-BANK5 2024-5YR9,BioMed 2024 Portfolio 2,,,,,40000000.0
-BANK 2017-BNK8,,,,,,40000000.0
+BANK5 2024-5YR5,33 West State Street and 50 East State Street,,NJ,,,40000000.0
 BANK 2022-BNK43,,,,,,40000000.0
+BANK5 2024-5YR9,,,,,,40000000.0
+BANK 2020-BNK30,ExchangeRight Net Leased Portfolio #41,,,,,40000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C8,Haven Leased Fee Portfolio,,,,,40000000.0
+BANK 2019-BNK18,ILPT Hawaii Portfolio,,HI,,,40000000.0
+BANK5 2024-5YR9,BioMed 2024 Portfolio 2,,,,,40000000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,Brookwood Self Storage LA-MS Portfolio,,,,,40000000.0
 BANK5 2024-5YR12,,,,,,40000000.0
-BANK5 2024-5YR9,,,,,,40000000.0
-Wells Fargo Commercial Mortgage Trust 2020-C58,MGM Grand & Mandalay Bay,,NV,,,40000000.0
+BANK 2017-BNK8,,,,,,40000000.0
+BANK 2022-BNK40,GS Foods Portfolio,,,,,40000000.0
 BANK 2022-BNK43,ExchangeRight Net Leased Portfolio #56,,,,,40000000.0
 Benchmark 2018-B4 Mortgage Trust,Aventura Mall,,FL,,,40000000.0
 BANK5 2025-5YR18,Capital Storage Portfolio,,,,,40000000.0
-BANK 2019-BNK18,ILPT Hawaii Portfolio,,HI,,,40000000.0
-BANK 2022-BNK40,GS Foods Portfolio,,,,,40000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C8,Haven Leased Fee Portfolio,,,,,40000000.0
-BANK5 2024-5YR5,33 West State Street and 50 East State Street,,NJ,,,40000000.0
-BANK 2020-BNK30,ExchangeRight Net Leased Portfolio #41,,,,,40000000.0
+Wells Fargo Commercial Mortgage Trust 2020-C58,MGM Grand & Mandalay Bay,,NV,,,40000000.0
 Benchmark 2026-B43 Mortgage Trust,Phoenix Industrial Portfolio XV,,,,,39774368.68
 Benchmark 2026-B43 Mortgage Trust,Regency Distribution & Retail Portfolio,,PA,,,39757087.91
 BANK5 2026-5YR22,Setna Industrial Portfolio,,,,,39500000.0
@@ -178,11 +176,11 @@ BANK 2019-BNK23,,,,,,39240000.0
 BANK 2019-BNK19,,,,,,39195442.99
 BANK 2018-BNK15,U-Haul AREC 28 Portfolio,,,,,39088578.99
 GS Mortgage Securities Trust 2020-GC47,297 North 7th & 257 15th Street,,NY,,,39000000.0
-BBCMS Mortgage Trust 2025-5C36,ILPT 2025 Portfolio,,,,,38623965.5
 Benchmark 2025-V16 Mortgage Trust,ILPT 2025 Portfolio,,,,,38623965.5
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Harvey Building Products,,,,,38561334.97
+BBCMS Mortgage Trust 2025-5C36,ILPT 2025 Portfolio,,,,,38623965.5
 BANK 2024-BNK47,,,,,,38500000.0
 BANK5 2023-5YR2,Alabama Hotel Portfolio,,AL,,,38500000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Harvey Building Products,,,,,38497249.9
 Wells Fargo Commercial Mortgage Trust 2019-C52,SoCal Retail Portfolio,,CA,,,38270810.35
 BANK 2021-BNK32,ExchangeRight Net Leased Portfolio #43,,,,,38140000.0
 Benchmark 2018-B5 Mortgage Trust,,,,,,38000000.0
@@ -193,12 +191,12 @@ Nomura Commercial Asset Depositor Co LLC,QPM Hotel Portfolio,,TX,,,37800000.0
 Wells Fargo Commercial Mortgage Trust 2018-C45,ExchangeRight Net Leased Portfolio #21,,,,,37795000.0
 BANK 2020-BNK28,ExchangeRight Net Leased Portfolio #39,,,,,37660000.0
 BANK 2021-BNK31,ExchangeRight REIT 2,,,,,37564000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,,,,,,37500000.0
 GS Mortgage Securities Trust 2017-GS8,,,,,,37500000.0
-BANK 2017-BNK7,,,,,,37500000.0
 Wells Fargo Commercial Mortgage Trust 2017-C38,,,,,,37500000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,,,,,,37500000.0
+BANK 2017-BNK7,,,,,,37500000.0
 BANK5 2026-5YR22,ExchangeRight 75,,,,,37330000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Giant Anchored Portfolio,,PA,,,37245753.52
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Giant Anchored Portfolio,,PA,,,37188943.8
 Wells Fargo Commercial Mortgage Trust 2021-C61,Hague + Galleries Mixed Use Portfolio,,NY,,,37000000.0
 BANK 2017-BNK5,,,,,,36821000.0
 BANK 2019-BNK16,Millennium Partners Portfolio,,,,,36782466.22
@@ -210,23 +208,23 @@ BANK 2018-BNK10,Roedel Hotel Portfolio,,,,,36376191.06
 BANK 2017-BNK6,Starwood Capital Hotel Portfolio,,,,,36226368.75
 GS Mortgage Securities Trust 2018-GS10,FXI Portfolio,,,,,36132239.17
 AXDB 2026-MULT1 Mortgage Trust,NW Arkansas Portfolio,,AR,,,36061000.0
-BANK 2022-BNK44,ExchangeRight 59,,,,,36000000.0
 BANK 2021-BNK31,,,,,,36000000.0
+BANK 2022-BNK44,ExchangeRight 59,,,,,36000000.0
 BANK5 2023-5YR3,ExchangeRight Net Leased Portfolio #64,,,,,35925000.0
 BANK 2022-BNK41,,,,,,35910000.0
 CD 2017-CD6 Mortgage Trust,Lightstone Portfolio,,,,,35908308.04
 Wells Fargo Commercial Mortgage Trust 2018-C43,ExchangeRight Net Leased Portfolio #19,,,,,35840000.0
 BANK 2019-BNK23,ILPT Industrial Portfolio,,,,,35760000.0
+BANK 2018-BNK14,Northeast SS Portfolio,,,,,35500000.0
 BANK 2021-BNK35,Northeast SS Portfolio,,,,,35500000.0
-Benchmark 2024-V12 Mortgage Trust,Sunshine MHC Portfolio,,FL,,,35000000.0
-Wells Fargo Commercial Mortgage Trust 2021-C61,TLR Portfolio,,FL,,,35000000.0
-Wells Fargo Commercial Mortgage Trust 2024-5C2,Atrium Hotel Portfolio 24 Pack,,,,,35000000.0
-DBGS 2018-C1 Mortgage Trust,,,,,,35000000.0
-BANK 2024-BNK48,,,,,,35000000.0
 BBCMS Mortgage Trust 2024-C26,Rhino Portfolio 3,,,,,35000000.0
 BANK 2019-BNK23,Sacramento Office Portfolio,,CA,,,35000000.0
+Wells Fargo Commercial Mortgage Trust 2024-5C2,Atrium Hotel Portfolio 24 Pack,,,,,35000000.0
+BANK 2024-BNK48,,,,,,35000000.0
+DBGS 2018-C1 Mortgage Trust,,,,,,35000000.0
+Benchmark 2024-V12 Mortgage Trust,Sunshine MHC Portfolio,,FL,,,35000000.0
+Wells Fargo Commercial Mortgage Trust 2021-C61,TLR Portfolio,,FL,,,35000000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,U-Haul AREC 25 Portfolio,,,,,34875038.54
-BANK 2018-BNK14,U-Haul SAC Portfolio 16,,,,,34840151.52
 Wells Fargo Commercial Mortgage Trust 2024-5C2,Mini Mall Self Storage,,,,,34500000.0
 Benchmark 2026-B43 Mortgage Trust,Leeton Leased Fee Pool C,,,,,34400000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C8,Cottage Cove Apartments,,FL,,,34375000.0
@@ -243,12 +241,12 @@ UBS Commercial Mortgage Trust 2017-C6,National Office Portfolio,,,,,33231752.91
 GS Mortgage Securities Trust 2018-GS10,Quality RV Resorts,,TX,,,33170993.04
 BANK5 2023-5YR4,ExchangeRight Net Leased Portfolio #65,,,,,33100000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,Corporate Woods Portfolio,,KS,,,32986715.81
-BANK 2018-BNK11,North Bay Portfolio,,CA,,,32947593.24
 Wells Fargo Commercial Mortgage Trust 2020-C55,,,,,,32945945.95
+BANK 2018-BNK11,North Bay Portfolio,,CA,,,32893833.49
 BANK5 2026-5YR22,COARE Fund I,,,,,32800000.0
 Wells Fargo Commercial Mortgage Trust 2017-C38,ExchangeRight Net Leased Portfolio #16,,,,,32722000.0
-Wells Fargo Commercial Mortgage Trust 2017-C40,SAVA Holdings IHG Portfolio,,TX,,,32700049.76
 BANK5 2026-5YR24,ExchangeRight Portfolio 76,,,,,32700000.0
+Wells Fargo Commercial Mortgage Trust 2017-C40,SAVA Holdings IHG Portfolio,,TX,,,32642273.03
 Morgan Stanley Capital I Trust 2020-HR8,3210 Riverdale Avenue & 1616 Amsterdam Avenue,,NY,,,32500000.0
 CSMC 2016-NXSR Commercial Mortgage Trust,Walgreens Portfolio I,,,,,32415739.41
 Wells Fargo Commercial Mortgage Trust 2017-C38,,,,,,32400000.0
@@ -258,15 +256,16 @@ CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,Ann Arbor Mixed Use Portfolio,,MI,,,
 Wells Fargo Commercial Mortgage Trust 2019-C50,Ohio Hotel Portfolio,,OH,,,32050036.14
 BANK5 2024-5YR11,,,,,,32000000.0
 BBCMS Mortgage Trust 2026-5C43,,,,,,32000000.0
-BANK5 2025-5YR16,ILPT 2025 Portfolio,,,,,32000000.0
 BANK5 2025-5YR16,,,,,,32000000.0
+BANK5 2025-5YR16,ILPT 2025 Portfolio,,,,,32000000.0
 BANK 2021-BNK31,Inland SE Self Storage Portfolio,,,,,31975887.65
-BANK 2018-BNK11,Northwest Hotel Portfolio,,,,,31948593.57
+BANK 2018-BNK11,Northwest Hotel Portfolio,,,,,31846021.57
+BANK 2018-BNK14,Carleton Portfolio,,CA,,,31622500.0
 BANK 2021-BNK35,Carleton Portfolio,,CA,,,31622500.0
 Morgan Stanley Capital I Trust 2019-L3,GNL Office and Industrial Portfolio,,,,,31563736.59
 Wells Fargo Commercial Mortgage Trust 2018-C44,Northwest Hotel Portfolio,,,,,31508872.63
-BANK 2024-BNK47,,,,,,31500000.0
 BANK 2024-BNK47,DHC Medical Office Portfolio,,,,,31500000.0
+BANK 2024-BNK47,,,,,,31500000.0
 CSAIL 2018-C14 Commercial Mortgage Trust,,,,,,31233065.19
 Wells Fargo Commercial Mortgage Trust 2017-RB1,ExchangeRight Net Leased Portfolio 15,,,,,31200000.0
 BANK 2021-BNK32,,,,,,31000000.0
@@ -279,51 +278,51 @@ BANK5 2025-5YR15,ExchangeRight Net Leased Portfolio #70,,,,,30400000.0
 BBCMS Mortgage Trust 2025-5C34,,,,,,30300000.0
 BMO 2024-5C3 Mortgage Trust,,,,,,30250000.0
 BANK 2019-BNK22,ExchangeRight REIT Portfolio 1,,,,,30231337.0
+Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,Etude Self Storage West Coast Portfolio,,,,,30200000.0
 BANK5 2023-5YR4,Stirling Hotel Portfolio,,,,,30200000.0
 BANK 2017-BNK6,,,,,,30200000.0
-Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,Etude Self Storage West Coast Portfolio,,,,,30200000.0
 Wells Fargo Commercial Mortgage Trust 2017-C38,Starwood Capital Group Hotel Portfolio,,,,,30052457.95
-BANK 2024-BNK48,DMV Portfolio,,NY,,,30021447.29
-BANK 2022-BNK41,,,,,,30000000.0
+Benchmark 2018-B4 Mortgage Trust,,,,,,30000000.0
 Wells Fargo Commercial Mortgage Trust 2019-C50,Goodyear Portfolio,,OH,,,30000000.0
+BMO 2024-5C3 Mortgage Trust,,,,,,30000000.0
+Benchmark 2024-V12 Mortgage Trust,,,,,,30000000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C8,Kirby Industrial,,CA,,,30000000.0
-Benchmark 2025-V18 Mortgage Trust,ESA Portfolio,,,,,30000000.0
-Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,30000000.0
-Morgan Stanley Capital I Trust 2017-HR2,,,,,,30000000.0
+Benchmark 2026-V25 Mortgage Trust,Elder Portfolio,,,,,30000000.0
+Wells Fargo Commercial Mortgage Trust 2018-C48,Starwood Hotel Portfolio,,,,,30000000.0
+BANK 2024-BNK47,SSW Advanced Technologies,,,,,30000000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,Liberty Portfolio,,AZ,,,30000000.0
 BANK 2022-BNK41,,,,,,30000000.0
-BANK 2024-BNK47,SSW Advanced Technologies,,,,,30000000.0
-Wells Fargo Commercial Mortgage Trust 2020-C55,,,,,,30000000.0
-BANK 2021-BNK34,,,,,,30000000.0
-MSWF Commercial Mortgage Trust 2023-2,Rhino Retail Portfolio 2,,,,,30000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,30000000.0
-Benchmark 2024-V12 Mortgage Trust,,,,,,30000000.0
-Benchmark 2024-V12 Mortgage Trust,CBM Portfolio,,,,,30000000.0
-Benchmark 2018-B4 Mortgage Trust,,,,,,30000000.0
-BANK 2021-BNK35,Goodfarb Industrial Portfolio,,VA,,,30000000.0
-BANK5 2025-5YR14,,,,,,30000000.0
-Wells Fargo Commercial Mortgage Trust 2022-C62,Pacific Castle Portfolio,,,,,30000000.0
-BANK5 2025-5YR17,,,,,,30000000.0
-Benchmark 2026-V25 Mortgage Trust,Elder Portfolio,,,,,30000000.0
-BANK5 2025-5YR17,,,,,,30000000.0
-Benchmark 2025-V17 Mortgage Trust,Soudry NYC Multifamily Portfolio,,NY,,,30000000.0
-Wells Fargo Commercial Mortgage Trust 2018-C48,Starwood Hotel Portfolio,,,,,30000000.0
 BBCMS Mortgage Trust 2026-5C43,Compass Storage National Portfolio 2.0,,,,,30000000.0
-BBCMS Mortgage Trust 2026-5C41,Texas & Iowa Industrial Portfolio,,,,,30000000.0
 BBCMS Mortgage Trust 2026-5C43,GBP Industrial Portfolio,,,,,30000000.0
+BBCMS Mortgage Trust 2026-5C41,Texas & Iowa Industrial Portfolio,,,,,30000000.0
+Benchmark 2024-V12 Mortgage Trust,CBM Portfolio,,,,,30000000.0
+Benchmark 2025-V18 Mortgage Trust,ESA Portfolio,,,,,30000000.0
+Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,30000000.0
+BANK5 2025-5YR17,,,,,,30000000.0
 BBCMS Mortgage Trust 2024-C28,,,,,,30000000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C5,,,,,,30000000.0
-BANK 2022-BNK44,,,,,,30000000.0
-BBCMS Mortgage Trust 2025-5C34,NJ Asden Portfolio,,NJ,,,30000000.0
-BANK5 2026-5YR20,SoCal Industrial Portfolio,,CA,,,30000000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,USAA Office Portfolio,,,,,30000000.0
-BMO 2024-5C3 Mortgage Trust,,,,,,30000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,30000000.0
-Wells Fargo Commercial Mortgage Trust 2018-C44,Prince and Spring Street Portfolio,,NY,,,30000000.0
-BANK5 2024-5YR12,,,,,,30000000.0
-MSWF Commercial Mortgage Trust 2023-1,,,,,,30000000.0
+Benchmark 2025-V17 Mortgage Trust,Soudry NYC Multifamily Portfolio,,NY,,,30000000.0
+MSWF Commercial Mortgage Trust 2023-2,Rhino Retail Portfolio 2,,,,,30000000.0
 BANK 2019-BNK22,,,,,,30000000.0
-BANK 2018-BNK14,Navika Six Portfolio,,,,,29970437.47
+BANK5 2025-5YR14,,,,,,30000000.0
+BANK5 2025-5YR17,,,,,,30000000.0
+BANK 2021-BNK35,Goodfarb Industrial Portfolio,,VA,,,30000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,30000000.0
+BBCMS Mortgage Trust 2025-5C34,NJ Asden Portfolio,,NJ,,,30000000.0
+BANK 2018-BNK14,Goodfarb Industrial Portfolio,,VA,,,30000000.0
+MSWF Commercial Mortgage Trust 2023-1,,,,,,30000000.0
+Wells Fargo Commercial Mortgage Trust 2018-C44,Prince and Spring Street Portfolio,,NY,,,30000000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,USAA Office Portfolio,,,,,30000000.0
+Morgan Stanley Capital I Trust 2017-HR2,,,,,,30000000.0
+Wells Fargo Commercial Mortgage Trust 2020-C55,,,,,,30000000.0
+Wells Fargo Commercial Mortgage Trust 2022-C62,Pacific Castle Portfolio,,,,,30000000.0
+BANK5 2024-5YR12,,,,,,30000000.0
+BANK 2021-BNK34,,,,,,30000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,30000000.0
+BANK 2022-BNK41,,,,,,30000000.0
+BANK 2022-BNK44,,,,,,30000000.0
+BANK5 2026-5YR20,SoCal Industrial Portfolio,,CA,,,30000000.0
+BANK 2024-BNK48,DMV Portfolio,,NY,,,29957507.0
 Wells Fargo Commercial Mortgage Trust 2019-C50,Shreveport Storage Portfolio,,LA,,,29597858.08
 BANK 2024-BNK47,Baxters Industrial Portfolio,,,,,29575000.0
 BENCHMARK 2019-B9 MORTGAGE TRUST,Fairbridge Office Portfolio,,,,,29522461.27
@@ -333,27 +332,27 @@ BANK 2019-BNK24,Baytown Multifamily Portfolio,,TX,,,29475000.0
 MSWF Commercial Mortgage Trust 2023-1,,,,,,29250000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,Long Island Prime Portfolio - Uniondale,,NY,,,29180000.0
 UBS Commercial Mortgage Trust 2017-C7,National Office Portfolio,,,,,29077783.96
-DBGS 2018-C1 Mortgage Trust,West Coast Albertsons Portfolio(36),,,,,29000000.0
 BANK5 2026-5YR24,TAPESTRY GRACE BAY,Grace Bay,,TKCA,,29000000.0
+DBGS 2018-C1 Mortgage Trust,West Coast Albertsons Portfolio(36),,,,,29000000.0
 BANK 2019-BNK24,Giant Anchored Portfolio,,PA,,,28930867.81
 BBCMS Mortgage Trust 2024-C26,Homewood Suites & Residence Inn Texas Portfolio,,TX,,,28922748.7
 Benchmark 2018-B4 Mortgage Trust,JAGR Hotel Portfolio,,,,,28905106.8
 BANK5 2025-5YR13,ExchangeRight Net Leased Portfolio #69,,,,,28890300.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,McNeill Hotel Portfolio,,,,,28864102.25
-Wells Fargo Commercial Mortgage Trust 2019-C52,Inland Life Storage Portfolio,,,,,28744203.62
 BBCMS Mortgage Trust 2019-C4,Inland Life Storage Portfolio,,,,,28744203.62
+Wells Fargo Commercial Mortgage Trust 2019-C52,Inland Life Storage Portfolio,,,,,28744203.62
 BANK5 2024-5YR9,,,,,,28731250.0
 MSWF Commercial Mortgage Trust 2023-2,RTL Retail Portfolio,,,,,28683692.3
+BANK5 2025-5YR13,Wechsler Multifamily Portfolio,,IN,,,28500000.0
 BANK5 Trust 2024-5YR6,,,,,,28500000.0
 GS Mortgage Securities Trust 2021-GSA3,Extra Space Self Storage Portfolio II,,,,,28500000.0
-BANK5 2025-5YR13,Wechsler Multifamily Portfolio,,IN,,,28500000.0
 GS Mortgage Securities Trust 2017-GS8,Cabela's Industrial Portfolio,,,,,28400000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,Visions Hotel Portfolio,,NY,,,28395443.34
 Wells Fargo Commercial Mortgage Trust 2019-C50,Inland Devon Self Storage Portfolio,,,,,28387486.19
 BANK 2020-BNK26,,,,,,28350000.0
 BBCMS Mortgage Trust 2018-C2,GNL Portfolio,,,,,28275527.5
 BANK 2019-BNK16,Southeast Hotel Portfolio,,,,,28145776.83
-Wells Fargo Commercial Mortgage Trust 2017-RB1,Santa Rosa Office Portfolio,,CA,,,28141376.2
+Wells Fargo Commercial Mortgage Trust 2017-RB1,Santa Rosa Office Portfolio,,CA,,,28085674.0
 BMO 2024-C8 Mortgage Trust,,,,,,28000000.0
 BANK5 Trust 2024-5YR6,,,,,,28000000.0
 BANK5 2025-5YR19,Pinnacle Retail Portfolio,,TX,,,28000000.0
@@ -371,8 +370,8 @@ CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,Optimum Portfolio - Group A,,NJ,,,27
 Morgan Stanley Capital I Trust 2017-HR2,,,,,,27200000.0
 BANK5 2026-5YR24,City Line Cincinnati Pool B,,OH,,,27185760.0
 JPMCC Commercial Mortgage Securities Trust 2017-JP7,Starwood Capital Group Hotel Portfolio,,,,,27047212.14
-BBCMS Mortgage Trust 2026-5C41,Hunter Portfolio Tranche 2,,,,,27000000.0
 BANK5 2025-5YR19,CAMBRIDGE BEACHES RESORT AND SPA,Somerset Village,BR,0MA02,Nassau,27000000.0
+BBCMS Mortgage Trust 2026-5C41,Hunter Portfolio Tranche 2,,,,,27000000.0
 BANK5 2024-5YR12,Oklahoma IN Portfolio,,OK,,,27000000.0
 BANK 2023-BNK46,,,,,,27000000.0
 BANK 2020-BNK25,Innocor Industrial Portfolio,,,,,26940000.0
@@ -380,15 +379,15 @@ GS Mortgage Securities Trust 2019-GC38,Vee Pak Industrial Portfolio,,IL,,,268450
 BANK 2018-BNK15,,,,,,26800000.0
 MSWF Commercial Mortgage Trust 2023-2,,,,,,26666666.0
 BANK 2024-BNK48,,,,,,26500000.0
-BANK 2018-BNK11,WMC Portfolio,,,,,26461213.77
+BANK 2018-BNK11,WMC Portfolio,,,,,26410193.25
 BANK 2021-BNK31,ExchangeRight Net Leased Portfolio #41,,,,,26338000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C3,,,,,,26250000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C5,,,,,,26250000.0
 CSAIL 2017-C8 Commercial Mortgage Trust,Columbus Office Portfolio I,,OH,,,26214203.59
 BANK 2018-BNK12,Northwest Hotel Portfolio,,,,,26054696.61
 Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,Fitts MHC Portfolio,,TX,,,26050000.0
-BANK 2021-BNK33,SMG Portfolio,,,,,26000000.0
 Wells Fargo Commercial Mortgage Trust 2024-5C2,ICONIQ Multifamily Portfolio,,,,,26000000.0
+BANK 2021-BNK33,SMG Portfolio,,,,,26000000.0
 BANK 2022-BNK40,Budget Store and Lock Self Storage Portfolio,,PA,,,26000000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,Cayuga Capital Bushwick Portfolio,,NY,,,26000000.0
 Wells Fargo Commercial Mortgage Trust 2019-C52,Sequa Corporation Industrial Portfolio,,,,,25991133.73
@@ -397,56 +396,55 @@ BANK5 2024-5YR10,TCC Pool 1,,,,,25747000.0
 Benchmark 2018-B1 Mortgage Trust,Rochester Hotel Portfolio,,MN,,,25711678.36
 BENCHMARK 2019-B9 MORTGAGE TRUST,Kawa Mixed Use Portfolio,,,,,25604480.54
 JPMCC Commercial Mortgage Securities Trust 2017-JP7,Texas Retail Portfolio,,TX,,,25582702.7
-Morgan Stanley Capital I Trust 2019-L3,East Village Multifamily Portfolio,,NY,,,25500000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,New England Medical Portfolio,,,,,25500000.0
+Morgan Stanley Capital I Trust 2019-L3,East Village Multifamily Portfolio,,NY,,,25500000.0
 BANK 2021-BNK33,Detroit Office Portfolio,,MI,,,25248581.91
 BANK 2026-BNK53,Eagle Suites Portfolio,,,,,25200000.0
 BANK 2019-BNK24,ILPT Industrial Portfolio,,,,,25080000.0
-GS Mortgage Securities Trust 2018-GS9,ESPERANZA,Cabo San Lucas,,,NAP,25000000.0
-BANK 2021-BNK31,,,,,,25000000.0
-BANK5 2024-5YR11,Atrium Hotel Portfolio 24 Pack,,,,,25000000.0
-BANK 2021-BNK37,,,,,,25000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,25000000.0
+BANK 2019-BNK22,,,,,,25000000.0
 Wells Fargo Commercial Mortgage Trust 2025-C64,Phoenix Industrial Portfolio XII,,,,,25000000.0
 Wells Fargo Commercial Mortgage Trust 2020-C56,Bushwick Multifamily Portfolio,,NY,,,25000000.0
-BANK5 2024-5YR11,,,,,,25000000.0
+GS Mortgage Securities Trust 2018-GS9,ESPERANZA,Cabo San Lucas,,,NAP,25000000.0
+BANK 2019-BNK24,,,,,,25000000.0
 BANK 2020-BNK25,,,,,,25000000.0
-BANK 2020-BNK25,,,,,,25000000.0
-BANK5 2025-5YR14,,,,,,25000000.0
-BANK5 2025-5YR14,,,,,,25000000.0
-BANK5 2024-5YR11,COLONY SQUARE,,GA,30361,,25000000.0
 Bank of America Merrill Lynch Commercial Mortgage Trust 2017,,,,,,25000000.0
-UBS Commercial Mortgage Trust 2017-C7,,,,,,25000000.0
-BANK 2022-BNK42,,,,,,25000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C9,Mountain Industrial Portfolio,,,,,25000000.0
-Wells Fargo Commercial Mortgage Trust 2017-RB1,Center West,,CA,,,25000000.0
-BANK 2019-BNK19,,,,,,25000000.0
-BANK 2021-BNK38,,,,,,25000000.0
-BBCMS Mortgage Trust 2018-C2,,,,,,25000000.0
+BANK 2020-BNK25,,,,,,25000000.0
+BANK 2021-BNK31,,,,,,25000000.0
 Benchmark 2025-V18 Mortgage Trust,,,,,,25000000.0
-BANK5 2023-5YR2,,,,,,25000000.0
+BANK5 2026-5YR20,Walgreens Retail Portfolio,,,,,25000000.0
+BANK 2021-BNK32,,,,,,25000000.0
+BANK 2022-BNK42,,,,,,25000000.0
+BANK5 2024-5YR11,COLONY SQUARE,,GA,30361,,25000000.0
+BANK5 2024-5YR11,Atrium Hotel Portfolio 24 Pack,,,,,25000000.0
+UBS Commercial Mortgage Trust 2017-C7,,,,,,25000000.0
+BANK5 2024-5YR12,Sunbelt MHC Portfolio,,,,,25000000.0
+BANK5 2023-5YR3,,,,,,25000000.0
 BANK5 2026-5YR20,,,,,,25000000.0
 BANK 2020-BNK30,,,,,,25000000.0
+BANK 2019-BNK19,,,,,,25000000.0
 BANK 2022-BNK42,,,,,,25000000.0
+Wells Fargo Commercial Mortgage Trust 2017-RB1,Center West,,CA,,,25000000.0
+BBCMS Mortgage Trust 2018-C2,,,,,,25000000.0
+BANK5 2025-5YR14,,,,,,25000000.0
+BANK 2021-BNK38,,,,,,25000000.0
+BANK 2019-BNK22,,,,,,25000000.0
+BANK5 2025-5YR14,,,,,,25000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C9,Mountain Industrial Portfolio,,,,,25000000.0
+BANK5 2023-5YR2,,,,,,25000000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C5,,,,,,25000000.0
-BANK5 2026-5YR20,Walgreens Retail Portfolio,,,,,25000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,25000000.0
-BANK5 2024-5YR12,Sunbelt MHC Portfolio,,,,,25000000.0
-BANK 2019-BNK24,,,,,,25000000.0
-BANK 2021-BNK32,,,,,,25000000.0
-BANK5 2023-5YR3,,,,,,25000000.0
 BANK 2019-BNK22,,,,,,25000000.0
-BANK 2019-BNK22,,,,,,25000000.0
-BANK 2019-BNK22,,,,,,25000000.0
-Wells Fargo Commercial Mortgage Trust 2024-5C1,,,,,,24993903.58
+BANK5 2024-5YR11,,,,,,25000000.0
+Wells Fargo Commercial Mortgage Trust 2024-5C1,,,,,,24969989.79
 Wells Fargo Commercial Mortgage Trust 2017-C41,National Office Portfolio,,,,,24923815.01
 DBGS 2018-C1 Mortgage Trust,Quality RV Resorts,,TX,,,24840335.33
 MSWF Commercial Mortgage Trust 2023-2,Princeton ND Portfolio,,ND,,,24800000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,Corporate Woods Portfolio,,KS,,,24740036.19
 Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,,,,,,24600000.0
 Wells Fargo Commercial Mortgage Trust 2017-C38,,,,,,24547000.0
+BANK 2025-BNK50,,,,,,24500000.0
 BANK5 2025-5YR13,,,,,,24500000.0
 Wells Fargo Commercial Mortgage Trust 2019-C54,74 Kent Street & 11-20 46th Road,,NY,,,24500000.0
-BANK 2025-BNK50,,,,,,24500000.0
 BANK5 2025-5YR13,,,,,,24500000.0
 Benchmark 2026-B43 Mortgage Trust,Mid-Atlantic Retail Portfolio,,,,,24450000.0
 Benchmark 2026-V25 Mortgage Trust,Compass Storage National Portfolio 2.0,,,,,24400000.0
@@ -454,36 +452,36 @@ BANK 2022-BNK39,Spanish Ridge Portfolio,,NV,,,24246780.35
 UBS Commercial Mortgage Trust 2017-C6,Lotz Retail Portfolio,,CA,,,24225671.64
 Wells Fargo Commercial Mortgage Trust 2019-C49,Innisfree Portfolio,,FL,,,24201408.61
 Wells Fargo Commercial Mortgage Trust 2017-C39,Starwood Capital Group Hotel Portfolio,,,,,24041966.37
+Benchmark 2025-V18 Mortgage Trust,NYC Mixed-Use Portfolio,,NY,,,24000000.0
 BANK 2022-BNK43,,,,,,24000000.0
+Morgan Stanley Capital I Trust 2017-HR2,Riverside Boulevard Garage Portfolio,,NY,,,24000000.0
+BMO 2025-C12 Mortgage Trust,,,,,,24000000.0
 BANK5 2023-5YR4,,,,,,24000000.0
 GS Mortgage Securities Trust 2021-GSA3,AMF Portfolio,,,,,24000000.0
-BMO 2025-C12 Mortgage Trust,,,,,,24000000.0
-Benchmark 2025-V18 Mortgage Trust,NYC Mixed-Use Portfolio,,NY,,,24000000.0
-Morgan Stanley Capital I Trust 2017-HR2,Riverside Boulevard Garage Portfolio,,NY,,,24000000.0
 DBGS 2018-C1 Mortgage Trust,FXI Portfolio,,,,,23998528.84
 BANK 2022-BNK41,,,,,,23965241.82
 BMO 2024-5C3 Mortgage Trust,,,,,,23960000.0
 BANK 2019-BNK23,,,,,,23750000.0
 UBS Commercial Mortgage Trust 2019-C18,Phoenix Industrial Portfolio III,,,,,23732605.72
 UBS Commercial Mortgage Trust 2017-C7,,,,,,23686766.61
-BANK 2019-BNK20,Rivercrest Portfolio,,,,,23642898.72
 BANK5 2026-5YR24,All American Self Storage,,AL,,,23630000.0
+BANK 2019-BNK20,Rivercrest Portfolio,,,,,23600653.84
 Benchmark 2025-V17 Mortgage Trust,,,,,,23600000.0
 BMO 2024-5C8 Mortgage Trust,,,,,,23583000.0
 BMO 2024-5C8 Mortgage Trust,,,,,,23583000.0
-BANK5 2025-5YR15,Clear Trail 3-Pack,,,,,23500000.0
 BANK5 2023-5YR1,Shabsels Leased Fee Portfolio,,,,,23500000.0
 BANK 2017-BNK9,Bass Pro & Cabela's Portfolio,,,,,23500000.0
+BANK5 2025-5YR15,Clear Trail 3-Pack,,,,,23500000.0
 BANK5 2023-5YR1,Hampton Inn Orlando Florida Portfolio,,FL,,,23300000.0
 DBGS 2018-C1 Mortgage Trust,,,,,,23136000.0
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Metairie MOB Portfolio,,LA,,,23026852.84
 GS Mortgage Securities Trust 2018-GS10,,,,,,23000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C9,Various,,CA,,,23000000.0
 BANK5 2024-5YR12,ARX Portfolio,,,,,23000000.0
-BANK 2021-BNK31,,,,,,23000000.0
-BMO 2024-5C3 Mortgage Trust,OPI Portfolio,,,,,23000000.0
-BANK 2023-BNK46,,,,,,23000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C9,Various,,CA,,,23000000.0
 BANK5 2025-5YR16,Dels Multifamily Portfolio 3.0,,,,,23000000.0
+BANK 2021-BNK31,,,,,,23000000.0
+BANK 2023-BNK46,,,,,,23000000.0
+BMO 2024-5C3 Mortgage Trust,OPI Portfolio,,,,,23000000.0
 BANK 2019-BNK16,,,,,,22989041.39
 BANK 2024-BNK48,Compass Self Storage Portfolio,,,,,22900000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C9,,,,,,22893890.45
@@ -493,138 +491,133 @@ CD 2017-CD6 Mortgage Trust,IRG Portfolio,,OH,,,22778823.46
 CSAIL 2018-CX12 Commercial Mortgage Trust,,,,,,22602576.96
 UBS Commercial Mortgage Trust 2019-C17,Waramaug Florida Hotel Portfolio,,FL,,,22527743.71
 Benchmark 2025-V16 Mortgage Trust,,,,,,22500000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,,,,,,22500000.0
-BANK 2017-BNK5,,,,,,22500000.0
 Benchmark 2026-B43 Mortgage Trust,Flamingo Leased Fee Portfolio,Las Vegas,,,Clark,22500000.0
+BANK 2017-BNK5,,,,,,22500000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,,,,,,22500000.0
 Wells Fargo Commercial Mortgage Trust 2018-C48,Memphis Industrial Portfolio,,TN,,,22398529.28
 BANK5 2025-5YR19,Morningside and The Bungalows Portfolio,,FL,,,22350000.0
 Wells Fargo Commercial Mortgage Trust 2019-C51,The Chantilly Office Portfolio,,VA,,,22350000.0
 BANK 2017-BNK6,,,,,,22300000.0
 BANK5 2024-5YR9,Clark/Jenkins Storage Portfolio,,TX,,,22255000.0
 BANK 2019-BNK18,,,,,,22032974.35
-Wells Fargo Commercial Mortgage Trust 2017-C40,Mall of Louisiana,,LA,,,22026952.15
 JPMDB Commercial Mortgage Securities Trust 2018-C8,U-Haul AREC 27 Portfolio,,,,,22022481.65
 BBCMS Mortgage Trust 2024-C28,,,,,,22000000.0
+Wells Fargo Commercial Mortgage Trust 2017-C40,Mall of Louisiana,,LA,,,21980958.3
 Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,Palm Harbor and Heatherwood Portfolio,,FL,,,21980000.0
 BANK 2019-BNK21,U-Haul AREC Portfolio 35,,,,,21906387.68
 Wells Fargo Commercial Mortgage Trust 2020-C56,All Aboard Storage - Westport Depot & Ormond Depot,,FL,,,21804000.0
 Wells Fargo Commercial Mortgage Trust 2018-C48,California Mixed Use Portfolio,,CA,,,21561103.8
-Nomura Commercial Asset Depositor Co LLC,GLLH Self Storage Portfolio #2,,,,,21500000.0
 BANK5 2024-5YR5,,,,,,21500000.0
 BANK5 2026-5YR22,Storage of America Portfolio 2,,,,,21500000.0
+Nomura Commercial Asset Depositor Co LLC,GLLH Self Storage Portfolio #2,,,,,21500000.0
 BANK 2017-BNK8,Cabela's Industrial Portfolio,,,,,21300000.0
-BANK 2021-BNK32,Southern Flexible-Apartment Portfolio,,,,,21282275.21
-BMO 2024-C8 Mortgage Trust,,,,,,21250000.0
 BANK5 2023-5YR4,Merit Hill Self Storage,,,,,21250000.0
+BMO 2024-C8 Mortgage Trust,,,,,,21250000.0
+BANK 2021-BNK32,Southern Flexible-Apartment Portfolio,,,,,21249488.25
 Wells Fargo Commercial Mortgage Trust 2025-C64,Elevation MHC Portfolio,,,,,21200000.0
-BANK5 2026-5YR22,,,,,,21000000.0
 BANK5 2024-5YR7,Silver Lake Office Portfolio,,DE,,,21000000.0
 BMO 2024-5C8 Mortgage Trust,Huntington Club & Westwind Townhomes,,MI,,,21000000.0
-BANK5 2026-5YR22,,,,,,21000000.0
 Wells Fargo Commercial Mortgage Trust 2018-C43,Riverside and Rialto Industrial Portfolio,,CA,,,21000000.0
+BANK5 2026-5YR22,,,,,,21000000.0
+BANK5 2026-5YR22,,,,,,21000000.0
 GS Mortgage Securities Trust 2018-GS9,Alexandria Moulding Portfolio,,ZZ,,,20996710.5
 Wells Fargo Commercial Mortgage Trust 2018-C44,2M Office Portfolio,,NJ,,,20953315.03
-Wells Fargo Commercial Mortgage Trust 2017-C40,Gehl Foods Portfolio,,WI,,,20897557.07
+Wells Fargo Commercial Mortgage Trust 2017-C40,Gehl Foods Portfolio,,WI,,,20860755.14
 BBCMS Mortgage Trust 2026-5C44,Go Store It Portfolio,,,,,20850000.0
 BANK 2023-BNK45,,,,,,20625000.0
 BANK 2018-BNK10,Peterson RT Portfolio,,VA,,,20605760.37
-BANK 2021-BNK37,,,,,,20500000.0
 BANK 2017-BNK6,,,,,,20457000.0
 GS Mortgage Securities Trust 2018-GS10,MOA Hotel Leased Fee Portfolio,,MN,,,20336000.0
 Wells Fargo Commercial Mortgage Trust 2019-C50,InnVite Hospitality Portfolio,,OH,,,20332778.23
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Phoenix Industrial Portfolio V,,,,,20272193.25
-BANK 2021-BNK32,,,,,,20000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,20000000.0
-BANK5 2026-5YR22,,,,,,20000000.0
-BBCMS Mortgage Trust 2021-C11,,,,,,20000000.0
-GS Mortgage Securities Trust 2020-GC47,,,,,,20000000.0
-Benchmark 2018-B1 Mortgage Trust,,,,,,20000000.0
-BANK 2024-BNK48,,,,,,20000000.0
-BANK5 2023-5YR3,,,,,,20000000.0
-Benchmark 2024-V8 Mortgage Trust,Prime Storage - Blue Portfolio,,NJ,,,20000000.0
-BANK 2018-BNK10,,,,,,20000000.0
-BANK 2019-BNK20,,,,,,20000000.0
-BANK5 2024-5YR12,,,,,,20000000.0
-BANK 2020-BNK28,,,,,,20000000.0
-BANK 2019-BNK20,,,,,,20000000.0
-Benchmark 2024-V8 Mortgage Trust,,,,,,20000000.0
-BANK5 2025-5YR19,,,,,,20000000.0
-BANK 2024-BNK48,,,,,,20000000.0
-BANK 2021-BNK31,,,,,,20000000.0
-BANK 2021-BNK37,,,,,,20000000.0
-GS Mortgage Securities Trust 2020-GC47,,,,,,20000000.0
-Benchmark 2025-V15 Mortgage Trust,,,,,,20000000.0
-BMO 2024-C8 Mortgage Trust,,,,,,20000000.0
-BANK 2021-BNK32,,,,,,20000000.0
-BANK 2018-BNK14,,,,,,20000000.0
-Benchmark 2024-V12 Mortgage Trust,ICONIQ Multifamily Portfolio,,,,,20000000.0
-BANK5 2024-5YR10,,,,,,20000000.0
-Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,20000000.0
-BANK 2026-BNK52,,,,,,20000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,20000000.0
 BANK5 2024-5YR9,,,,,,20000000.0
-BANK5 2025-5YR19,,,,,,20000000.0
 Wells Fargo Commercial Mortgage Trust 2018-C48,,,,,,20000000.0
-CSAIL 2017-C8 Commercial Mortgage Trust,,,,,,20000000.0
 BANK 2017-BNK4,,,,,,20000000.0
-BENCHMARK 2019-B9 MORTGAGE TRUST,Staples Strategic Industrial,,,,,20000000.0
+BANK5 2025-5YR19,,,,,,20000000.0
+UBS Commercial Mortgage Trust 2018-C10,Premier Rochester Office Portfolio,,NY,,,20000000.0
+BANK5 2025-5YR19,,,,,,20000000.0
 BANK5 2025-5YR15,,,,,,20000000.0
-BANK 2024-BNK47,Rhino Portfolio 3,,,,,20000000.0
-BANK 2019-BNK18,,,,,,20000000.0
-BANK 2019-BNK18,,,,,,20000000.0
+BBCMS Mortgage Trust 2020-C7,Acuity Portfolio,,NY,,,20000000.0
 Morgan Stanley Capital I Trust 2019-L3,,,,,,20000000.0
-Morgan Stanley Capital I Trust 2019-L3,,,,,,20000000.0
+BANK5 2025-5YR13,,,,,,20000000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,,,,,,20000000.0
+GS Mortgage Securities Trust 2020-GC47,,,,,,20000000.0
+Benchmark 2024-V8 Mortgage Trust,Prime Storage - Blue Portfolio,,NJ,,,20000000.0
+BANK5 Trust 2024-5YR6,,,,,,20000000.0
+GS Mortgage Securities Trust 2020-GC47,,,,,,20000000.0
+BENCHMARK 2019-B9 MORTGAGE TRUST,Staples Strategic Industrial,,,,,20000000.0
 CD 2017-CD5 MORTGAGE TRUST,,,,,,20000000.0
-Morgan Stanley Capital I Trust 2019-L3,Bushwick Avenue Portfolio,,NY,,,20000000.0
-Morgan Stanley Capital I Trust 2019-L3,,,,,,20000000.0
-BANK 2019-BNK19,,,,,,20000000.0
-Morgan Stanley Capital I Trust 2019-L3,Osborn Triangle,,MA,,,20000000.0
-WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,,,,,,20000000.0
+BANK 2024-BNK48,,,,,,20000000.0
+BMO 2024-C8 Mortgage Trust,,,,,,20000000.0
+BANK 2020-BNK28,,,,,,20000000.0
+Benchmark 2025-V18 Mortgage Trust,,,,,,20000000.0
+BANK 2019-BNK18,,,,,,20000000.0
+BANK 2019-BNK18,,,,,,20000000.0
+BBCMS Mortgage Trust 2019-C4,,,,,,20000000.0
+Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,20000000.0
+Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,20000000.0
+BANK 2024-BNK48,,,,,,20000000.0
+Wells Fargo Commercial Mortgage Trust 2017-C38,Various,,OR,,,20000000.0
+BANK 2021-BNK31,,,,,,20000000.0
+BANK 2022-BNK40,,,,,,20000000.0
+BANK 2019-BNK23,,,,,,20000000.0
+BANK 2024-BNK47,Rhino Portfolio 3,,,,,20000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,20000000.0
 BANK 2021-BNK34,,,,,,20000000.0
 BANK 2019-BNK19,,,,,,20000000.0
 BANK 2019-BNK19,,,,,,20000000.0
-Benchmark 2025-V18 Mortgage Trust,,,,,,20000000.0
-BANK 2022-BNK40,,,,,,20000000.0
-BANK 2019-BNK23,,,,,,20000000.0
-BBCMS Mortgage Trust 2026-5C41,Compass Storage National Portfolio,,,,,20000000.0
-Wells Fargo Commercial Mortgage Trust 2017-C38,Various,,OR,,,20000000.0
-BBCMS Mortgage Trust 2019-C4,,,,,,20000000.0
-UBS Commercial Mortgage Trust 2019-C18,ILPT Industrial Portfolio,,,,,20000000.0
-BANK 2019-BNK22,,,,,,20000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C8,CityCenter (Aria & Vdara),,NV,,,20000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C8,CityCenter (Aria & Vdara),,NV,,,20000000.0
-BANK 2019-BNK22,,,,,,20000000.0
-UBS Commercial Mortgage Trust 2018-C10,Premier Rochester Office Portfolio,,NY,,,20000000.0
-UBS Commercial Mortgage Trust 2017-C7,,,,,,20000000.0
-UBS Commercial Mortgage Trust 2017-C7,AFIN Portfolio,,,,,20000000.0
-Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,20000000.0
-Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,20000000.0
-BBCMS Mortgage Trust 2026-5C43,,,,,,20000000.0
-BBCMS Mortgage Trust 2026-5C43,,,,,,20000000.0
-BANK 2020-BNK26,,,,,,20000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,20000000.0
-BBCMS Mortgage Trust 2025-5C38,,,,,,20000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,20000000.0
-BANK 2017-BNK9,,,,,,20000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,20000000.0
-BBCMS Mortgage Trust 2020-C7,Acuity Portfolio,,NY,,,20000000.0
-BANK5 2025-5YR13,,,,,,20000000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,,,,,,20000000.0
+Benchmark 2024-V8 Mortgage Trust,,,,,,20000000.0
 BBCMS Mortgage Trust 2020-C7,,,,,,20000000.0
+Morgan Stanley Capital I Trust 2019-L3,Bushwick Avenue Portfolio,,NY,,,20000000.0
+Morgan Stanley Capital I Trust 2019-L3,,,,,,20000000.0
+BANK5 2024-5YR12,,,,,,20000000.0
+BBCMS Mortgage Trust 2026-5C43,,,,,,20000000.0
+BBCMS Mortgage Trust 2021-C11,,,,,,20000000.0
+BANK5 2026-5YR22,,,,,,20000000.0
+Benchmark 2018-B1 Mortgage Trust,,,,,,20000000.0
+Benchmark 2024-V12 Mortgage Trust,ICONIQ Multifamily Portfolio,,,,,20000000.0
+UBS Commercial Mortgage Trust 2019-C18,ILPT Industrial Portfolio,,,,,20000000.0
+BANK 2019-BNK19,,,,,,20000000.0
+WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,,,,,,20000000.0
+BANK 2017-BNK9,,,,,,20000000.0
+BANK 2020-BNK26,,,,,,20000000.0
+BANK5 2023-5YR3,,,,,,20000000.0
+CSAIL 2017-C8 Commercial Mortgage Trust,,,,,,20000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C8,CityCenter (Aria & Vdara),,NV,,,20000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C8,CityCenter (Aria & Vdara),,NV,,,20000000.0
+BANK 2018-BNK10,,,,,,20000000.0
+Benchmark 2025-V15 Mortgage Trust,,,,,,20000000.0
+BANK5 2024-5YR10,,,,,,20000000.0
+UBS Commercial Mortgage Trust 2017-C7,AFIN Portfolio,,,,,20000000.0
+BBCMS Mortgage Trust 2026-5C41,Compass Storage National Portfolio,,,,,20000000.0
+BBCMS Mortgage Trust 2026-5C43,,,,,,20000000.0
+Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,20000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,20000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,20000000.0
+UBS Commercial Mortgage Trust 2017-C7,,,,,,20000000.0
+BANK 2021-BNK32,,,,,,20000000.0
+BANK 2021-BNK32,,,,,,20000000.0
+BBCMS Mortgage Trust 2025-5C38,,,,,,20000000.0
+BANK 2019-BNK20,,,,,,20000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,20000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,20000000.0
+Morgan Stanley Capital I Trust 2019-L3,Osborn Triangle,,MA,,,20000000.0
+Morgan Stanley Capital I Trust 2019-L3,,,,,,20000000.0
+BANK 2019-BNK20,,,,,,20000000.0
+BMO 2024-5C3 Mortgage Trust,,,,,,20000000.0
 GS Mortgage Securities Trust 2020-GC47,,,,,,20000000.0
-BANK5 Trust 2024-5YR6,,,,,,20000000.0
+BANK 2019-BNK22,,,,,,20000000.0
 BMO 2024-5C3 Mortgage Trust,,,,,,20000000.0
-BMO 2024-5C3 Mortgage Trust,,,,,,20000000.0
+BANK 2019-BNK22,,,,,,20000000.0
 Wells Fargo Commercial Mortgage Trust 2021-C61,SSA Midwest MHC Portfolio,,,,,19972826.85
 BBCMS Mortgage Trust 2026-5C43,,,,,,19955661.65
 BANK 2024-BNK47,,,,,,19911836.1
-BANK 2020-BNK26,OSU Hotel Portfolio,,OH,,,19910970.01
 Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32,Walgreens Pool 7,,,,,19892715.4
-BANK 2026-BNK52,,,,,,19799133.6
+BANK 2020-BNK26,OSU Hotel Portfolio,,OH,,,19866745.86
 BANK5 2025-5YR17,,,,,,19728301.89
 Wells Fargo Commercial Mortgage Trust 2026-C66,U-Haul AREC RW Portfolio,,,,,19604269.14
-BANK 2020-BNK26,Forsyth Multifamily Portfolio,,NY,,,19500000.0
 Wells Fargo Commercial Mortgage Trust 2019-C49,Northchase Office Portfolio,,GA,,,19500000.0
+BANK 2020-BNK26,Forsyth Multifamily Portfolio,,NY,,,19500000.0
 BBCMS Mortgage Trust 2026-5C41,HKB Portfolio,,,,,19500000.0
 BENCHMARK 2019-B9 MORTGAGE TRUST,CubeSmart Phoenix & AAA Portfolio,,,,,19464513.88
 BANK 2022-BNK43,,,,,,19463750.0
@@ -643,10 +636,10 @@ BANK 2020-BNK30,Walgreens Portfolio,,,,,18885911.07
 BANK5 2025-5YR19,Franklin 4-Pack MHC Portfolio,,,,,18825000.0
 BANK5 2025-5YR19,Blue and Celtic Apartments,,TX,,,18800000.0
 Benchmark 2026-B43 Mortgage Trust,,,,,,18750000.0
+Benchmark 2026-B43 Mortgage Trust,,,,,,18750000.0
 BANK 2019-BNK23,,,,,,18750000.0
 BANK5 2024-5YR12,,,,,,18750000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C10,Aloft Chesapeake and Fairfield Inn & Suites Williamsburg,,VA,,,18750000.0
-Benchmark 2026-B43 Mortgage Trust,,,,,,18750000.0
 Benchmark 2026-B43 Mortgage Trust,,,,,,18750000.0
 UBS Commercial Mortgage Trust 2019-C18,Wyndham National Hotel Portfolio,,,,,18743897.91
 BBCMS Mortgage Trust 2026-5C41,City Line Midwest Portfolio - Pool A,,IL,,,18700000.0
@@ -663,49 +656,48 @@ CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,DUMBO Heights Portfolio,,NY,,,182149
 BANK 2019-BNK22,,,,,,18100000.0
 Wells Fargo Commercial Mortgage Trust 2019-C51,CIRE Equity Retail & Industrial Portfolio,,,,,18093783.3
 BANK 2017-BNK6,Various,,CA,,,18073091.83
-BANK 2021-BNK33,Extra Space Rock 'N Roll Self Storage Portfolio,,,,,18000000.0
-Wells Fargo Commercial Mortgage Trust 2025-C64,,,,,,18000000.0
-Wells Fargo Commercial Mortgage Trust 2025-5C3,,,,,,18000000.0
-Wells Fargo Commercial Mortgage Trust 2025-5C3,,,,,,18000000.0
 Benchmark 2025-V16 Mortgage Trust,Olymbec Atlas Portfolio,,,,,18000000.0
-Wells Fargo Commercial Mortgage Trust 2022-C62,KNP Portfolio,,,,,18000000.0
+BANK 2021-BNK33,Extra Space Rock 'N Roll Self Storage Portfolio,,,,,18000000.0
+Wells Fargo Commercial Mortgage Trust 2025-5C3,,,,,,18000000.0
 BANK 2021-BNK34,Securlock 12 Self-Storage Portfolio,,GA,,,18000000.0
+Wells Fargo Commercial Mortgage Trust 2022-C62,KNP Portfolio,,,,,18000000.0
+Wells Fargo Commercial Mortgage Trust 2025-5C3,,,,,,18000000.0
+Wells Fargo Commercial Mortgage Trust 2025-C64,,,,,,18000000.0
 BANK 2021-BNK38,Oregon Self Storage Portfolio,,OR,,,18000000.0
-BANK 2026-BNK52,AFP Self Storage Portfolio,,IN,,,18000000.0
 BENCHMARK 2019-B9 MORTGAGE TRUST,Biltmore Portfolio,,,,,17952262.07
-BANK 2020-BNK26,Giant Anchored Portfolio,,PA,,,17897310.14
 BANK 2022-BNK41,,,,,,17893833.0
 BANK 2018-BNK12,North Bay Portfolio,,CA,,,17856652.46
 BANK5 2025-5YR16,SLL Portfolio,,FL,,,17850000.0
+BANK 2020-BNK26,Giant Anchored Portfolio,,PA,,,17840701.8
 GS Mortgage Securities Trust 2018-GS10,,,,,,17826052.0
 Wells Fargo Commercial Mortgage Trust 2018-C46,,,,,,17701618.77
 BANK 2017-BNK6,Budget Store & Lock Portfolio PA,,PA,,,17567024.29
 Wells Fargo Commercial Mortgage Trust 2022-C62,GS Foods Portfolio,,,,,17520000.0
 BANK 2019-BNK19,,,,,,17520000.0
 Wells Fargo Commercial Mortgage Trust 2019-C54,NMR Pharmacy Portfolio,,,,,17500000.0
-Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,17500000.0
 BANK 2022-BNK41,,,,,,17500000.0
+Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,17500000.0
 GS Mortgage Securities Trust 2017-GS8,Space Mart New Jersey Portfolio,,,,,17470517.0
 BANK 2019-BNK16,Rhode Island Self Storage Portfolio,,RI,,,17455000.0
 BMO 2025-C12 Mortgage Trust,,,,,,17450000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,Bernwood Portfolio,,FL,,,17443446.86
-BANK5 2026-5YR24,Knight Energy Services Portfolio,,,,,17286772.28
-Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,17250000.0
+BANK5 2026-5YR24,Knight Energy Services Portfolio,,,,,17273517.68
 Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,17250000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,NYC Retail Collection,,NY,,,17250000.0
+Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,17250000.0
 BANK 2024-BNK47,,,,,,17150000.0
-Morgan Stanley Capital I Trust 2020-HR8,,,,,,17116983.45
 BANK5 2023-5YR2,,,,,,17100000.0
+Morgan Stanley Capital I Trust 2020-HR8,,,,,,17087688.7
 UBS Commercial Mortgage Trust 2019-C17,Phoenix Industrial Portfolio I,,,,,17078645.54
 BBCMS Mortgage Trust 2019-C4,,,,,,17017500.0
 BANK 2026-BNK53,U-Haul AREC Portfolio 22,,,,,17007109.55
 CSAIL 2018-C14 Commercial Mortgage Trust,Albuquerque Hotel Portfolio,,NM,,,17003695.59
-BMO 2025-C12 Mortgage Trust,,,,,,17000000.0
 BBCMS Mortgage Trust 2017-C1,,,,,,17000000.0
-Wells Fargo Commercial Mortgage Trust 2020-C56,,,,,,17000000.0
 BANK 2021-BNK38,Skyline Mobile Home and RV Portfolio,,AZ,,,17000000.0
-BANK5 2026-5YR24,,,,,,17000000.0
+Wells Fargo Commercial Mortgage Trust 2020-C56,,,,,,17000000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C4,Southeast Workforce MHC Portfolio,,,,,17000000.0
+BANK5 2026-5YR24,,,,,,17000000.0
+BMO 2025-C12 Mortgage Trust,,,,,,17000000.0
 BANK 2020-BNK27,Rosewood SS Portfolio,,TX,,,16939000.0
 BANK5 2023-5YR1,,,,,,16883545.43
 BBCMS Mortgage Trust 2024-5C27,Cityline NY FL & TN Portfolio,,,,,16760000.0
@@ -727,86 +719,84 @@ Wells Fargo Commercial Mortgage Trust 2022-C62,Henderson Industrial Portfolio,,N
 JPMCC Commercial Mortgage Securities Trust 2016-JP4,Walgreens Pool 6,,,,,16133877.58
 BANK5 2026-5YR20,Indiana Mixed Use Portfolio,,IN,,,16100000.0
 Benchmark 2018-B4 Mortgage Trust,,,,,,16044788.13
-GS Mortgage Securities Trust 2021-GSA3,,,,,,16000000.0
-BANK 2022-BNK44,,,,,,16000000.0
-BANK 2024-BNK47,White Oak & Westlake Retail Portfolio,,,,,16000000.0
 Benchmark 2025-V17 Mortgage Trust,,,,,,16000000.0
 BANK5 2025-5YR19,AAA SS Portfolio,,NC,,,16000000.0
+BANK 2024-BNK47,White Oak & Westlake Retail Portfolio,,,,,16000000.0
+BANK 2022-BNK44,,,,,,16000000.0
 BANK5 2024-5YR7,,,,,,16000000.0
+GS Mortgage Securities Trust 2021-GSA3,,,,,,16000000.0
 BBCMS Mortgage Trust 2019-C4,New Orleans MOB Portfolio,,LA,,,15879161.12
 BANK 2021-BNK31,,,,,,15835682.56
 BANK 2021-BNK34,A Storage Place Portfolio,,CO,,,15800000.0
 Nomura Commercial Asset Depositor Co LLC,Blue Grass Portfolio,,,,,15704000.0
 Morgan Stanley Capital I Trust 2020-HR8,Bronx Multifamily Portfolio V,,NY,,,15500000.0
-Wells Fargo Commercial Mortgage Trust 2020-C58,Stone & Montague Portfolio,,NY,,,15500000.0
 BANK 2022-BNK39,,,,,,15500000.0
+Wells Fargo Commercial Mortgage Trust 2020-C58,Stone & Montague Portfolio,,NY,,,15500000.0
 BMO 2024-5C3 Mortgage Trust,Conway Multifamily Portfolio II,,NY,,,15450000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,Crescendo Storage Walla Walla Portfolio,,WA,,,15360000.0
 BMO 2024-5C8 Mortgage Trust,,,,,,15319148.0
-Wells Fargo Commercial Mortgage Trust 2017-RB1,Rivercrest Realty Portfolio 2017,,,,,15293346.35
 BANK 2017-BNK4,B.F. Saul Hotel Portfolio,,FL,,,15231258.13
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,,,,,,15200000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,Danbury Commerce Portfolio,,CT,,,15200000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,,,,,,15200000.0
 Wells Fargo Commercial Mortgage Trust 2018-C48,Lakeside Pointe & Fox Club Apartments,,IN,,,15176443.36
 BANK 2020-BNK25,Midland Self Storage and Portland Business Park Portfolio,,WA,,,15150000.0
 UBS Commercial Mortgage Trust 2019-C18,Crimson Retail Portfolio,,,,,15116372.4
 Benchmark 2018-B5 Mortgage Trust,Amsdell Southeast Portfolio,,,,,15071451.44
 Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,Starwood Capital Hotel Portfolio,,,,,15026228.98
 BANK5 2026-5YR24,Louisiana MHC Portfolio,,LA,,,15022000.0
-Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,,,,,,15000000.0
-BANK 2021-BNK32,,,,,,15000000.0
-BANK 2021-BNK32,,,,,,15000000.0
-Wells Fargo Commercial Mortgage Trust 2022-C62,ILPT Logistics Portfolio,,,,,15000000.0
-BBCMS Mortgage Trust 2024-5C27,GNL Industrial Portfolio,,,,,15000000.0
-BANK5 2024-5YR9,,,,,,15000000.0
-CSAIL 2018-C14 Commercial Mortgage Trust,,,,,,15000000.0
-BANK5 2026-5YR24,,,,,,15000000.0
-BANK5 2023-5YR3,,,,,,15000000.0
 BBCMS Mortgage Trust 2024-5C27,,,,,,15000000.0
-Wells Fargo Commercial Mortgage Trust 2017-C41,Headquarters Plaza,,NJ,,,15000000.0
-BANK5 2023-5YR2,,,,,,15000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,15000000.0
-BANK 2019-BNK21,,,,,,15000000.0
-BMO 2024-5C3 Mortgage Trust,,,,,,15000000.0
-Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,15000000.0
-BANK 2024-BNK47,,,,,,15000000.0
-BANK 2024-BNK47,,,,,,15000000.0
-BANK 2024-BNK47,,,,,,15000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,15000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,15000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,15000000.0
-BANK5 Trust 2024-5YR6,,,,,,15000000.0
-BANK 2017-BNK4,,,,,,15000000.0
-Morgan Stanley Capital I Trust 2017-HR2,Colorado Springs Hotel Portfolio,,CO,,,15000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,15000000.0
-BANK 2021-BNK33,,,,,,15000000.0
-BANK 2022-BNK41,,,,,,15000000.0
-Morgan Stanley Capital I Trust 2019-L3,,,,,,15000000.0
-Benchmark 2024-V12 Mortgage Trust,,,,,,15000000.0
-GS Mortgage Securities Trust 2017-GS8,ESPERANZA,Cabo San Lucas,,,NAP,15000000.0
-Wells Fargo Commercial Mortgage Trust 2026-C66,,,,,,15000000.0
-BANK5 2024-5YR7,,,,,,15000000.0
-BANK 2021-BNK37,,,,,,15000000.0
-UBS Commercial Mortgage Trust 2018-C10,,,,,,15000000.0
-UBS Commercial Mortgage Trust 2017-C6,Chelsea Multifamily Portfolio,,NY,,,15000000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,,,,,,15000000.0
-BANK 2019-BNK18,,,,,,15000000.0
-BANK5 2024-5YR12,,,,,,15000000.0
-BANK5 2024-5YR12,,,,,,15000000.0
-BANK5 2024-5YR12,,,,,,15000000.0
-BANK5 2024-5YR12,,,,,,15000000.0
-BBCMS Mortgage Trust 2020-C7,,,,,,15000000.0
-BANK5 2023-5YR3,,,,,,15000000.0
-BANK 2024-BNK47,,,,,,15000000.0
-BANK 2021-BNK33,,,,,,15000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C10,,,,,,15000000.0
-BMO 2024-5C8 Mortgage Trust,Atrium Hotel Portfolio 24 Pack,,,,,15000000.0
+BANK 2021-BNK32,,,,,,15000000.0
+BANK5 2026-5YR24,,,,,,15000000.0
+BANK5 2024-5YR9,,,,,,15000000.0
 Wells Fargo Commercial Mortgage Trust 2020-C57,122nd Street Portfolio,,NY,,,15000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,15000000.0
+UBS Commercial Mortgage Trust 2018-C10,,,,,,15000000.0
+BBCMS Mortgage Trust 2024-5C27,GNL Industrial Portfolio,,,,,15000000.0
+BBCMS Mortgage Trust 2020-C7,,,,,,15000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,15000000.0
+BANK 2021-BNK33,,,,,,15000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,15000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,15000000.0
+BANK 2021-BNK33,,,,,,15000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,15000000.0
+Morgan Stanley Capital I Trust 2019-L3,,,,,,15000000.0
+BANK 2021-BNK32,,,,,,15000000.0
+BANK5 2023-5YR2,,,,,,15000000.0
+Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,,,,,,15000000.0
+BMO 2024-5C3 Mortgage Trust,,,,,,15000000.0
+BANK 2017-BNK4,,,,,,15000000.0
+BANK 2024-BNK47,,,,,,15000000.0
+BANK 2024-BNK47,,,,,,15000000.0
+BMO 2024-5C8 Mortgage Trust,Atrium Hotel Portfolio 24 Pack,,,,,15000000.0
+BANK 2024-BNK47,,,,,,15000000.0
+UBS Commercial Mortgage Trust 2017-C6,Chelsea Multifamily Portfolio,,NY,,,15000000.0
+BANK 2019-BNK18,,,,,,15000000.0
+GS Mortgage Securities Trust 2017-GS8,ESPERANZA,Cabo San Lucas,,,NAP,15000000.0
+BANK 2024-BNK47,,,,,,15000000.0
+Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,15000000.0
+BANK5 2024-5YR12,,,,,,15000000.0
+BANK5 2024-5YR7,,,,,,15000000.0
+Morgan Stanley Capital I Trust 2017-HR2,Colorado Springs Hotel Portfolio,,CO,,,15000000.0
+CSAIL 2018-C14 Commercial Mortgage Trust,,,,,,15000000.0
+Wells Fargo Commercial Mortgage Trust 2017-C41,Headquarters Plaza,,NJ,,,15000000.0
+BANK 2019-BNK21,,,,,,15000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C10,,,,,,15000000.0
+BANK5 2023-5YR3,,,,,,15000000.0
+BANK5 2024-5YR12,,,,,,15000000.0
+BANK5 2024-5YR12,,,,,,15000000.0
 Morgan Stanley Capital I Trust 2018-H3,,,,,,15000000.0
+BANK 2022-BNK41,,,,,,15000000.0
+Benchmark 2024-V12 Mortgage Trust,,,,,,15000000.0
+BANK5 2023-5YR3,,,,,,15000000.0
+BANK5 Trust 2024-5YR6,,,,,,15000000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,,,,,,15000000.0
+Wells Fargo Commercial Mortgage Trust 2026-C66,,,,,,15000000.0
+BANK5 2024-5YR12,,,,,,15000000.0
+Wells Fargo Commercial Mortgage Trust 2022-C62,ILPT Logistics Portfolio,,,,,15000000.0
 BBCMS Mortgage Trust 2021-C11,Wyndham National Hotel Portfolio,,,,,14995118.32
 CSAIL 2017-C8 Commercial Mortgage Trust,Garden Multifamily Portfolio,,,,,14992855.75
 Benchmark 2024-V8 Mortgage Trust,,,,,,14972751.82
-Wells Fargo Commercial Mortgage Trust 2024-5C1,,,,,,14964313.15
+Wells Fargo Commercial Mortgage Trust 2024-5C1,,,,,,14952913.87
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,,,,,,14947051.17
 BBCMS Mortgage Trust 2018-C2,,,,,,14840000.0
 CSMC 2016-NXSR Commercial Mortgage Trust,MY Portfolio,,,,,14829149.84
@@ -826,28 +816,28 @@ UBS Commercial Mortgage Trust 2019-C18,Westmont Red Roof Inn Portfolio II,,,,,14
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,CityLine XV Portfolio,,,,,14461652.41
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Southeast G6 Portfolio,,,,,14460541.53
 UBS Commercial Mortgage Trust 2019-C17,Smoke Tree Village and Smoke Tree Commons,,CA,,,14441019.23
-Wells Fargo Commercial Mortgage Trust 2024-5C2,FG Medical Portfolio,,,,,14400000.0
 BANK 2020-BNK25,Sacramento Office Portfolio,,CA,,,14400000.0
+Wells Fargo Commercial Mortgage Trust 2024-5C2,FG Medical Portfolio,,,,,14400000.0
 Wells Fargo Commercial Mortgage Trust 2019-C54,HIE & Candlewood Suites Portfolio,,,,,14393284.97
 CSAIL 2017-C8 Commercial Mortgage Trust,,,,,,14381664.83
 BBCMS Mortgage Trust 2026-5C43,3 MHC Portfolio AL & TN,,,,,14365000.0
-BANK 2022-BNK44,,,,,,14328660.87
+BANK 2022-BNK44,,,,,,14311563.39
 BBCMS Mortgage Trust 2024-C28,,,,,,14308616.55
 GS Mortgage Securities Trust 2018-GS10,,,,,,14260000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Alrig Portfolio,,,,,14255619.06
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Alrig Portfolio,,,,,14229825.32
 Wells Fargo Commercial Mortgage Trust 2020-C55,Columbus Office Portfolio,,OH,,,14227094.39
 UBS Commercial Mortgage Trust 2019-C18,Muskogee Apartments Portfolio,,OK,,,14225723.88
 BANK 2021-BNK31,EZ Storage Southfield Portfolio,,MI,,,14167059.6
 BANK5 2023-5YR1,,,,,,14119110.17
 BANK 2020-BNK28,Austin Storage Portfolio,,TX,,,14100000.0
 BANK 2019-BNK24,Vacaville & Cordelia Self Storage,,CA,,,14072500.0
-BANK5 2025-5YR16,,,,,,14000000.0
-BBCMS Mortgage Trust 2026-5C41,Georgia MHC Pool 3,,GA,,,14000000.0
 BANK5 2024-5YR9,,,,,,14000000.0
+BBCMS Mortgage Trust 2026-5C41,Georgia MHC Pool 3,,GA,,,14000000.0
 BANK 2023-BNK46,,,,,,14000000.0
 UBS Commercial Mortgage Trust 2019-C17,The Chantilly Office Portfolio,,VA,,,14000000.0
-BANK 2024-BNK48,Southwest Estates & Waters Edge Portfolio,,IL,,,14000000.0
+BANK5 2025-5YR16,,,,,,14000000.0
 UBS Commercial Mortgage Trust 2017-C4,,,,,,14000000.0
+BANK 2024-BNK48,Southwest Estates & Waters Edge Portfolio,,IL,,,14000000.0
 Wells Fargo Commercial Mortgage Trust 2024-5C1,Baker MHC Portfolio,,,,,14000000.0
 Wells Fargo Commercial Mortgage Trust 2020-C56,,,,,,13892293.99
 BANK 2019-BNK22,,,,,,13881034.48
@@ -864,14 +854,14 @@ CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-B1,CityLine Michigan Portfolio,,,,,1351
 BMO 2026-C14 Mortgage Trust,,,,,,13500000.0
 Wells Fargo Commercial Mortgage Trust 2018-C48,Virginia Beach Hotel Portfolio,,VA,,,13468468.75
 BANK5 2026-5YR20,VanWest Self Storage Portfolio,,,,,13345000.0
-BANK 2017-BNK5,StorPlace Self Storage Portfolio,,TN,,,13344354.48
 BBCMS Mortgage Trust 2025-5C34,,,,,,13333333.0
+BANK 2017-BNK5,StorPlace Self Storage Portfolio,,TN,,,13311320.6
 BANK 2022-BNK40,MySpace Self Storage Portfolio,,MI,,,13300000.0
 CSAIL 2018-CX12 Commercial Mortgage Trust,,,,,,13253181.17
-BBCMS Mortgage Trust 2026-5C41,,,,,,13200000.0
 BANK 2022-BNK41,Hydrafacial and Red Oak Depot,,,,,13200000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,13194694.0
+BBCMS Mortgage Trust 2026-5C41,,,,,,13200000.0
 BMO 2024-5C8 Mortgage Trust,Tank Holding Portfolio,,,,,13194694.0
+BMO 2024-5C8 Mortgage Trust,,,,,,13194694.0
 GS Mortgage Securities Trust 2020-GC47,Midland Atlantic Portfolio,,,,,13172715.15
 Benchmark 2026-B43 Mortgage Trust,,,,,,13148272.97
 Wells Fargo Commercial Mortgage Trust 2025-C64,Rivercrest Shadow Anchored Portfolio,,,,,13100000.0
@@ -879,11 +869,11 @@ Wells Fargo Commercial Mortgage Trust 2019-C49,,,,,,13093390.76
 Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,Chattanooga Hotel Portfolio,,TN,,,13088507.53
 Wells Fargo Commercial Mortgage Trust 2020-C56,Buffalo Multifamily Portfolio,,NY,,,13059310.79
 Benchmark 2025-V18 Mortgage Trust,Leeton Leased Fee Pool B Portfolio,,,,,13040000.0
-Wells Fargo Commercial Mortgage Trust 2019-C54,Washington Avenue Portfolio,,TX,,,13000000.0
 Benchmark 2026-B43 Mortgage Trust,,,,,,13000000.0
 BMO 2024-5C8 Mortgage Trust,,,,,,13000000.0
-BANK5 2023-5YR4,My Place Communities MHC Portfolio,,,,,13000000.0
 BANK 2020-BNK27,Central SS Portfolio Idaho,,ID,,,13000000.0
+Wells Fargo Commercial Mortgage Trust 2019-C54,Washington Avenue Portfolio,,TX,,,13000000.0
+BANK5 2023-5YR4,My Place Communities MHC Portfolio,,,,,13000000.0
 BANK 2018-BNK10,,,,,,12993382.94
 BANK 2019-BNK23,1 Plaza La Prensa & Sena Plaza,,NM,,,12975357.69
 BBCMS Mortgage Trust 2021-C11,,,,,,12945945.95
@@ -901,13 +891,15 @@ Wells Fargo Commercial Mortgage Trust 2021-C61,Hamilton Apartment Portfolio,,OH,
 BANK5 2024-5YR12,Saratoga MHC Portfolio,,,,,12625000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32,Capitol Hill Apartment Portfolio,,WA,,,12610750.74
 BBCMS Mortgage Trust 2026-5C43,Brightstar 1,,IN,,,12594000.0
+GS Mortgage Securities Trust 2020-GC47,,,,,,12500000.0
 CD 2017-CD5 MORTGAGE TRUST,,,,,,12500000.0
-BBCMS Mortgage Trust 2025-5C38,,,,,,12500000.0
-BANK5 2025-5YR18,,,,,,12500000.0
-Wells Fargo Commercial Mortgage Trust 2019-C51,El Paso Self Storage Portfolio,,TX,,,12500000.0
 BANK5 2025-5YR18,,,,,,12500000.0
 BANK5 2023-5YR2,,,,,,12500000.0
-GS Mortgage Securities Trust 2020-GC47,,,,,,12500000.0
+BANK 2021-BNK37,,,,,,12500000.0
+BANK 2021-BNK37,,,,,,12500000.0
+Wells Fargo Commercial Mortgage Trust 2019-C51,El Paso Self Storage Portfolio,,TX,,,12500000.0
+BBCMS Mortgage Trust 2025-5C38,,,,,,12500000.0
+BANK5 2025-5YR18,,,,,,12500000.0
 UBS Commercial Mortgage Trust 2017-C4,,,,,,12396061.11
 BANK5 2026-5YR22,Rivercrest WMX Portfolio,,,,,12350000.0
 UBS Commercial Mortgage Trust 2019-C17,CIRE Equity Retail & Industrial Portfolio,,,,,12336670.43
@@ -919,31 +911,30 @@ BANK 2022-BNK41,ILPT Logistics Portfolio,,,,,12114537.6
 Benchmark 2024-V8 Mortgage Trust,,,,,,12100000.0
 Morgan Stanley Capital I Trust 2020-HR8,,,,,,12075000.0
 Wells Fargo Commercial Mortgage Trust 2017-C38,Various,,VA,,,12062073.07
-CD 2017-CD5 MORTGAGE TRUST,Various,,,,,12020983.19
 CD 2017-CD5 MORTGAGE TRUST,,,,,,12020983.19
+CD 2017-CD5 MORTGAGE TRUST,Various,,,,,12020983.19
 BANK 2021-BNK31,All Aboard - 4 Property Portfolio,,FL,,,12008015.14
+BANK 2022-BNK43,,,,,,12000000.0
+BANK 2024-BNK48,,,,,,12000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C9,Amsdell Compass Portfolio,,,,,12000000.0
+BANK 2020-BNK29,ExchangeRight Net Leased Portfolio 39,,,,,12000000.0
 BANK5 Trust 2024-5YR6,,,,,,12000000.0
 BANK5 2025-5YR17,Stayable Flexible Apartment Portfolio,,FL,,,12000000.0
-BANK 2020-BNK29,ExchangeRight Net Leased Portfolio 39,,,,,12000000.0
-BBCMS Mortgage Trust 2025-5C34,,,,,,12000000.0
 BANK5 2025-5YR15,Advantage Self Storage Portfolio,,,,,12000000.0
 BBCMS Mortgage Trust 2019-C4,BoaVida MHC Portfolio,,,,,12000000.0
-BANK 2024-BNK48,,,,,,12000000.0
-BANK 2022-BNK43,,,,,,12000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C9,Amsdell Compass Portfolio,,,,,12000000.0
 UBS Commercial Mortgage Trust 2017-C7,,,,,,12000000.0
+BBCMS Mortgage Trust 2025-5C34,,,,,,12000000.0
 BANK5 2026-5YR24,South Dakota MHC Portfolio,,SD,,,12000000.0
 BANK 2025-BNK50,,,,,,11974099.39
 BANK 2025-BNK50,,,,,,11974099.39
 Wells Fargo Commercial Mortgage Trust 2018-C45,Evans Self Storage Portfolio,,GA,,,11943942.34
 BMO 2026-C14 Mortgage Trust,Crosseroads Shopping Center & Show Low,,,,,11891512.34
-Morgan Stanley Capital I Trust 2021-L7,121 Chanlon Road,,,,,11889466.928495575
 BANK5 2025-5YR18,Connecticut MHC Portfolio,,CT,,,11865000.0
 Benchmark 2026-V24 Mortgage Trust,,,,,,11845699.05
 GS Mortgage Securities Trust 2017-GS8,Space Mart Virginia Portfolio,,VA,,,11818290.74
-Benchmark 2025-V18 Mortgage Trust,Compass Sunbelt Storage Portfolio,,,,,11800000.0
 BANK 2020-BNK29,10 Charles Street & 35 Perry Street,,NY,,,11800000.0
-Morgan Stanley Capital I Trust 2018-H3,Fresenius Portfolio,,,,,11769848.63
+Benchmark 2025-V18 Mortgage Trust,Compass Sunbelt Storage Portfolio,,,,,11800000.0
+Morgan Stanley Capital I Trust 2018-H3,Fresenius Portfolio,,,,,11751165.82
 UBS Commercial Mortgage Trust 2019-C17,Maui Portfolio,,HI,,,11751052.39
 Wells Fargo Commercial Mortgage Trust 2020-C58,Hyde Park Multifamily Portfolio,,IL,,,11750000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C9,CIG - 2 Pack Norfolk Portfolio,,VA,,,11700000.0
@@ -951,10 +942,11 @@ BANK 2022-BNK41,Basecamp Tahoe Portfolio,,CA,,,11681073.92
 BBCMS Mortgage Trust 2020-C7,Skyline MHC Portfolio,,,,,11675000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7,Regul Walgreens Portfolio,,,,,11621216.18
 BBCMS Mortgage Trust 2026-5C44,4 Storage Portfolio,,,,,11607000.0
+BANK 2018-BNK14,StorQuest Express SS Portfolio,,,,,11515000.0
 BANK 2021-BNK35,StorQuest Express SS Portfolio,,,,,11515000.0
-Benchmark 2024-V12 Mortgage Trust,,,,,,11500000.0
 BANK5 2026-5YR20,Sunrise MHC Portfolio,,,,,11500000.0
-BANK5 2026-5YR24,Midwest Hotel Portfolio,,,,,11464894.28
+Benchmark 2024-V12 Mortgage Trust,,,,,,11500000.0
+BANK5 2026-5YR24,Midwest Hotel Portfolio,,,,,11451461.85
 Benchmark 2025-V18 Mortgage Trust,Pacifica Hotel Portfolio (4-Pack),,CA,,,11420000.0
 BBCMS Mortgage Trust 2021-C11,,,,,,11394443.16
 Wells Fargo Commercial Mortgage Trust 2022-C62,In Self Storage Portfolio,,TX,,,11375000.0
@@ -964,23 +956,23 @@ BENCHMARK 2019-B9 MORTGAGE TRUST,Midwest Dollar General Portfolio,,,,,11241917.7
 BANK 2020-BNK25,Upper Manhattan and Astoria Portfolio,,NY,,,11150000.0
 BANK 2024-BNK47,,,,,,11128923.98
 UBS Commercial Mortgage Trust 2019-C17,,,,,,11101119.44
-BANK 2023-BNK46,,,,,,11100000.0
 BANK5 2024-5YR12,Ignite Portfolio,,,,,11100000.0
+BANK 2023-BNK46,,,,,,11100000.0
 Wells Fargo Commercial Mortgage Trust 2017-C39,Super 8 Resort Portfolio,,,,,11074329.47
 BANK 2024-BNK47,,,,,,11033164.84
 BANK 2024-BNK47,,,,,,11033164.84
 BANK 2024-BNK48,,,,,,11000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C8,Kirby Industrial,,CA,,,11000000.0
+Morgan Stanley Capital I Trust 2018-H3,Prince and Spring Street Portfolio,,NY,,,11000000.0
 Benchmark 2026-V22 Mortgage Trust,,,,,,11000000.0
 Wells Fargo Commercial Mortgage Trust 2019-C54,Helena & Tillamook Apartment Portfolio,,OR,,,11000000.0
-Morgan Stanley Capital I Trust 2018-H3,Prince and Spring Street Portfolio,,NY,,,11000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C8,Kirby Industrial,,CA,,,11000000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Noll Portfolio,,OH,,,10962703.7
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,Noll Portfolio,,OH,,,10940464.49
 Wells Fargo Commercial Mortgage Trust 2019-C52,Best Western Colorado Springs Portfolio,,CO,,,10914090.98
 UBS Commercial Mortgage Trust 2019-C18,Medley Portfolio,,TN,,,10877037.59
 Wells Fargo Commercial Mortgage Trust 2019-C49,Westport US Storage NY & CA,,,,,10871558.57
 GS Mortgage Securities Trust 2018-GS10,,,,,,10843158.0
-BANK 2021-BNK32,North Austin Portfolio,,TX,,,10671122.12
-Morgan Stanley Capital I Trust 2019-L3,Hilton Portfolio,,,,,10663844.49
+BANK 2021-BNK32,North Austin Portfolio,,TX,,,10650923.99
+Morgan Stanley Capital I Trust 2019-L3,Hilton Portfolio,,,,,10642672.03
 BBCMS Mortgage Trust 2024-5C27,Toobian NY Portfolio,,NY,,,10600000.0
 BANK 2021-BNK33,SoCal Industrial Portfolio,,,,,10580000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C4,Brooklyn & Queens Multifamily Portfolio,,NY,,,10550000.0
@@ -989,12 +981,13 @@ JPMDB Commercial Mortgage Securities Trust 2018-C8,,,,,,10531531.38
 JPMDB Commercial Mortgage Securities Trust 2017-C5,Dick's Sporting Goods Portfolio,,,,,10515024.05
 GS Mortgage Securities Trust 2021-GSA3,Catawba Village and Vernon Market Portfolio,,NC,,,10500565.44
 Benchmark 2025-V18 Mortgage Trust,Jacov Portfolio,,NY,,,10500000.0
-BANK 2026-BNK52,,,,,,10500000.0
 CSAIL 2018-C14 Commercial Mortgage Trust,,,,,,10482015.09
-BANK 2020-BNK26,Southeast Retail Portfolio,,,,,10428550.54
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,,,,,,10384615.38
+BANK 2020-BNK26,Southeast Retail Portfolio,,,,,10405901.02
 UBS Commercial Mortgage Trust 2019-C17,,,,,,10384615.38
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,,,,,,10384615.38
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7,Amsdell Cold Spring & Montgomery,,,,,10352076.87
+BANK 2021-BNK37,,,,,,10250000.0
+BANK 2021-BNK37,,,,,,10250000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,Sharp Rose Apartment Portfolio,,IL,,,10248452.67
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Walgreens Portfolio,,,,,10228000.0
 Wells Fargo Commercial Mortgage Trust 2018-C43,Oxford Alabama Hotel Portfolio,,AL,,,10183219.18
@@ -1004,150 +997,156 @@ UBS Commercial Mortgage Trust 2017-C6,IGF Portfolio,,,,,10130000.0
 BANK 2020-BNK28,Cubesmart Portfolio Baton Rouge,,LA,,,10114736.41
 Wells Fargo Commercial Mortgage Trust 2019-C53,Smoke Tree Village and Smoke Tree Commons,,CA,,,10108713.67
 BANK 2024-BNK47,,,,,,10100000.0
-BBCMS Mortgage Trust 2019-C4,ExchangeRight Net Leased Portfolio #27,,,,,10050000.0
 BBCMS Mortgage Trust 2026-5C41,City Line Midwest Portfolio - Pool F,,,,,10050000.0
-BANK5 Trust 2024-5YR6,,,,,,10000000.0
-MSWF Commercial Mortgage Trust 2023-1,,,,,,10000000.0
-MSWF Commercial Mortgage Trust 2023-1,,,,,,10000000.0
-BANK5 2024-5YR9,,,,,,10000000.0
-BANK5 2024-5YR9,,,,,,10000000.0
-BANK5 2024-5YR11,,,,,,10000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,10000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,10000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,10000000.0
-BANK 2019-BNK22,,,,,,10000000.0
-BANK5 2023-5YR3,,,,,,10000000.0
-BANK5 2023-5YR3,,,,,,10000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,10000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,10000000.0
-BANK 2018-BNK11,Crescendo Las Vegas Self Storage Portfolio,,NV,,,10000000.0
-Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2020-C58,,,,,,10000000.0
-BANK5 2025-5YR14,,,,,,10000000.0
-BANK5 2025-5YR14,,,,,,10000000.0
-BANK 2020-BNK28,,,,,,10000000.0
-BANK 2020-BNK28,,,,,,10000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,10000000.0
-BANK5 2023-5YR2,,,,,,10000000.0
-BANK5 2024-5YR7,,,,,,10000000.0
-Morgan Stanley Capital I Trust 2019-L3,,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2025-5C3,,,,,,10000000.0
-BMO 2024-C8 Mortgage Trust,,,,,,10000000.0
-MSWF Commercial Mortgage Trust 2023-1,,,,,,10000000.0
-BANK 2020-BNK29,,,,,,10000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,10000000.0
-Morgan Stanley Capital I Trust 2020-HR8,Bushwick Multifamily Portfolio,,NY,,,10000000.0
-BANK5 2025-5YR17,,,,,,10000000.0
-BANK5 2025-5YR17,,,,,,10000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C9,,,,,,10000000.0
-BMO 2024-5C3 Mortgage Trust,,,,,,10000000.0
-BBCMS Mortgage Trust 2020-C7,,,,,,10000000.0
-BANK 2021-BNK38,,,,,,10000000.0
-BANK5 2023-5YR4,,,,,,10000000.0
-BANK5 2023-5YR4,,,,,,10000000.0
-BBCMS Mortgage Trust 2026-5C43,,,,,,10000000.0
-BBCMS Mortgage Trust 2026-5C43,,,,,,10000000.0
-Benchmark 2026-B43 Mortgage Trust,,,,,,10000000.0
-BBCMS Mortgage Trust 2026-5C43,Old Edwards Portfolio,,,,,10000000.0
-BANK 2019-BNK20,,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2022-C62,,,,,,10000000.0
-BANK5 2024-5YR10,,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2020-C57,,,,,,10000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,10000000.0
-Benchmark 2026-V25 Mortgage Trust,Whirlpool Portfolio,,OH,,,10000000.0
-BANK5 2024-5YR7,,,,,,10000000.0
-BANK 2022-BNK42,,,,,,10000000.0
-BANK5 2024-5YR7,,,,,,10000000.0
-BANK5 2024-5YR7,,,,,,10000000.0
-BMO 2026-C14 Mortgage Trust,,,,,,10000000.0
-BBCMS Mortgage Trust 2026-5C41,,,,,,10000000.0
-BANK 2024-BNK48,,,,,,10000000.0
-BANK5 2023-5YR3,,,,,,10000000.0
-BANK 2021-BNK33,,,,,,10000000.0
-BANK5 2024-5YR5,,,,,,10000000.0
-BANK 2021-BNK33,,,,,,10000000.0
-BENCHMARK 2019-B9 MORTGAGE TRUST,,,,,,10000000.0
-GS Mortgage Securities Trust 2017-GS8,Bass Pro & Cabela's Portfolio,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2019-C53,,,,,,10000000.0
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,,,,,,10000000.0
-BANK5 2026-5YR24,,,,,,10000000.0
-Benchmark 2024-V12 Mortgage Trust,,,,,,10000000.0
-BANK5 2023-5YR4,,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,10000000.0
-BANK 2019-BNK23,,,,,,10000000.0
-BBCMS Mortgage Trust 2019-C4,SWVP Portfolio,,,,,10000000.0
-BBCMS Mortgage Trust 2018-C2,,,,,,10000000.0
-Benchmark 2025-V15 Mortgage Trust,,,,,,10000000.0
-BANK 2022-BNK41,Dallas Design District,,TX,,,10000000.0
-BANK5 2025-5YR15,,,,,,10000000.0
-BANK5 2025-5YR19,Capital Storage Portfolio,,,,,10000000.0
-BANK5 2025-5YR19,,,,,,10000000.0
-BANK5 2025-5YR15,,,,,,10000000.0
-UBS Commercial Mortgage Trust 2017-C6,,,,,,10000000.0
-DBGS 2018-C1 Mortgage Trust,,,,,,10000000.0
-BANK 2019-BNK22,,,,,,10000000.0
-UBS Commercial Mortgage Trust 2019-C18,,,,,,10000000.0
-UBS Commercial Mortgage Trust 2019-C18,,,,,,10000000.0
-Benchmark 2025-V18 Mortgage Trust,,,,,,10000000.0
-BMO 2026-C14 Mortgage Trust,,,,,,10000000.0
-BMO 2026-C14 Mortgage Trust,,,,,,10000000.0
-BANK5 2024-5YR8,,,,,,10000000.0
-UBS Commercial Mortgage Trust 2018-C10,,,,,,10000000.0
-UBS Commercial Mortgage Trust 2018-C10,,,,,,10000000.0
-BANK 2022-BNK42,,,,,,10000000.0
+BBCMS Mortgage Trust 2019-C4,ExchangeRight Net Leased Portfolio #27,,,,,10050000.0
 Wells Fargo Commercial Mortgage Trust 2018-C48,,,,,,10000000.0
 BMO 2024-5C3 Mortgage Trust,,,,,,10000000.0
-BANK 2023-BNK46,,,,,,10000000.0
-BANK5 2024-5YR12,,,,,,10000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C10,,,,,,10000000.0
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,,,,,,10000000.0
+DBGS 2018-C1 Mortgage Trust,,,,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2019-C53,,,,,,10000000.0
+BANK 2022-BNK42,,,,,,10000000.0
+BANK5 2025-5YR15,,,,,,10000000.0
+BANK5 2024-5YR7,,,,,,10000000.0
+GS Mortgage Securities Trust 2017-GS8,Bass Pro & Cabela's Portfolio,,,,,10000000.0
+BANK5 2024-5YR9,,,,,,10000000.0
+BANK5 2025-5YR17,,,,,,10000000.0
+BANK5 2025-5YR17,,,,,,10000000.0
+Benchmark 2025-V15 Mortgage Trust,,,,,,10000000.0
+Benchmark 2024-V12 Mortgage Trust,,,,,,10000000.0
+UBS Commercial Mortgage Trust 2019-C18,,,,,,10000000.0
+BANK5 2024-5YR8,,,,,,10000000.0
+UBS Commercial Mortgage Trust 2019-C18,,,,,,10000000.0
+BANK 2019-BNK22,,,,,,10000000.0
 Benchmark 2018-B4 Mortgage Trust,,,,,,10000000.0
+BANK5 2024-5YR11,,,,,,10000000.0
+BANK5 2023-5YR3,,,,,,10000000.0
+BANK 2022-BNK41,Dallas Design District,,TX,,,10000000.0
+BANK 2018-BNK11,Crescendo Las Vegas Self Storage Portfolio,,NV,,,10000000.0
+Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,,,,,,10000000.0
+BANK5 2023-5YR3,,,,,,10000000.0
+BANK5 2023-5YR3,,,,,,10000000.0
+MSWF Commercial Mortgage Trust 2023-1,,,,,,10000000.0
+UBS Commercial Mortgage Trust 2018-C10,,,,,,10000000.0
+UBS Commercial Mortgage Trust 2018-C10,,,,,,10000000.0
+MSWF Commercial Mortgage Trust 2023-1,,,,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2025-5C3,,,,,,10000000.0
+BANK 2020-BNK29,,,,,,10000000.0
+BMO 2026-C14 Mortgage Trust,,,,,,10000000.0
+MSWF Commercial Mortgage Trust 2023-1,,,,,,10000000.0
+BMO 2026-C14 Mortgage Trust,,,,,,10000000.0
+BANK5 2025-5YR15,,,,,,10000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,10000000.0
+BANK5 2025-5YR19,Capital Storage Portfolio,,,,,10000000.0
+BANK5 2025-5YR19,,,,,,10000000.0
+BBCMS Mortgage Trust 2019-C4,SWVP Portfolio,,,,,10000000.0
+BANK 2019-BNK23,,,,,,10000000.0
+UBS Commercial Mortgage Trust 2017-C6,,,,,,10000000.0
+BANK 2020-BNK28,,,,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2020-C58,,,,,,10000000.0
+BMO 2024-C8 Mortgage Trust,,,,,,10000000.0
 UBS Commercial Mortgage Trust 2019-C17,,,,,,10000000.0
+BANK 2021-BNK38,,,,,,10000000.0
+Benchmark 2026-B43 Mortgage Trust,,,,,,10000000.0
+BMO 2026-C14 Mortgage Trust,,,,,,10000000.0
 UBS Commercial Mortgage Trust 2019-C17,,,,,,10000000.0
-Benchmark 2025-V17 Mortgage Trust,,,,,,10000000.0
 BBCMS Mortgage Trust 2021-C11,Rollins Portfolio,,CA,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C10,,,,,,10000000.0
+BANK5 2025-5YR14,,,,,,10000000.0
+BANK5 2024-5YR10,,,,,,10000000.0
+BANK5 2023-5YR4,,,,,,10000000.0
+BANK5 2023-5YR4,,,,,,10000000.0
+BANK5 2023-5YR4,,,,,,10000000.0
+BANK5 2025-5YR14,,,,,,10000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,10000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,10000000.0
+BANK 2023-BNK46,,,,,,10000000.0
+BANK 2022-BNK42,,,,,,10000000.0
+BANK5 2024-5YR7,,,,,,10000000.0
+Benchmark 2025-V17 Mortgage Trust,,,,,,10000000.0
 Benchmark 2018-B4 Mortgage Trust,,,,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,10000000.0
+BBCMS Mortgage Trust 2026-5C43,Old Edwards Portfolio,,,,,10000000.0
+BBCMS Mortgage Trust 2026-5C43,,,,,,10000000.0
+BANK5 2023-5YR2,,,,,,10000000.0
+BBCMS Mortgage Trust 2026-5C43,,,,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C9,,,,,,10000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,10000000.0
+BBCMS Mortgage Trust 2026-5C41,,,,,,10000000.0
+BANK 2020-BNK28,,,,,,10000000.0
+BANK 2026-BNK52,,,,,,10000000.0
+BBCMS Mortgage Trust 2020-C7,,,,,,10000000.0
+BBCMS Mortgage Trust 2018-C2,,,,,,10000000.0
 Morgan Stanley Capital I Trust 2020-HR8,,,,,,10000000.0
+Morgan Stanley Capital I Trust 2020-HR8,Bushwick Multifamily Portfolio,,NY,,,10000000.0
+BENCHMARK 2019-B9 MORTGAGE TRUST,,,,,,10000000.0
+BANK5 2024-5YR12,,,,,,10000000.0
+Benchmark 2025-V18 Mortgage Trust,,,,,,10000000.0
+BANK 2024-BNK48,,,,,,10000000.0
+BANK5 2024-5YR7,,,,,,10000000.0
+BANK5 2024-5YR7,,,,,,10000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,10000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,10000000.0
+BANK 2019-BNK20,,,,,,10000000.0
+Morgan Stanley Capital I Trust 2019-L3,,,,,,10000000.0
+BANK 2026-BNK52,,,,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2020-C57,,,,,,10000000.0
+BANK5 2026-5YR24,,,,,,10000000.0
+BANK5 2024-5YR5,,,,,,10000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,10000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,10000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,10000000.0
+BANK5 Trust 2024-5YR6,,,,,,10000000.0
+Wells Fargo Commercial Mortgage Trust 2022-C62,,,,,,10000000.0
+BANK 2021-BNK33,,,,,,10000000.0
+BANK 2021-BNK33,,,,,,10000000.0
+BANK 2021-BNK37,,,,,,10000000.0
+Benchmark 2026-V25 Mortgage Trust,Whirlpool Portfolio,,OH,,,10000000.0
+BANK 2021-BNK37,,,,,,10000000.0
+BANK 2019-BNK22,,,,,,10000000.0
+BANK5 2024-5YR9,,,,,,10000000.0
+BMO 2024-5C3 Mortgage Trust,,,,,,10000000.0
 Benchmark 2024-V8 Mortgage Trust,,,,,,9981834.4
-Wells Fargo Commercial Mortgage Trust 2024-5C1,,,,,,9975352.0
 Benchmark 2026-V24 Mortgage Trust,,,,,,9963027.46
+Wells Fargo Commercial Mortgage Trust 2024-5C1,,,,,,9960186.0
 BANK5 Trust 2024-5YR6,Oklahoma Texas Hotel Portfolio,,,,,9943296.87
 Nomura Commercial Asset Depositor Co LLC,Harvest Portfolio,,,,,9891000.0
-MSWF Commercial Mortgage Trust 2023-1,,,,,,9853752.4
+BANK 2026-BNK52,,,,,,9885590.5
+BANK 2026-BNK52,,,,,,9885590.5
+MSWF Commercial Mortgage Trust 2023-1,,,,,,9844687.41
 UBS Commercial Mortgage Trust 2017-C4,Hagerstown Multifamily Portfolio,,,,,9825935.32
 UBS Commercial Mortgage Trust 2019-C17,Howell Industrial Portfolio,,MI,,,9823827.83
 BMO 2026-C14 Mortgage Trust,U-Haul Portfolio,,,,,9802134.55
 Wells Fargo Commercial Mortgage Trust 2018-C47,Atlanta Cold Storage,,GA,,,9772294.44
 BANK5 2024-5YR10,,,,,,9767135.15
-BANK 2017-BNK5,Stor-It Costa Mesa & Long Beach,,CA,,,9750000.0
 BANK 2018-BNK10,Azalea Portfolio,,,,,9750000.0
-BANK 2024-BNK48,,,,,,9732823.2
-BANK 2021-BNK32,"Walgreens Sale-Leaseback Portfolio - NV,FL,TX",,,,,9657970.54
+BANK 2017-BNK5,Stor-It Costa Mesa & Long Beach,,CA,,,9750000.0
+BANK 2024-BNK48,,,,,,9721772.92
+BANK 2021-BNK32,"Walgreens Sale-Leaseback Portfolio - NV,FL,TX",,,,,9642533.51
 BBCMS Mortgage Trust 2020-C7,DFW Retail Portfolio,,TX,,,9629930.18
 Wells Fargo Commercial Mortgage Trust 2019-C52,Smoke Tree Village and Smoke Tree Commons,,CA,,,9627346.26
 Wells Fargo Commercial Mortgage Trust 2018-C45,Bond Street Fund 16,,,,,9608412.98
 BANK 2026-BNK53,Western Retail Portfolio,,,,,9600000.0
 BANK 2020-BNK28,Rego Multifamily Portfolio II,,CT,,,9595820.14
-Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,,,,,,9593876.23
 BANK 2017-BNK8,,,,,,9593876.23
+Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,,,,,,9593876.23
 BBCMS Mortgage Trust 2024-C28,,,,,,9581686.73
 Benchmark 2024-V8 Mortgage Trust,,,,,,9577084.09
 BBCMS Mortgage Trust 2026-5C41,Luzern Industrial Portfolio,,CT,,,9550000.0
 BANK 2023-BNK45,,,,,,9541042.63
+Wells Fargo Commercial Mortgage Trust 2020-C55,Myrtle and Saint James Portfolio,,NY,,,9500000.0
 BANK 2024-BNK48,,,,,,9500000.0
 BANK 2024-BNK47,,,,,,9500000.0
-Wells Fargo Commercial Mortgage Trust 2020-C55,Myrtle and Saint James Portfolio,,NY,,,9500000.0
 BBCMS Mortgage Trust 2021-C11,,,,,,9495369.49
 BBCMS Mortgage Trust 2018-C2,,,,,,9476198.82
 Bank of America Merrill Lynch Commercial Mortgage Trust 2017,Spokane South Hill Portfolio,,WA,,,9444185.6
-Wells Fargo Commercial Mortgage Trust 2019-C50,Wolverine Portfolio,,,,,9440487.96
 Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,9440487.96
+Wells Fargo Commercial Mortgage Trust 2019-C50,Wolverine Portfolio,,,,,9440487.96
 CD 2017-CD6 Mortgage Trust,Mocksville Commons & Peru Marketplace,,,,,9428951.66
 CSMC 2016-NXSR Commercial Mortgage Trust,,,,,,9403149.39
 Wells Fargo Commercial Mortgage Trust 2020-C58,284 West Shaw and 1701 Santa Clara,,CA,,,9399496.5
-Morgan Stanley Capital I Trust 2020-HR8,Walgreens & Dollar General Portfolio,,,,,9372561.23
-Wells Fargo Commercial Mortgage Trust 2017-RB1,,,,,,9351757.73
+Morgan Stanley Capital I Trust 2020-HR8,Walgreens & Dollar General Portfolio,,,,,9352564.69
 CSAIL 2018-C14 Commercial Mortgage Trust,2918 Third Avenue and 634 & 638 Main,,,,,9350000.0
+Wells Fargo Commercial Mortgage Trust 2017-RB1,,,,,,9329481.78
 BBCMS Mortgage Trust 2018-C2,Friedman Portfolio,,,,,9325000.0
 Wells Fargo Commercial Mortgage Trust 2020-C57,,,,,,9307110.29
 BBCMS Mortgage Trust 2017-C1,,,,,,9301429.15
@@ -1158,21 +1157,23 @@ UBS Commercial Mortgage Trust 2019-C18,,,,,,9190107.5
 CFCRE 2017-C8 Mortgage Trust,Persis STNL Portfolio,Various,,,Various,9115416.14
 Wells Fargo Commercial Mortgage Trust 2020-C56,Central California Portfolio,,CA,,,9086886.72
 JPMCC Commercial Mortgage Securities Trust 2017-JP7,,,,,,9015737.39
-BANK5 2023-5YR2,,,,,,9000000.0
-BANK5 2024-5YR12,,,,,,9000000.0
-WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,Securlock HAC Self-Storage Portfolio,,,,,9000000.0
 BANK 2021-BNK38,Red Hill Self Storage Portfolio,,PA,,,9000000.0
 BBCMS Mortgage Trust 2024-C26,,,,,,9000000.0
-Morgan Stanley Capital I Trust 2019-L3,Victory Food Lion Portfolio,,VA,,,8984386.05
+BANK 2026-BNK52,AFP Self Storage Portfolio,,IN,,,9000000.0
+BANK5 2024-5YR12,,,,,,9000000.0
+WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,Securlock HAC Self-Storage Portfolio,,,,,9000000.0
+BANK5 2023-5YR2,,,,,,9000000.0
+BANK 2026-BNK52,AFP Self Storage Portfolio,,IN,,,9000000.0
 Wells Fargo Commercial Mortgage Trust 2026-5C10,,,,,,8964808.58
-BANK 2020-BNK26,Bradenton Cascade Office Portfolio,,OH,,,8932467.11
-Morgan Stanley Capital I Trust 2020-HR8,BC Storage Portfolio,,TN,,,8904649.78
+Morgan Stanley Capital I Trust 2019-L3,Victory Food Lion Portfolio,,VA,,,8963680.31
+BANK 2020-BNK26,Bradenton Cascade Office Portfolio,,OH,,,8913089.27
+Morgan Stanley Capital I Trust 2020-HR8,BC Storage Portfolio,,TN,,,8888358.41
 CSAIL 2018-CX12 Commercial Mortgage Trust,,,,,,8835454.1
 Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,8826531.87
 BMO 2024-5C8 Mortgage Trust,Orchard & Johnson Apartments,,NY,,,8775000.0
 Benchmark 2025-V17 Mortgage Trust,,,,,,8750000.0
-BBCMS Mortgage Trust 2021-C11,ISJ New York Portfolio Tranche 2,,NY,,,8700000.0
 BANK5 2024-5YR7,,,,,,8700000.0
+BBCMS Mortgage Trust 2021-C11,ISJ New York Portfolio Tranche 2,,NY,,,8700000.0
 Wells Fargo Commercial Mortgage Trust 2019-C52,,,,,,8687104.62
 UBS Commercial Mortgage Trust 2017-C1,,,,,,8664906.85
 BANK 2025-BNK50,Southern 2-Pack,,,,,8650000.0
@@ -1189,32 +1190,33 @@ Nomura Commercial Asset Depositor Co LLC,Linden Storage Portfolio,,NY,,,8420000.
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Goldman Multifamily Portfolio Tranche 5,,IL,,,8403124.87
 BANK 2026-BNK53,Laurel & Suntrace - MHC Portfolio,,,,,8400000.0
 BBCMS Mortgage Trust 2024-C26,CVC Storage Portfolio,,,,,8400000.0
-Wells Fargo Commercial Mortgage Trust 2017-RB1,,,,,,8384102.01
+Wells Fargo Commercial Mortgage Trust 2017-RB1,,,,,,8371286.12
 BANK 2023-BNK45,Carolinas RT Portfolio,,,,,8353700.0
 BENCHMARK 2019-B9 MORTGAGE TRUST,Compass Self Storage MI & GA Portfolio,,,,,8346759.22
 BANK 2023-BNK46,,,,,,8333333.33
 Benchmark 2018-B5 Mortgage Trust,CityLine XII Portfolio,,,,,8318774.11
 BANK 2019-BNK18,Various,,OH,,,8305717.19
 UBS Commercial Mortgage Trust 2017-C6,At Home Portfolio,,,,,8258786.21
-BBCMS Mortgage Trust 2026-5C44,South Dakota MHC Portfolio,,SD,,,8250000.0
 BANK5 Trust 2024-5YR6,Swifts MHC and Gulf to Bay MHC,,FL,,,8250000.0
+BBCMS Mortgage Trust 2026-5C44,South Dakota MHC Portfolio,,SD,,,8250000.0
 BBCMS Mortgage Trust 2024-C26,,,,,,8250000.0
 BBCMS Mortgage Trust 2021-C11,Athens Self Storage Portfolio,,GA,,,8250000.0
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Dearborn Industrial Portfolio,,MI,,,8195105.02
 MSWF Commercial Mortgage Trust 2023-2,,,,,,8190000.0
 BANK 2017-BNK5,,,,,,8179000.0
 BANK 2017-BNK5,,,,,,8179000.0
-Morgan Stanley Capital I Trust 2018-H3,,,,,,8156318.52
-Morgan Stanley Capital I Trust 2018-H3,,,,,,8156318.52
-Morgan Stanley Capital I Trust 2017-HR2,Amsdell TX & GA Portfolio,,,,,8117144.36
-BBCMS Mortgage Trust 2026-5C41,NY and Miami Storage Portfolio,,,,,8000000.0
-BANK 2021-BNK38,871 Longwood Avenue 280-284 Lenox Avenue,,NY,,,8000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,8000000.0
-BANK 2021-BNK35,,,,,,8000000.0
-BMO 2026-C14 Mortgage Trust,,,,,,8000000.0
-BANK5 2024-5YR12,,,,,,8000000.0
+Morgan Stanley Capital I Trust 2018-H3,,,,,,8133146.05
+Morgan Stanley Capital I Trust 2018-H3,,,,,,8133146.05
+Morgan Stanley Capital I Trust 2017-HR2,Amsdell TX & GA Portfolio,,,,,8102353.19
 Benchmark 2024-V8 Mortgage Trust,GNL Industrial Portfolio,,,,,8000000.0
+BANK 2021-BNK38,871 Longwood Avenue 280-284 Lenox Avenue,,NY,,,8000000.0
+BANK 2021-BNK35,,,,,,8000000.0
+BANK5 2024-5YR12,,,,,,8000000.0
+BMO 2026-C14 Mortgage Trust,,,,,,8000000.0
+BANK 2018-BNK14,,,,,,8000000.0
 UBS Commercial Mortgage Trust 2017-C7,,,,,,8000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,8000000.0
+BBCMS Mortgage Trust 2026-5C41,NY and Miami Storage Portfolio,,,,,8000000.0
 BANK 2020-BNK27,Aspen SS Portfolio,,OK,,,7999000.0
 Benchmark 2018-B7 Mortgage Trust,81 Prospect Street,,,,,7969039.906406251
 BANK 2019-BNK16,Las Vegas Self Storage Portfolio,,NV,,,7961906.43
@@ -1226,16 +1228,19 @@ Wells Fargo Commercial Mortgage Trust 2020-C58,Tractor Supply Portfolio,,FL,,,78
 BBCMS Mortgage Trust 2019-C4,CIRE Equity Retail & Industrial Portfolio,,,,,7763877.93
 UBS Commercial Mortgage Trust 2018-C10,,,,,,7729577.12
 GS Mortgage Securities Trust 2021-GSA3,Countryside and Wood Valley MHP Portfolio,,,,,7700000.0
+Morgan Stanley Capital I Trust 2021-L7,121 Chanlon Road,,,,,7592920.3539823005
 BANK 2022-BNK43,Titan Self Storage Portfolio,,,,,7560000.0
 Wells Fargo Commercial Mortgage Trust 2021-C61,Wyndham National Hotel Portfolio,,,,,7557414.03
 BBCMS Mortgage Trust 2026-5C41,31-18 30th Street & 961 Madison Street,,NY,,,7550000.0
 Wells Fargo Commercial Mortgage Trust 2017-RC1,Tri Retail Portfolio,,,,,7520148.73
-BANK5 2024-5YR10,BBR Apartment Portfolio,,SC,,,7500000.0
-BANK5 2024-5YR11,Mendenhall Gardens and High Point Apartments,,TN,,,7500000.0
-DBGS 2018-C1 Mortgage Trust,,,,,,7500000.0
-Wells Fargo Commercial Mortgage Trust 2017-C42,,,,,,7500000.0
-BANK5 Trust 2024-5YR6,,,,,,7500000.0
 BMO 2024-C8 Mortgage Trust,CPC Medical Office Portfolio,,IN,,,7500000.0
+BANK 2021-BNK37,,,,,,7500000.0
+BANK5 Trust 2024-5YR6,,,,,,7500000.0
+DBGS 2018-C1 Mortgage Trust,,,,,,7500000.0
+BANK5 2024-5YR10,BBR Apartment Portfolio,,SC,,,7500000.0
+Wells Fargo Commercial Mortgage Trust 2017-C42,,,,,,7500000.0
+BANK5 2024-5YR11,Mendenhall Gardens and High Point Apartments,,TN,,,7500000.0
+BANK 2021-BNK37,,,,,,7500000.0
 UBS Commercial Mortgage Trust 2019-C18,,,,,,7497559.17
 BANK 2019-BNK16,Residence Inn National Portfolio,,,,,7489591.69
 BBCMS Mortgage Trust 2025-5C34,,,,,,7455000.0
@@ -1249,29 +1254,29 @@ BBCMS Mortgage Trust 2026-5C43,Cook MHC Portfolio,,NY,,,7250000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C3,Park Nation MHC Portfoilio,,TX,,,7250000.0
 BBCMS Mortgage Trust 2024-C26,RTL Retail Portfolio,,,,,7228240.7
 UBS Commercial Mortgage Trust 2017-C6,Shoppes at Centre Green & Brier Creek,,NC,,,7207412.45
-Benchmark 2026-B43 Mortgage Trust,Horn Lake and Princeton Self Storage,,,,,7200000.0
 Benchmark 2026-V24 Mortgage Trust,,,,,,7200000.0
+Benchmark 2026-B43 Mortgage Trust,Horn Lake and Princeton Self Storage,,,,,7200000.0
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Washington Street Storage Portfolio #2,,,,,7175386.32
 BANK 2024-BNK48,Louisiana MHC Portfolio,,LA,,,7140000.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,Grubbs 3-Pack MHC Portfolio,,,,,7130000.0
 Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,7061225.5
-Benchmark 2024-V12 Mortgage Trust,,,,,,7000000.0
-BANK5 2025-5YR18,,,,,,7000000.0
-BANK 2019-BNK20,,,,,,7000000.0
-BANK5 2024-5YR12,,,,,,7000000.0
 BANK5 2025-5YR14,,,,,,7000000.0
+BANK5 2025-5YR18,,,,,,7000000.0
+Benchmark 2024-V12 Mortgage Trust,,,,,,7000000.0
 BMO 2026-C14 Mortgage Trust,,,,,,7000000.0
+BANK5 2024-5YR12,,,,,,7000000.0
+BANK 2019-BNK20,,,,,,7000000.0
 BBCMS Mortgage Trust 2026-5C41,,,,,,7000000.0
 Benchmark 2025-V17 Mortgage Trust,ILPT 2025 Portfolio,,,,,6999999.97
 BANK5 2024-5YR10,TCC Pool 2,,,,,6960000.0
 Morgan Stanley Capital I Trust 2019-L3,ImageFirst Industrial Portfolio,,,,,6960000.0
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,The Shops at 407 & Corner Shoppes,,IN,,,6937565.77
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43,,,,,,6880000.0
-BANK 2021-BNK38,Mississippi Self Storage Portfolio,,MS,,,6870630.45
-BANK 2019-BNK20,C&C Retail Portfolio,,,,,6865876.78
 BANK 2021-BNK34,Eastgate & Estes Multifamily Portfolio,,,,,6862701.58
+BANK 2021-BNK38,Mississippi Self Storage Portfolio,,MS,,,6859068.2
 UBS Commercial Mortgage Trust 2017-C4,,,,,,6852279.29
 BANK5 2024-5YR7,Plattsburgh MHP Portfolio,,NY,,,6850000.0
+BANK 2019-BNK20,C&C Retail Portfolio,,,,,6845827.99
 Benchmark 2018-B1 Mortgage Trust,Fresenius Portfolio V,,,,,6771662.87
 BANK5 2025-5YR17,Towne Oaks and El Jardin MHC,,TX,,,6760000.0
 BANK 2022-BNK42,AmeriLux Portfolio,,WI,,,6750000.0
@@ -1289,43 +1294,43 @@ BANK 2020-BNK30,,,,,,6598201.03
 BANK 2021-BNK31,,,,,,6598201.02
 CD 2017-CD6 Mortgage Trust,Collierville Portfolio,,TN,,,6575876.07
 BANK 2024-BNK47,Snapbox Drop n Roll,,NC,,,6575000.0
-Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,,,,,,6571750.0
 Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,ILPT 2025 Portfolio,,,,,6571750.0
+Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C2,,,,,,6571750.0
 Benchmark 2024-V12 Mortgage Trust,,,,,,6500000.0
 BANK5 2025-5YR16,North and South Carolina 3 Pack,,,,,6486000.0
 GS Mortgage Securities Trust 2020-GC47,,,,,,6450000.0
 BBCMS Mortgage Trust 2024-5C27,,,,,,6400000.0
-BBCMS Mortgage Trust 2025-5C36,,,,,,6376034.5
 Benchmark 2025-V16 Mortgage Trust,,,,,,6376034.5
+BBCMS Mortgage Trust 2025-5C36,,,,,,6376034.5
 Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,6359385.13
 BMO 2026-C14 Mortgage Trust,Kittle Storage - LaPorte & Columbus,,,,,6350000.0
-BANK 2020-BNK29,Midwest Dollar General Portfolio,,,,,6331073.47
+BANK 2020-BNK29,Midwest Dollar General Portfolio,,,,,6319651.72
 Morgan Stanley Capital I Trust 2019-L3,,,,,,6312747.32
 Morgan Stanley Capital I Trust 2019-L3,,,,,,6312747.32
 BMO 2026-C14 Mortgage Trust,,,,,,6312500.0
-BANK 2019-BNK17,Covington Self Storage Portfolio,,GA,,,6285443.29
-BMO 2024-5C8 Mortgage Trust,,,,,,6250000.0
+BANK 2019-BNK17,Covington Self Storage Portfolio,,GA,,,6275636.55
 BBCMS Mortgage Trust 2024-5C27,,,,,,6250000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,6250000.0
 UBS Commercial Mortgage Trust 2019-C18,,,,,,6249272.95
 UBS Commercial Mortgage Trust 2017-C1,Urbana Champaign Multifamily Portfolio,,IL,,,6227712.35
 Wells Fargo Commercial Mortgage Trust 2018-C48,CLC Self Storage Portfolio,,,,,6224946.13
 UBS Commercial Mortgage Trust 2017-C6,Bass Pro & Cabela's Portfolio,,,,,6220000.0
 Wells Fargo Commercial Mortgage Trust 2018-C47,Academy Sports and USPS Portfolio,,,,,6173348.74
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,,,,,,6169798.23
-Wells Fargo Commercial Mortgage Trust 2017-C40,Starwood Capital Group Hotel Portfolio,,,,,6107197.48
-BANK 2022-BNK43,Prestige Storage Portfolio,,MI,,,6100000.0
 BANK 2022-BNK39,Hartford Multifamily Portfolio,,CT,,,6100000.0
+BANK 2022-BNK43,Prestige Storage Portfolio,,MI,,,6100000.0
 Wells Fargo Commercial Mortgage Trust 2021-C61,PA & IL Self Storage Portfolio,,,,,6099727.88
 UBS Commercial Mortgage Trust 2019-C17,San Antonio Hotel Portfolio,,TX,,,6098091.9
 BANK 2018-BNK15,,,,,,6032875.83
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,,,,,,6010491.57
-BANK5 2025-5YR16,,,,,,6000000.0
+Wells Fargo Commercial Mortgage Trust 2017-C40,Starwood Capital Group Hotel Portfolio,,,,,6010491.57
 BANK5 2024-5YR12,GK Retail Portfolio,,MI,,,6000000.0
-BMO 2026-C14 Mortgage Trust,,,,,,6000000.0
-BMO 2025-C12 Mortgage Trust,,,,,,6000000.0
-BANK 2021-BNK38,Fenton Self Storage Portfolio,,MI,,,6000000.0
-Benchmark 2024-V12 Mortgage Trust,,,,,,6000000.0
 BANK 2018-BNK15,Various,,TX,,,6000000.0
+BANK5 2025-5YR16,,,,,,6000000.0
+Benchmark 2024-V12 Mortgage Trust,,,,,,6000000.0
+BMO 2025-C12 Mortgage Trust,,,,,,6000000.0
+BMO 2026-C14 Mortgage Trust,,,,,,6000000.0
+BANK 2021-BNK38,Fenton Self Storage Portfolio,,MI,,,6000000.0
 Benchmark 2026-V24 Mortgage Trust,,,,,,5981129.17
 Wells Fargo Commercial Mortgage Trust 2019-C54,Mountain View & Evergreen MHC Portfolio,,CO,,,5965834.55
 CSAIL 2017-C8 Commercial Mortgage Trust,Walgreens - WY and MO,,,,,5950000.0
@@ -1334,9 +1339,9 @@ JPMDB Commercial Mortgage Securities Trust 2018-C8,Aaron's Rent Portfolio,,,,,58
 CSAIL 2018-C14 Commercial Mortgage Trust,Canton Fields Hotel Portfolio,,MI,,,5804934.75
 BMO 2025-C12 Mortgage Trust,,,,,,5775000.0
 BMO 2025-C12 Mortgage Trust,,,,,,5775000.0
-BANK 2019-BNK20,,,,,,5773058.3
+BANK 2019-BNK20,,,,,,5764180.52
 BBCMS Mortgage Trust 2024-C28,,,,,,5737245.72
-CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,,,,,,5702247.6
+CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-C7,,,,,,5691930.11
 BBCMS Mortgage Trust 2024-5C27,MIC St. Louis & Memphis,,,,,5691335.37
 Benchmark 2025-V16 Mortgage Trust,My Storage Multifamily & RV Park Portfolio,,,,,5650000.0
 Wells Fargo Commercial Mortgage Trust 2017-RC1,Tharp Portfolio III,,IN,,,5639816.04
@@ -1346,23 +1351,24 @@ Wells Fargo Commercial Mortgage Trust 2020-C57,,,,,,5584266.05
 CSAIL 2017-CX10 Commercial Mortgage Trust,Intervet Inc.,,,,,5572773.694336118
 Benchmark 2018-B5 Mortgage Trust,CityLine Southern Portfolio,,,,,5537196.82
 BBCMS Mortgage Trust 2024-C28,,,,,,5516582.42
-Benchmark 2024-V12 Mortgage Trust,,,,,,5500000.0
 BMO 2024-5C8 Mortgage Trust,,,,,,5500000.0
+Benchmark 2024-V12 Mortgage Trust,,,,,,5500000.0
 BANK 2019-BNK21,Fairfield Texas Portfolio,,TX,,,5487608.28
 GS Mortgage Securities Trust 2018-GS10,,,,,,5463158.0
+Wells Fargo Commercial Mortgage Trust 2017-C38,,,,,,5453000.0
+Wells Fargo Commercial Mortgage Trust 2017-C38,,,,,,5453000.0
 BANK 2017-BNK6,,,,,,5453000.0
-Wells Fargo Commercial Mortgage Trust 2017-C38,,,,,,5453000.0
-Wells Fargo Commercial Mortgage Trust 2017-C38,,,,,,5453000.0
 UBS Commercial Mortgage Trust 2019-C18,Six Sentry Office Portfolio,,PA,,,5373836.3
 BANK 2019-BNK16,,,,,,5348634.54
 BANK 2018-BNK15,Various,,AZ,,,5343294.45
-Wells Fargo Commercial Mortgage Trust 2017-C40,CIA Developers Office Portfolio,,FL,,,5340984.97
-BANK 2020-BNK29,WAG - Dripping Springs & New Orleans,,,,,5331180.71
+Wells Fargo Commercial Mortgage Trust 2017-C40,CIA Developers Office Portfolio,,FL,,,5327931.31
 BANK 2024-BNK47,,,,,,5323159.3
 BANK 2024-BNK47,,,,,,5323159.3
+BANK 2020-BNK29,WAG - Dripping Springs & New Orleans,,,,,5308628.94
 CSAIL 2018-CX12 Commercial Mortgage Trust,,,,,,5301272.48
-BANK 2018-BNK14,NC SS Portfolio,,NC,,,5300000.0
 BANK5 2025-5YR19,Easy Access & Grizzly Bear,,ID,,,5260000.0
+BANK 2026-BNK52,,,,,,5250000.0
+BANK 2026-BNK52,,,,,,5250000.0
 BANK5 2023-5YR3,City Line Missouri Portfolio,,MO,,,5200000.0
 BANK 2022-BNK42,Mohave Self Storage Portfolio,,AZ,,,5125000.0
 BANK 2022-BNK42,Mohave Self Storage Portfolio,,AZ,,,5125000.0
@@ -1373,56 +1379,56 @@ BMO 2024-5C8 Mortgage Trust,,,,,,5054000.0
 Wells Fargo Commercial Mortgage Trust 2019-C50,Oak Meadows & Brookview Place,,,,,5052069.25
 BBCMS Mortgage Trust 2020-C7,Cape Coral and Dunedin,,FL,,,5051900.29
 BANK 2021-BNK32,CVS-Walgreens Portfolio,,,,,5010000.0
-BANK 2021-BNK36,,,,,,5000000.0
-BANK5 2024-5YR8,,,,,,5000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
-BANK5 2025-5YR17,,,,,,5000000.0
-GS Mortgage Securities Trust 2020-GC47,,,,,,5000000.0
-Benchmark 2026-V24 Mortgage Trust,,,,,,5000000.0
-BANK 2019-BNK21,StorQuest Sacramento Portfolio,,CA,,,5000000.0
-BANK 2024-BNK48,,,,,,5000000.0
-BANK5 2024-5YR7,,,,,,5000000.0
-BANK5 2024-5YR7,,,,,,5000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
-BANK5 2025-5YR14,,,,,,5000000.0
-GS Mortgage Securities Trust 2021-GSA3,,,,,,5000000.0
-Wells Fargo Commercial Mortgage Trust 2020-C58,,,,,,5000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,5000000.0
+BBCMS Mortgage Trust 2024-C26,,,,,,5000000.0
 Wells Fargo Commercial Mortgage Trust 2025-C64,,,,,,5000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
 Wells Fargo Commercial Mortgage Trust 2020-C56,,,,,,5000000.0
-GS Mortgage Securities Trust 2021-GSA3,,,,,,5000000.0
-Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,,,,,,5000000.0
 BANK5 2024-5YR7,,,,,,5000000.0
-BANK5 2023-5YR4,,,,,,5000000.0
-Wells Fargo Commercial Mortgage Trust 2018-C44,,,,,,5000000.0
-BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
-BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
-BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
-BANK5 2023-5YR4,,,,,,5000000.0
-WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,,,,,,5000000.0
-MSWF Commercial Mortgage Trust 2023-1,Rialto Industrial,,CA,,,5000000.0
-Wells Fargo Commercial Mortgage Trust 2026-5C9,,,,,,5000000.0
-WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,,,,,,5000000.0
-BANK5 2023-5YR3,,,,,,5000000.0
-BENCHMARK 2019-B9 MORTGAGE TRUST,,,,,,5000000.0
-MSWF Commercial Mortgage Trust 2023-2,,,,,,5000000.0
-BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
-Wells Fargo Commercial Mortgage Trust 2026-C66,,,,,,5000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,5000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,5000000.0
-BBCMS Mortgage Trust 2024-C26,,,,,,5000000.0
-BBCMS Mortgage Trust 2024-C26,Pennmark Portfolio,,,,,5000000.0
+GS Mortgage Securities Trust 2021-GSA3,,,,,,5000000.0
 Wells Fargo Commercial Mortgage Trust 2025-5C4,,,,,,5000000.0
-BBCMS Mortgage Trust 2025-5C38,,,,,,5000000.0
 BBCMS Mortgage Trust 2019-C4,,,,,,5000000.0
-BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
-BANK 2023-BNK46,,,,,,5000000.0
-GS Mortgage Securities Trust 2020-GC47,,,,,,5000000.0
-BANK5 Trust 2024-5YR6,,,,,,5000000.0
 BANK5 Trust 2024-5YR6,City Trailer Park and Stage Coach MHC,,CA,,,5000000.0
 BANK5 Trust 2024-5YR6,,,,,,5000000.0
+BANK5 2024-5YR7,,,,,,5000000.0
+BANK 2024-BNK48,,,,,,5000000.0
+BANK5 2024-5YR7,,,,,,5000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
+BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
+BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
+BBCMS Mortgage Trust 2025-5C38,,,,,,5000000.0
+BANK 2019-BNK21,StorQuest Sacramento Portfolio,,CA,,,5000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
+GS Mortgage Securities Trust 2020-GC47,,,,,,5000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,5000000.0
+Benchmark 2026-V24 Mortgage Trust,,,,,,5000000.0
+GS Mortgage Securities Trust 2020-GC47,,,,,,5000000.0
+BMO 2024-5C8 Mortgage Trust,,,,,,5000000.0
+GS Mortgage Securities Trust 2021-GSA3,,,,,,5000000.0
+Wells Fargo Commercial Mortgage Trust 2020-C58,,,,,,5000000.0
+Wells Fargo Commercial Mortgage Trust 2026-5C9,,,,,,5000000.0
+MSWF Commercial Mortgage Trust 2023-1,Rialto Industrial,,CA,,,5000000.0
+MSWF Commercial Mortgage Trust 2023-2,,,,,,5000000.0
+BANK5 2023-5YR4,,,,,,5000000.0
+BANK5 2023-5YR4,,,,,,5000000.0
+Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36,,,,,,5000000.0
+BENCHMARK 2019-B9 MORTGAGE TRUST,,,,,,5000000.0
+BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
+BANK5 2025-5YR17,,,,,,5000000.0
+BANK5 2025-5YR14,,,,,,5000000.0
+BMO 2024-C8 Mortgage Trust,,,,,,5000000.0
+Wells Fargo Commercial Mortgage Trust 2026-C66,,,,,,5000000.0
+BANK5 2024-5YR8,,,,,,5000000.0
+WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,,,,,,5000000.0
+WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,,,,,,5000000.0
 BANK5 2026-5YR22,,,,,,5000000.0
 BBCMS Mortgage Trust 2021-C11,,,,,,5000000.0
+BBCMS Mortgage Trust 2024-C26,Pennmark Portfolio,,,,,5000000.0
+BANK5 Trust 2024-5YR6,,,,,,5000000.0
+BANK 2021-BNK36,,,,,,5000000.0
+Wells Fargo Commercial Mortgage Trust 2018-C44,,,,,,5000000.0
+BANK5 2023-5YR3,,,,,,5000000.0
+BANK 2023-BNK46,,,,,,5000000.0
 UBS Commercial Mortgage Trust 2017-C7,Airport Investment & Airport Overlook,,MD,,,4975557.81
 BANK 2022-BNK42,Anchorage Self Storage Portfolio,,AK,,,4956250.0
 BANK 2022-BNK42,Anchorage Self Storage Portfolio,,AK,,,4956250.0
@@ -1444,20 +1450,19 @@ BANK5 2026-5YR20,Various,,,,,4650000.0
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6,,,,,,4553737.09
 UBS Commercial Mortgage Trust 2019-C18,,,,,,4546475.81
 BANK 2017-BNK6,,,,,,4543000.0
-BANK 2017-BNK6,,,,,,4543000.0
 Wells Fargo Commercial Mortgage Trust 2017-C40,Del Amo Fashion Center,,CA,,,4543000.0
+BANK 2017-BNK6,,,,,,4543000.0
 Bank of America Merrill Lynch Commercial Mortgage Trust 2017,Sentinel Self Storage Portfolio,,AZ,,,4525048.71
-BANK5 2024-5YR9,,,,,,4500000.0
 BANK5 2024-5YR10,,,,,,4500000.0
+BANK5 2024-5YR9,,,,,,4500000.0
 BBCMS Mortgage Trust 2019-C4,Krea Portfolio,,SC,,,4471951.61
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,,,,,,4470710.1
 BANK5 2023-5YR3,My Storage Portfolio,,,,,4450000.0
 BANK 2024-BNK47,,,,,,4413265.93
-BANK 2019-BNK17,Residence Inn National Portfolio,,,,,4399381.58
 Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34,Family Dollar Portfolio,,PA,,,4393114.88
+BANK 2019-BNK17,Residence Inn National Portfolio,,,,,4392722.36
 Benchmark 2018-B4 Mortgage Trust,WA-OH Retail Portfolio,,,,,4385748.62
 Benchmark 2026-V22 Mortgage Trust,,,,,,4356619.46
-BANK 2021-BNK37,Victoria Gardens and Rocwood MHC,,,,,4335000.0
 UBS Commercial Mortgage Trust 2017-C1,,,,,,4332453.47
 GS Mortgage Securities Trust 2021-GSA3,Ransford Wasik Multi Portfolio,,MI,,,4322472.88
 BMO 2024-C8 Mortgage Trust,,,,,,4300000.0
@@ -1475,19 +1480,18 @@ BBCMS Mortgage Trust 2024-C28,,,,,,4133600.34
 UBS Commercial Mortgage Trust 2017-C6,,,,,,4129390.4
 Wells Fargo Commercial Mortgage Trust 2019-C54,CIRE Equity Retail & Industrial Portfolio,,,,,4112223.48
 Wells Fargo Commercial Mortgage Trust 2018-C46,,,,,,4092465.89
-BANK 2017-BNK5,Elgin Village & Cedar Breaks Centre,,TX,,,4061351.12
+BANK 2017-BNK5,Elgin Village & Cedar Breaks Centre,,TX,,,4053174.18
 BANK 2021-BNK38,UNICO VI - Dollar General Portfolio,,,,,4050000.0
 BBCMS Mortgage Trust 2021-C11,Anytime Self-Storage Arizona Portfolio,,AZ,,,4024908.48
-BANK 2018-BNK14,,,,,,4021917.22
 Benchmark 2026-V24 Mortgage Trust,EVOKE MHC 3 PACK,,,,,4020000.0
-Wells Fargo Commercial Mortgage Trust 2026-C66,,,,,,4000000.0
 Wells Fargo Commercial Mortgage Trust 2021-C61,MM Retail Portfolio,,,,,4000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,4000000.0
-Benchmark 2025-V17 Mortgage Trust,,,,,,4000000.0
-GS Mortgage Securities Trust 2021-GSA3,,,,,,4000000.0
-Morgan Stanley Capital I Trust 2020-HR8,,,,,,4000000.0
-BANK5 2024-5YR7,,,,,,4000000.0
 Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,4000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,4000000.0
+GS Mortgage Securities Trust 2021-GSA3,,,,,,4000000.0
+BANK5 2024-5YR7,,,,,,4000000.0
+Morgan Stanley Capital I Trust 2020-HR8,,,,,,4000000.0
+Wells Fargo Commercial Mortgage Trust 2026-C66,,,,,,4000000.0
+Benchmark 2025-V17 Mortgage Trust,,,,,,4000000.0
 BBCMS Mortgage Trust 2024-C28,,,,,,3974615.71
 BBCMS Mortgage Trust 2024-5C27,Otto Storage Portfolio,,MO,,,3930000.0
 Wells Fargo Commercial Mortgage Trust 2019-C52,,,,,,3909197.07
@@ -1495,8 +1499,8 @@ Wells Fargo Commercial Mortgage Trust 2025-5C4,Park Meadowland West and Santa Ri
 MSWF Commercial Mortgage Trust 2023-2,,,,,,3810000.0
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59,Outerbanks Portfolio,,NC,,,3802825.49
 BMO 2024-5C3 Mortgage Trust,,,,,,3750000.0
-MSWF Commercial Mortgage Trust 2023-1,,,,,,3750000.0
 BMO 2024-5C3 Mortgage Trust,,,,,,3750000.0
+MSWF Commercial Mortgage Trust 2023-1,,,,,,3750000.0
 BMO 2024-5C3 Mortgage Trust,,,,,,3750000.0
 CSAIL 2018-CX12 Commercial Mortgage Trust,Dayton Medical Office Portfolio,,OH,,,3730763.11
 Wells Fargo Commercial Mortgage Trust 2020-C57,,,,,,3722844.2
@@ -1504,12 +1508,11 @@ Wells Fargo Commercial Mortgage Trust 2020-C57,,,,,,3722844.2
 BBCMS Mortgage Trust 2025-5C33,Frazer,Frazer,NJ,19355,CHESTER,3700000.0023654643
 BMO 2026-C14 Mortgage Trust,,,,,,3687500.0
 CD 2017-CD5 MORTGAGE TRUST,Various,,,,,3572917.82
-Morgan Stanley Capital I Trust 2018-H3,Stockton Portfolio,,CA,,,3568180.93
-BANK 2021-BNK37,Dollar General Portfolio,,,,,3550000.0
+Morgan Stanley Capital I Trust 2018-H3,Stockton Portfolio,,CA,,,3562080.07
 Benchmark 2018-B1 Mortgage Trust,CityLine PA Portfolio,,PA,,,3530100.03
 Wells Fargo Commercial Mortgage Trust 2018-C43,Front Range MHP Portfolio,,CO,,,3501862.69
-BANK 2021-BNK38,Cheyenne West and Donovan Business Parks,,NV,,,3500000.0
 BANK 2024-BNK47,AAA Storage Greensboro and Kernersville,,NC,,,3500000.0
+BANK 2021-BNK38,Cheyenne West and Donovan Business Parks,,NV,,,3500000.0
 Wells Fargo Commercial Mortgage Trust 2019-C52,,,,,,3474841.38
 BBCMS Mortgage Trust 2026-5C42,Courtyard Self Storage,St. Thomas,VI,802,(S.O.S.),3447382.66
 BANK 2019-BNK16,,,,,,3433416.32
@@ -1521,21 +1524,21 @@ Benchmark 2018-B4 Mortgage Trust,Fresenius Medical Center Portfolio,,,,,3280000.
 BBCMS Mortgage Trust 2019-C4,Jackson Retail Portfolio,,MS,,,3241615.31
 UBS Commercial Mortgage Trust 2017-C7,,,,,,3220000.0
 BANK 2019-BNK16,,,,,,3217533.78
-BANK5 2024-5YR9,,,,,,3210526.32
 BANK5 2024-5YR10,,,,,,3210526.32
+BANK5 2024-5YR9,,,,,,3210526.32
 BANK5 2023-5YR2,ICP/IRG Holdings Portfolio,,,,,3200000.0
 BANK 2024-BNK47,,,,,,3179692.57
 Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,3179692.56
-BANK 2019-BNK23,City Storage,,NC,,,3098589.23
+BANK 2019-BNK23,City Storage,,NC,,,3093828.4
 WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60,Oak Hill & City Walk MHC Portfolio,,NC,,,3009141.79
-UBS Commercial Mortgage Trust 2019-C18,,,,,,3000000.0
-Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,3000000.0
-Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,3000000.0
-UBS Commercial Mortgage Trust 2017-C7,,,,,,3000000.0
-UBS Commercial Mortgage Trust 2017-C7,,,,,,3000000.0
-UBS Commercial Mortgage Trust 2017-C7,,,,,,3000000.0
 BANK5 Trust 2024-5YR6,,,,,,3000000.0
+UBS Commercial Mortgage Trust 2017-C7,,,,,,3000000.0
+UBS Commercial Mortgage Trust 2017-C7,,,,,,3000000.0
+UBS Commercial Mortgage Trust 2019-C18,,,,,,3000000.0
+UBS Commercial Mortgage Trust 2017-C7,,,,,,3000000.0
+Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,3000000.0
 BANK5 2024-5YR12,,,,,,3000000.0
+Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,3000000.0
 BANK 2022-BNK39,,,,,,2959183.71
 CSAIL 2018-C14 Commercial Mortgage Trust,,,,,,2931997.79
 BANK 2024-BNK47,Pool Portfolio,,,,,2931498.26
@@ -1549,55 +1552,56 @@ BBCMS Mortgage Trust 2024-C28,,,,,,2661579.65
 Benchmark 2024-V8 Mortgage Trust,,,,,,2650000.0
 Wells Fargo Commercial Mortgage Trust 2019-C49,GA MHC Portfolio,,GA,,,2632375.08
 BANK 2021-BNK31,Ottawa Kansas MHC Portfolio,,KS,,,2592804.21
-Wells Fargo Commercial Mortgage Trust 2017-RB1,,,,,,2500000.0
-UBS Commercial Mortgage Trust 2017-C6,,,,,,2500000.0
-BANK5 2024-5YR10,,,,,,2500000.0
 UBS Commercial Mortgage Trust 2017-C6,,,,,,2500000.0
 UBS Commercial Mortgage Trust 2017-C6,,,,,,2500000.0
-BANK5 2024-5YR9,,,,,,2500000.0
 Wells Fargo Commercial Mortgage Trust 2024-5C2,,,,,,2500000.0
+BANK5 2024-5YR10,,,,,,2500000.0
+Wells Fargo Commercial Mortgage Trust 2017-RB1,,,,,,2500000.0
+BANK5 2024-5YR9,,,,,,2500000.0
+UBS Commercial Mortgage Trust 2017-C6,,,,,,2500000.0
 BANK 2019-BNK19,CVS Portfolio - Ashtabula & Pageland,,,,,2478978.52
 BBCMS Mortgage Trust 2024-C28,,,,,,2384769.42
 CFCRE 2017-C8 Mortgage Trust,,,,,,2374183.24
-BANK 2018-BNK14,Golden Arrow & N. Richland Hills MHC Portfolio,,,,,2310192.17
 Benchmark 2019-B11 Mortgage Trust,Arctic Glacier - Mississauga,Mississauga,ON,L5S1X7,,2300266.2885599667
 BBCMS Mortgage Trust 2017-C1,Walmart Shadow Anchor Portfolio,,,,,2284996.4
 Benchmark 2019-B10 Mortgage Trust,Triad Center I,,,,,2277255.948041543
 BBCMS Mortgage Trust 2025-5C36,,,,,,2267034.61
 BBCMS Mortgage Trust 2023-C19,Big Lots - Tremont  PA,,,,,2226732.3242350724
 BANK 2024-BNK47,,,,,,2206632.97
+BANK 2021-BNK37,Victoria Gardens and Rocwood MHC,,,,,2164323.785
+BANK 2021-BNK37,Victoria Gardens and Rocwood MHC,,,,,2164323.785
 BANK 2024-BNK47,,,,,,2129263.72
 Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,2129263.72
 Benchmark 2025-V16 Mortgage Trust,,,,,,2125344.95
 BANK 2019-BNK16,,,,,,2010958.61
+DBGS 2018-C1 Mortgage Trust,,,,,,2000000.0
+BBCMS Mortgage Trust 2026-5C43,,,,,,2000000.0
+BBCMS Mortgage Trust 2024-5C27,,,,,,2000000.0
+Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,2000000.0
+Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,2000000.0
+BANK5 2026-5YR20,,,,,,2000000.0
+BANK 2022-BNK41,ExchangeRight Net Leased Portfolio #54,,,,,2000000.0
 BANK 2022-BNK40,1717 Locust and 308 Miltenberger,,PA,,,2000000.0
 BANK5 2025-5YR16,,,,,,2000000.0
-BANK5 2026-5YR20,,,,,,2000000.0
-BBCMS Mortgage Trust 2026-5C43,,,,,,2000000.0
-Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,2000000.0
-BANK 2022-BNK41,ExchangeRight Net Leased Portfolio #54,,,,,2000000.0
-Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,2000000.0
-BBCMS Mortgage Trust 2024-5C27,,,,,,2000000.0
-DBGS 2018-C1 Mortgage Trust,,,,,,2000000.0
 BMO 2024-C8 Mortgage Trust,OPI Portfolio,,,,,2000000.0
 Wells Fargo Commercial Mortgage Trust 2017-C38,Elsea MHP Portfolio,,OH,,,1962264.35
-Wells Fargo Commercial Mortgage Trust 2019-C51,Wolverine Portfolio,,,,,1888097.79
 Wells Fargo Commercial Mortgage Trust 2019-C51,,,,,,1888097.79
+Wells Fargo Commercial Mortgage Trust 2019-C51,Wolverine Portfolio,,,,,1888097.79
 Wells Fargo Commercial Mortgage Trust 2020-C57,,,,,,1861421.87
 BANK 2019-BNK16,UNICO Portfolio V,,,,,1859000.0
 BBCMS Mortgage Trust 2023-C19,Big Lots - Durant  OK,,,,,1813663.8183582602
 CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8,St. Petersburg MHC Portfolio,,FL,,,1804485.83
+BANK 2021-BNK37,Dollar General Portfolio,,,,,1775000.0
+BANK 2021-BNK37,Dollar General Portfolio,,,,,1775000.0
 CSAIL 2017-CX10 Commercial Mortgage Trust,C&J Energy Services  Inc. I,,,,,1774189.1761559888
 BMO 2024-5C8 Mortgage Trust,,,,,,1773383.0
 BMO 2024-5C8 Mortgage Trust,,,,,,1773383.0
-BANK 2021-BNK37,Indiana MHC Portfolio,,IN,,,1767390.65
 BANK 2018-BNK15,UNICO Portfolio IV,,MN,,,1745250.0
 BMO 2024-5C8 Mortgage Trust,,,,,,1733574.0
 BMO 2024-5C8 Mortgage Trust,,,,,,1733574.0
 BBCMS Mortgage Trust 2024-C28,,,,,,1596947.79
 BANK 2024-BNK47,,,,,,1589846.28
 Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,1500000.0
-BANK 2018-BNK14,The Butler Street Portfolio,,PA,,,1487648.97
 CSAIL 2017-CX10 Commercial Mortgage Trust,US Border Patrol,,,,,1467117.9725905294
 Wells Fargo Commercial Mortgage Trust 2025-5C5,,,,,,1250000.0
 BBCMS Mortgage Trust 2024-C28,,,,,,1250000.0
@@ -1605,11 +1609,11 @@ BANK 2019-BNK19,Culpeper MHC Portfolio,,VA,,,1223543.35
 Benchmark 2019-B11 Mortgage Trust,Arctic Glacier - Winnipeg,Winnipeg,MB,R3A 0VI,,1175691.6585973164
 BANK 2024-BNK47,,,,,,1064631.86
 BBCMS Mortgage Trust 2025-5C38,,,,,,1000000.0
-BBCMS Mortgage Trust 2026-5C43,,,,,,1000000.0
-BANK5 2025-5YR16,,,,,,1000000.0
 BANK5 2023-5YR2,,,,,,1000000.0
-Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,1000000.0
 Wells Fargo Commercial Mortgage Trust 2026-C66,,,,,,1000000.0
+BANK5 2025-5YR16,,,,,,1000000.0
+Wells Fargo Commercial Mortgage Trust 2019-C50,,,,,,1000000.0
+BBCMS Mortgage Trust 2026-5C43,,,,,,1000000.0
 Benchmark 2022-B34 Mortgage Trust,Fresenius  Belzoni  MS,,,,,995138.7352476425
 BANK 2024-BNK47,,,,,,972222.22
 Benchmark 2019-B11 Mortgage Trust,Arctic Glacier - Chatham,Chatham,ON,N7M 1X3,,971223.5440586526
@@ -1617,6 +1621,8 @@ CF 2019-CF2 Mortgage Trust,Stanley Convergent Security Solutions  Inc,,,,,960943
 Benchmark 2019-B10 Mortgage Trust,Riverbridge Office,,,,,951258.8137388724
 Benchmark 2022-B34 Mortgage Trust,Fresenius  Rayville  LA,,,,,918589.6017670546
 UBS Commercial Mortgage Trust 2017-C4,,,,,,908750.0
+BANK 2021-BNK37,Indiana MHC Portfolio,,IN,,,882299.945
+BANK 2021-BNK37,Indiana MHC Portfolio,,IN,,,882299.945
 BBCMS 2023-C20,Palm Valley Medical Plaza - Goodyear  AZ,,,,,872453.9771370718
 CSAIL 2017-CX10 Commercial Mortgage Trust,PNC Bank N.A.,,,,,864348.5729990714
 Benchmark 2019-B10 Mortgage Trust,Three Memorial Place,,,,,778302.6657863503
@@ -1627,8 +1633,8 @@ BBCMS Mortgage Trust 2023-C19,Badcock - Mebane  NC,,,,,584840.868963352
 BBCMS 2023-C20,Kingwood Executive Center - Kingwood  TX,,,,,584379.5507238877
 Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,555555.56
 BBCMS 2023-C20,Pioneer Spine Sports - West Springfield,,,,,510303.2696462118
-BANK5 2025-5YR14,,,,,,500000.0
 BANK 2022-BNK42,,,,,,500000.0
+BANK5 2025-5YR14,,,,,,500000.0
 BANK 2022-BNK42,,,,,,500000.0
 BMO 2025-C12 Mortgage Trust,,,,,,450000.0
 Wells Fargo Commercial Mortgage Trust 2024-C63,,,,,,444444.44

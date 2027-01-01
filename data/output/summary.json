@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "counties": 3222,
  "counties_scored": 3219,
  "bands": {
@@ -9,19 +9,19 @@
   "Severe": 321
  },
  "cmbs": {
-  "balance": 253586506564,
-  "properties": 17292,
+  "balance": 253354510323,
+  "properties": 17192,
   "deals": 385,
   "counties": 1511,
-  "distressed": 18333613966,
-  "special_servicing": 17065129163,
-  "delinquent_30p": 11668998115,
-  "maturing_24m": 62551463988,
-  "latest_filing": "2026-12-30"
+  "distressed": 18112428441,
+  "special_servicing": 16805303219,
+  "delinquent_30p": 11609711359,
+  "maturing_24m": 62278075713,
+  "latest_filing": "2026-12-31"
  },
  "agency": {
   "balance": 466177165851,
   "counties": 896
  },
- "events_7d": 190
+ "events_7d": 215
 }
